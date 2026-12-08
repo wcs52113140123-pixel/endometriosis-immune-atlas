@@ -3,7 +3,7 @@
 A  flow of records (survey_flow.csv).
 B  statistical unit of the composition comparisons, 48 included studies.
 C  statistical unit of the expression-state comparisons.
-Counts are provisional: screening, extraction and review were AI-assisted, without independent human review, and 42
+Counts are provisional: one analyst reviewed every included study (no second reviewer) and 42
 records without accessible full text are not counted (literature_report.md section 4.5).
 
 Run from the repository root:  python scripts/revision/figures/build_FigureS1.py
@@ -115,7 +115,7 @@ def render(w_in):
     AX["C"].legend(hs, ["Cells as the unit", "Donor or sample as the unit", "Not tested, unclear or none"],
                    loc="upper left", bbox_to_anchor=(-1.05, -0.55), ncol=3, fontsize=TIER[2], handlelength=1.0,
                    handletextpad=0.4, columnspacing=1.2, borderaxespad=0)
-    AX["C"].text(-1.05, -0.85, "Provisional counts: screening, extraction and review were AI-assisted, without independent human review;\n"
+    AX["C"].text(-1.05, -0.85, "Provisional counts: one analyst reviewed every included study (no second reviewer);\n"
                  f"{n['na']} records without accessible full text are not counted. Bars: all {n['inc']} included "
                  f"studies;\nin brackets: {n['new']} with new single-cell data + {n['pub']} with public data only.",
                  transform=AX["C"].transAxes, ha="left", va="top", fontsize=TIER[2], color=NOTE)

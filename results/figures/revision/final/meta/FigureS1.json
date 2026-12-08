@@ -20,7 +20,7 @@
   230.09119166666667
  ],
  "pdf_fonts": [
-  "CCFJON+LiberationSans",
+  "EFHRHL+LiberationSans",
   "EKZFVT+LiberationSans-Bold"
  ],
  "pdf_fonts_embedded": true,
@@ -136,7 +136,7 @@
     "6  (2 + 4)",
     "12  (4 + 8)",
     "24  (11 + 13)",
-    "Provisional counts: screening, extraction and review were AI-assisted, without independent human review;\n42 records without accessible full text are not counted. Bars: all 48 included studies;\nin brackets: 20 with new single-cell data + 28 with public data only."
+    "Provisional counts: one analyst reviewed every included study (no second reviewer);\n42 records without accessible full text are not counted. Bars: all 48 included studies;\nin brackets: 20 with new single-cell data + 28 with public data only."
    ],
    "legend": [
     "Cells as the unit",

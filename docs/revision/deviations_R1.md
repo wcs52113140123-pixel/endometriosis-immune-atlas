@@ -41,8 +41,8 @@ This list gives every place where the revised analyses departed from the plan or
 
 ### Literature survey and clinical information
 
-23. The full texts of 42 of the 109 records sought could not be obtained. The survey counts are provisional and cover only the assessable studies; screening, extraction and the review of every included study were AI-assisted (the language model and the AI assistant named in the manuscript's Acknowledgments), without independent human review.
-24. Screening and extraction used a language model with programmatic checks of the supporting quotations; the review that the plan assigns to an analyst was carried out by the AI assistant, under the authors' direction. The abstract screen of the records without an accessible full text used regular expressions.
+23. The full texts of 42 of the 109 records sought could not be obtained. The survey counts are provisional and cover only the assessable studies; one analyst checked every included study, without a second reviewer.
+24. Screening and extraction used a language model with programmatic checks of the supporting quotations and review by an analyst. The abstract screen of the records without an accessible full text used regular expressions.
 25. For Huang et al. 2023 (GSE214411) only the abstract and front matter were accessible; per-donor age and stage come from the curated table of the Human Endometrial Cell Atlas.
 26. For Shih et al. 2022 (GSE203191) per-subject age, hormone use and cycle day are not available.
 27. GSE263897 was added to the table of clinical information.

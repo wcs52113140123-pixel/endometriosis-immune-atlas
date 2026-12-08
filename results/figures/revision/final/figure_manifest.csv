@@ -11,9 +11,9 @@ Figure3,PNG,results/figures/revision/final/Figure3.png,179.7,238.8,300,300 dpi (
 Figure4,PDF,results/figures/revision/final/Figure4.pdf,178.0,199.6,vector,vector,RGB (DeviceRGB),Flate,1,GUVBEW+LiberationSans-Bold;VIDVCM+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,37360,64e5d8e44eb2
 Figure4,TIFF,results/figures/revision/final/Figure4.tif,178.1,199.6,600,600 dpi (4208 x 4714 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1282824,5599bb9c02ad
 Figure4,PNG,results/figures/revision/final/Figure4.png,178.6,199.6,300,300 dpi (2109 x 2358 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,469472,d63e6a08bb26
-FigureS1,PDF,results/figures/revision/final/FigureS1.pdf,179.8,230.1,vector,vector,RGB (DeviceRGB),Flate,1,CCFJON+LiberationSans;EKZFVT+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,29098,dcbc799a8d22
-FigureS1,TIFF,results/figures/revision/final/FigureS1.tif,179.8,230.1,600,600 dpi (4247 x 5435 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1264236,3e5e156eea1b
-FigureS1,PNG,results/figures/revision/final/FigureS1.png,179.7,230.2,300,300 dpi (2123 x 2719 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,365342,4ae7a4c97e48
+FigureS1,PDF,results/figures/revision/final/FigureS1.pdf,179.8,230.1,vector,vector,RGB (DeviceRGB),Flate,1,EFHRHL+LiberationSans;EKZFVT+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,28726,f2d6fac6e2c9
+FigureS1,TIFF,results/figures/revision/final/FigureS1.tif,179.8,230.1,600,600 dpi (4247 x 5435 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1254336,1fe22f314dc6
+FigureS1,PNG,results/figures/revision/final/FigureS1.png,179.7,230.2,300,300 dpi (2123 x 2719 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,359031,81b207b8b574
 FigureS2,PDF,results/figures/revision/final/FigureS2.pdf,179.3,181.3,600,vector; 1 embedded raster image(s) at 600 ppi,RGB (DeviceRGB); rasters index,Flate,1,EKZFVT+LiberationSans-Bold;CMBIJG+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,32392,d56a1db586d3
 FigureS2,TIFF,results/figures/revision/final/FigureS2.tif,179.2,181.3,600,600 dpi (4234 x 4282 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1282754,7a46744d9707
 FigureS2,PNG,results/figures/revision/final/FigureS2.png,179.2,181.4,300,300 dpi (2117 x 2142 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,385264,892502d95d16

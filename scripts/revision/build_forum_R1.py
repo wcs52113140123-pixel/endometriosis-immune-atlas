@@ -112,7 +112,7 @@ def form_fields():
     nfig = len(re.findall(r"^- \*\*Figure \d\.\*\*", md, re.M))
     ntab = len(re.findall(r"^\*\*Table \d\.\*\*", md, re.M))
     ack = re.sub(r"\s+", " ", section(md, "Acknowledgments"))
-    ai = [s for s in re.split(r"(?<=\.)\s+(?=[A-Z])", ack) if re.search(r"^Generative AI|^No data, result", s)]
+    ai = [s for s in re.split(r"(?<=\.)\s+(?=[A-Z])", ack) if re.search(r"^(?:A )?[Gg]enerative AI|^No data, result", s)]
     assert ai and not re.search(r"TO BE COMPLETED", " ".join(ai)), "AI statement missing from the Acknowledgments"
     txt = ("RESUBMISSION FORM FIELDS - manuscript 2020897 (revision 1)\n"
            "Copy each block into the matching field. Generated from manuscript_R1.md.\n"

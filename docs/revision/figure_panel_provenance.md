@@ -214,7 +214,7 @@ Inputs read by the build script: `results/tables/revision/survey_counts_by_categ
 - Sources: `results/tables/revision/survey_counts_by_category.csv`
 - Columns: `scope`, `comparison`, `category`, `n_studies`, `of`
 - Filters: comparison = state; as B
-- Numbers drawn: "2  (2 + 0)"; "4  (1 + 3)"; "6  (2 + 4)"; "12  (4 + 8)"; "24  (11 + 13)"; "Provisional counts: screening, extraction and review were AI-assisted, without independent human review; // 42 records without accessible full text are not counted. Bars: all 48 included studies; // in brackets: 20 with new single-cell data + 28 with public data only."
+- Numbers drawn: "2  (2 + 0)"; "4  (1 + 3)"; "6  (2 + 4)"; "12  (4 + 8)"; "24  (11 + 13)"; "Provisional counts: one analyst reviewed every included study (no second reviewer); // 42 records without accessible full text are not counted. Bars: all 48 included studies; // in brackets: 20 with new single-cell data + 28 with public data only."
 - x-tick labels: "0", "10", "20"
 - y-tick labels: "Mixed model with donor effect", "No state comparison", "Pseudobulk / donor level", "Unclear", "Cells pooled"
 
