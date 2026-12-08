@@ -99,7 +99,8 @@ repositories.
 ## Licence and citation
 
 Code is released under the MIT licence (`LICENSE`). The third-party datasets remain under the terms
-set by their original depositors. If you use this code, please cite `CITATION.cff`.
+set by their original depositors. If you use this code, please cite `CITATION.cff`. The snapshot that accompanies the revised
+manuscript is archived at Zenodo: https://doi.org/10.5281/zenodo.24976407.
 
 ## Fonts
 

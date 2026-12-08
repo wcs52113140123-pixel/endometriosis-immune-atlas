@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the manuscript below."
 title: "Unit of replication in single-cell studies of the endometriotic immune microenvironment"
 type: software
+doi: "10.5281/zenodo.24976407"
 authors:
   - family-names: Wang
     given-names: Xi

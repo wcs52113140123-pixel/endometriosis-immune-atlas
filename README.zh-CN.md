@@ -96,7 +96,8 @@ print(risk_note(res))
 ## 许可与引用
 
 代码以 MIT 许可发布（见 `LICENSE`）。第三方数据集仍受其原始提交者设定的条款约束。
-若使用本代码，请按 `CITATION.cff` 引用。
+若使用本代码，请按 `CITATION.cff` 引用。修订稿所对应的代码快照已在 Zenodo 存档：
+https://doi.org/10.5281/zenodo.24976407。
 
 ## 字体
 
