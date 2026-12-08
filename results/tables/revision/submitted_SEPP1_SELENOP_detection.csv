@@ -1,0 +1,9 @@
+source,dataset,cells,n_cells,frac_SEPP1_pos,frac_SELENOP_pos
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE179640,all immune cells,33484,0.0,0.1357962011707084
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE179640,Macrophage,6976,0.0,0.39406536697247707
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE203191,all immune cells,52225,0.0,0.023590234561991382
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE203191,Macrophage,4674,0.0,0.15447154471544716
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE214411,all immune cells,24320,0.06924342105263158,0.0
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE214411,Macrophage,1805,0.40110803324099725,0.0
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE291389,all immune cells,6,0.0,0.8333333333333334
+"checkpoints/immune_annotated.h5ad (submitted immune object; raw = log-normalised, symbols joined without harmonisation)",GSE291389,Macrophage,0,,

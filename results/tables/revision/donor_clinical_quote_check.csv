@@ -1,0 +1,24 @@
+question,source,quote,found_verbatim
+a,huang_cei,"We profiled single-cell RNA transcriptomes of 138 057 endometrial cells from endometriosis patients ( n = 6) and control ( n = 7), respectively, using 10x Genomics platform.",True
+a,huang_cei,We systematically revealed the eutopic endometrial single-cell transcriptome immune landscape in minimal/mild endometriosis and compared it with that of disease-free controls.,True
+a,geo_gse214411,"Single-cell RNA sequence of 138, 057 endometrial cells from 6 endometriosis patients (3 samples from proliferative phase and 3 samples from secretory phase) and 7 control (3 samples from proliferative phase and 4 samples from secretory phase).",True
+a,geo_gse214411,"We profiled the transcriptomes of 128, 243 endometrial cells from 6 infertile minimal/mild endometriosis patients and 4 controls.",True
+a,sarsenova,"including EuE from women with endometriosis (N = 3) and EuE from women without endometriosis (controls, N = 3) in the proliferative phase of menstrual cycle",True
+b,shih,Five subjects were pooled together into a single 10X lane with at least one of each phenotype per run with a total of 8 runs for ME-tissue and 3 runs of whole ME.,True
+b,shih,"Individuals were demultiplexed via Demuxlet [19] using genotypes taken from SNPs on the Illumina GSAv3 genotyping array, run on DNA prepared from neutrophils isolated from ME.",True
+b,shih,"Control subjects living in North America who self-reported no gynecologic history suggestive of a diagnosis of endometriosis (and the absence of polycystic ovarian syndrome, and pelvic inflammatory disease) were recruited mainly via social media and enrolled as “controls” (N = 9).",True
+b,shih,Women with histologically confirmed endometriosis (determined following excision laparoscopic surgery and documented in a pathology report without revised American Society for Reproductive Medicine (rASRM) staging/classification) were enrolled as “endometriosis” subjects (N = 11).,True
+c,duempelmann,"Samples from different menstrual cycle phases were included, as were mild (rASRM stages I-II, mild-ENDO) and severe (rASRM stages III-IV, severe-ENDO) endometriosis cases (Fig. 1b).",True
+c,duempelmann,Any donors taking exogenous hormones within 3 months before surgery were excluded,True
+control_def,tan,visual inspection of absence of endometriosis (via laparoscopy with expert surgical evaluation of endometriosis absence),True
+control_def,tan,"The majority of the patients (in both control and endometriosis cohorts) were treated with similar hormonal treatments at the time of sample collection, and as detailed in Supplementary Table 1.",True
+control_def,fonseca,"From a cohort of 17 patients with endometriosis and 4 patients without endometriosis, 54 specimens were collected",True
+control_def,fonseca,10 eutopic endometrium samples (7 from patients with endometriosis and 3 from patients without endometriosis) and 4 uninvolved ovary tissues (2 from patients with endometriosis and 2 from controls),True
+control_def,fonseca,Four of 32 peritoneal specimens were suspicious for endometriosis during surgery but had no endometriosis detected (patient 8: anterior cul-de-sac and rectal serosa; patient 10: bladder and left uterosacral ligament),True
+control_def,duempelmann,Donors without endometriosis but with adenomyosis were excluded.,True
+control_def,duempelmann,"During laparoscopy, each donor’s pelvic cavity was visually inspected for endometriotic lesions.",True
+control_def,sarsenova,"All women were in their follicular phase of the menstrual cycle (days 7–11), 33 ± 6.4 years old (mean ± standard deviation), with normal body mass index of 21 ± 1.8 kg/m2 and had not received any hormonal treatments for at least 3 months prior to the time of laparoscopy.",True
+control_def,sarsenova,"According to the revised American Society for Reproductive Medicine classification system71, three women had minimal-mild endometriosis and one woman had moderate-severe endometriosis.",True
+burns,burns,"Based on the limit of quantification, 10 segments were removed with a gene detection rate of lower than 10%",True
+burns,burns,Neither macrophage number nor proximity to the epithelium was altered in lesions compared to eutopic endometrium,True
+burns,burns,"Limited clinical information, including hormonal therapy details, may further influence the interpretation of gene expression profiles.",True

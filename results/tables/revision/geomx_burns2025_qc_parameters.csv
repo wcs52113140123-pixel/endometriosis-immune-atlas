@@ -1,0 +1,28 @@
+item,value,location_in_Burns2025
+minSegmentReads,1000,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+percentTrimmed,80,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+percentStitched,80,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+percentAligned,75,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+percentSaturation,40,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+minNegativeCount,1,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+maxNTCCount,9000,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+minNuclei,20,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+minArea,1000,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+zero counts,shifted to one before QC and transformations,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+probe QC,"outlier probes excluded, then probes collapsed to genes by geometric mean (18,677 genes)","STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+LOQ,"geometric mean x geometric SD^2 of negative probes per segment, minimum 2","STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+segment filter,gene detection rate < 10% removed,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+gene filter,genes detected in < 10% of segments removed,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+normalisation,"Q3 (GeomxTools), log2 for DE","STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+DE model,limma lmFit + eBayes with patient as covariate; BH (decideTests); FDR<0.05,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+software,GeoMx NGS Pipeline v2.3.3.10; GeomxTools v3.2.0; limma v3.54.2,"STAR Methods, Quantification and statistical analysis, 'Spatial data analysis'"
+segments removed (reported),10 (gene detection rate < 10%); 50 kept,"Results, paragraph after Table 1 / Figure 2"
+detection-rate bins (Figure 2A),1-5%: 6; 5-10%: 4; 10-15%: 19; >15%: 31,Figure 2A
+genes kept (reported),"7,945 (detected in >=10% of segments)","Results, paragraph after Table 1 / Figure 2; Figure 2C"
+genes detected in >= x% of segments (Figure 2C),"1%: 15,090; 5%: 9,945; 10%: 7,945; 20%: 5,616; 30%: 4,183; 50%: 2,485",Figure 2C
+macrophage DE (lesion vs eutopic),"148 DEG (35 up, 113 down), FDR < 0.05",Results 'Macrophages are altered in peritoneal lesions'; Table S3
+macrophage number per segment,"not increased in lesions (ratio paired t, p = 0.98)",Figure S5A; Results
+macrophage distance to epithelium,"not different (paired t, p = 0.59)",Figure S5B
+segment areas,shown only as box plots by segment type x tissue; order stroma > epithelium > macrophage,Figure S2; Results
+per-AOI nuclei counts,not published,"main text, Figures S1-S6, Tables S1-S6"
+identity of removed segments,not published (only the bar chart of Figure 2A),Figure 2A

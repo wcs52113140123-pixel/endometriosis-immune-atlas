@@ -1,0 +1,67 @@
+analysis,dataset,donor_status_in_sample_list,field,value,n_donors,of
+P1,GSE179640,endometriosis,hormone_group,hormonal treatment,8,9
+P1,GSE179640,endometriosis,hormone_group,no hormonal treatment reported,1,9
+P1,GSE179640,endometriosis,cycle_phase_as_reported,inactive endometrium,3,9
+P1,GSE179640,endometriosis,cycle_phase_as_reported,exogenous hormonal effect,2,9
+P1,GSE179640,endometriosis,cycle_phase_as_reported,weakly proliferative endometrium,2,9
+P1,GSE179640,endometriosis,cycle_phase_as_reported,menstrual endometrium,1,9
+P1,GSE179640,endometriosis,cycle_phase_as_reported,early secretory endometrium,1,9
+P1,GSE179640,endometriosis,rasrm_stage,4,7,9
+P1,GSE179640,endometriosis,rasrm_stage,3,1,9
+P1,GSE179640,endometriosis,rasrm_stage,2,1,9
+P1,GSE179640,endometriosis,severity_group_as_reported,(blank),9,9
+P1,GSE179640,no endometriosis,hormone_group,hormonal treatment,2,3
+P1,GSE179640,no endometriosis,hormone_group,no hormonal treatment reported,1,3
+P1,GSE179640,no endometriosis,cycle_phase_as_reported,exogenous hormonal effect,1,3
+P1,GSE179640,no endometriosis,cycle_phase_as_reported,weakly proliferative endometrium,1,3
+P1,GSE179640,no endometriosis,cycle_phase_as_reported,proliferative,1,3
+P1,GSE179640,no endometriosis,rasrm_stage,0 (control),3,3
+P1,GSE179640,no endometriosis,severity_group_as_reported,(blank),3,3
+P1,GSE214411,endometriosis,hormone_group,no hormonal treatment reported,6,6
+P1,GSE214411,endometriosis,cycle_phase_as_reported,secretory,3,6
+P1,GSE214411,endometriosis,cycle_phase_as_reported,proliferative,3,6
+P1,GSE214411,endometriosis,rasrm_stage,1,5,6
+P1,GSE214411,endometriosis,rasrm_stage,2,1,6
+P1,GSE214411,endometriosis,severity_group_as_reported,(blank),6,6
+P1,GSE214411,no endometriosis,hormone_group,no hormonal treatment reported,4,4
+P1,GSE214411,no endometriosis,cycle_phase_as_reported,secretory,2,4
+P1,GSE214411,no endometriosis,cycle_phase_as_reported,proliferative,2,4
+P1,GSE214411,no endometriosis,rasrm_stage,0 (control),4,4
+P1,GSE214411,no endometriosis,severity_group_as_reported,(blank),4,4
+P1,GSE266265,endometriosis,hormone_group,no hormonal treatment reported,35,35
+P1,GSE266265,endometriosis,cycle_phase_as_reported,proliferative,15,35
+P1,GSE266265,endometriosis,cycle_phase_as_reported,periovulatory,13,35
+P1,GSE266265,endometriosis,cycle_phase_as_reported,secretory_mid,5,35
+P1,GSE266265,endometriosis,cycle_phase_as_reported,secretory_early,2,35
+P1,GSE266265,endometriosis,rasrm_stage,(blank),35,35
+P1,GSE266265,endometriosis,severity_group_as_reported,severe-ENDO,20,35
+P1,GSE266265,endometriosis,severity_group_as_reported,mild-ENDO,15,35
+P1,GSE266265,no endometriosis,hormone_group,no hormonal treatment reported,25,25
+P1,GSE266265,no endometriosis,cycle_phase_as_reported,proliferative,13,25
+P1,GSE266265,no endometriosis,cycle_phase_as_reported,periovulatory,5,25
+P1,GSE266265,no endometriosis,cycle_phase_as_reported,secretory_late,3,25
+P1,GSE266265,no endometriosis,cycle_phase_as_reported,secretory_early,2,25
+P1,GSE266265,no endometriosis,cycle_phase_as_reported,secretory_mid,2,25
+P1,GSE266265,no endometriosis,rasrm_stage,(blank),25,25
+P1,GSE266265,no endometriosis,severity_group_as_reported,non-ENDO,25,25
+S2,GSE179640,endometriosis,hormone_group,hormonal treatment,7,8
+S2,GSE179640,endometriosis,hormone_group,no hormonal treatment reported,1,8
+S2,GSE179640,endometriosis,cycle_phase_as_reported,weakly proliferative endometrium,2,8
+S2,GSE179640,endometriosis,cycle_phase_as_reported,exogenous hormonal effect,2,8
+S2,GSE179640,endometriosis,cycle_phase_as_reported,inactive endometrium,2,8
+S2,GSE179640,endometriosis,cycle_phase_as_reported,menstrual endometrium,1,8
+S2,GSE179640,endometriosis,cycle_phase_as_reported,early secretory endometrium,1,8
+S2,GSE179640,endometriosis,rasrm_stage,4,6,8
+S2,GSE179640,endometriosis,rasrm_stage,3,1,8
+S2,GSE179640,endometriosis,rasrm_stage,2,1,8
+S2,GSE179640,endometriosis,severity_group_as_reported,(blank),8,8
+S2,GSE213216,endometriosis,hormone_group,no hormonal treatment reported,3,3
+S2,GSE213216,endometriosis,cycle_phase_as_reported,Follicular,2,3
+S2,GSE213216,endometriosis,cycle_phase_as_reported,Luteal,1,3
+S2,GSE213216,endometriosis,rasrm_stage,Stage 2,2,3
+S2,GSE213216,endometriosis,rasrm_stage,Stage 4,1,3
+S2,GSE213216,endometriosis,severity_group_as_reported,(blank),3,3
+S2,GSE247695,endometriosis,hormone_group,no hormonal treatment reported,4,4
+S2,GSE247695,endometriosis,cycle_phase_as_reported,follicular (cycle days 7-11),4,4
+S2,GSE247695,endometriosis,rasrm_stage,(blank),4,4
+S2,GSE247695,endometriosis,severity_group_as_reported,(blank),4,4

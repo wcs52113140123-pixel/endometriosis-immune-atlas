@@ -1,0 +1,222 @@
+{
+ "name": "FigureS7",
+ "canvas_width_in": 6.442,
+ "check": {
+  "figure": "FigureS7",
+  "width_mm": 179.7,
+  "height_mm": 172.5,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.1966472222222,
+  172.34923055555555
+ ],
+ "pdf_fonts": [
+  "FAGARN+LiberationSans-Bold",
+  "MXZUFY+LiberationSans-Italic",
+  "DTKLIO+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS7.pdf",
+  "tif": "results/figures/revision/final/FigureS7.tif",
+  "png": "results/figures/revision/final/FigureS7.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/geomx_segment_qc.csv"
+   ],
+   "columns": [
+    "segment",
+    "tissue",
+    "gene_detection_rate",
+    "qc_pass"
+   ],
+   "filters": "all 60 segments; open = qc_pass False"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/geomx_patient_level_values.csv",
+    "results/tables/revision/geomx_paired_tests.csv"
+   ],
+   "columns": [
+    "m2_sc8__submitted_all60",
+    "n_up",
+    "p_wilcoxon_exact_2sided"
+   ],
+   "filters": "segment Macrophages, all 60 segments as submitted; test row analysis SP5"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/geomx_patient_level_values.csv",
+    "results/tables/revision/geomx_paired_tests.csv"
+   ],
+   "columns": [
+    "stromal3/mesothelial3/epithelial2__submitted_all60",
+    "diffs",
+    "p_wilcoxon_exact_2sided"
+   ],
+   "filters": "segment Macrophages; per-patient lesion - eutopic (checked against the stored diffs); test rows analysis SP7, data_version submitted_all60"
+  },
+  "D": {
+   "sources": [
+    "results/tables/revision/geomx_macrophage_paired_DE.csv",
+    "results/tables/revision/geomx_macrophage_paired_DE_summary.csv"
+   ],
+   "columns": [
+    "gene",
+    "log2FC_lesion_minus_eutopic",
+    "p_paired_t",
+    "q_BH",
+    "in_composite9",
+    "n_q_lt_005",
+    "min_q",
+    "n_genes_tested"
+   ],
+   "filters": "all 7,405 LOQ-passing genes (submitted data, 5 pairs); the 8 tested composite genes labelled (IL10 fails the LOQ filter and is not tested)"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Segment QC: 10 of 60 segments below 10% detection"
+   ],
+   "labels": [
+    "Genes detected (%)"
+   ],
+   "texts": [
+    "Macrophage",
+    "Stroma",
+    "Epithelium",
+    "10 segments per group. Dashed: the authors' 10% threshold (Burns et al. 2025);\nopen: segments below it."
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic\n5 fail",
+    "Lesion\n1 fail",
+    "Eutopic\n1 fail",
+    "Lesion\n1 fail",
+    "Eutopic\n1 fail",
+    "Lesion\n1 fail"
+   ],
+   "yticks": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ]
+  },
+  "B": {
+   "title": [
+    "SP5: single-cell M2 programme"
+   ],
+   "labels": [
+    "M2 programme score (z)"
+   ],
+   "texts": [
+    "2756",
+    "5322",
+    "12529",
+    "4909",
+    "9997",
+    "4/5 up\nP = 0.1875"
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic",
+    "Lesion"
+   ],
+   "yticks": [
+    "\u22121.0",
+    "\u22120.5",
+    "0.0",
+    "0.5",
+    "1.0",
+    "1.5",
+    "2.0"
+   ]
+  },
+  "C": {
+   "title": [
+    "SP7: contamination scores"
+   ],
+   "labels": [
+    "Lesion \u2212 eutopic, per patient"
+   ],
+   "texts": [
+    "P = 0.625",
+    "P = 0.625",
+    "P = 0.4375",
+    "Stromal: DCN, COL1A1, PDGFRA; mesothelial: MSLN, UPK3B,\nCALB2; epithelial: EPCAM, KRT8. * Mesothelial genes are below\nthe limit of quantification in almost every segment."
+   ],
+   "legend": [],
+   "xticks": [
+    "Stromal",
+    "Mesothelial*",
+    "Epithelial"
+   ],
+   "yticks": [
+    "\u22121.5",
+    "\u22121.0",
+    "\u22120.5",
+    "0.0",
+    "0.5",
+    "1.0",
+    "1.5"
+   ]
+  },
+  "D": {
+   "title": [
+    "SP6: paired differential expression"
+   ],
+   "labels": [
+    "log\u2082 fold change, lesion \u2212 eutopic",
+    "\u2212log\u2081\u2080 P (paired t)"
+   ],
+   "texts": [
+    "MRC1",
+    "MSR1",
+    "MERTK",
+    "C1QA",
+    "TGFB1",
+    "C1QB",
+    "STAB1",
+    "CD163",
+    "7,405 genes, 5 pairs\nBH q < 0.05: 0 genes\nlowest q = 0.893",
+    "P = 0.05"
+   ],
+   "legend": [],
+   "xticks": [
+    "\u22124",
+    "\u22122",
+    "0",
+    "2",
+    "4"
+   ],
+   "yticks": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/geomx_macrophage_paired_DE.csv",
+  "results/tables/revision/geomx_macrophage_paired_DE_summary.csv",
+  "results/tables/revision/geomx_paired_tests.csv",
+  "results/tables/revision/geomx_patient_level_values.csv",
+  "results/tables/revision/geomx_segment_qc.csv"
+ ],
+ "notes": []
+}

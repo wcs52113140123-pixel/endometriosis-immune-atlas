@@ -1,0 +1,37 @@
+scope,comparison,category,n_studies,of
+all included,composition,"not tested, unit unclear",16,48
+all included,composition,"not tested, pooled-cell proportions described",10,48
+all included,composition,no composition comparison (state only),6,48
+all included,composition,"not tested, per-sample values shown",6,48
+all included,composition,"tested, sample/donor as unit",5,48
+all included,composition,"tested, cells pooled",3,48
+all included,composition,"tested, cell-level model (donor term not stated)",1,48
+all included,composition,"tested, unit unclear",1,48
+all included,state,cells pooled,24,48
+all included,state,unclear,12,48
+all included,state,pseudobulk / donor level,6,48
+all included,state,no state comparison,4,48
+all included,state,mixed model with donor effect,2,48
+new data (with or without public data),composition,"not tested, unit unclear",5,20
+new data (with or without public data),composition,"not tested, pooled-cell proportions described",4,20
+new data (with or without public data),composition,"not tested, per-sample values shown",3,20
+new data (with or without public data),composition,"tested, sample/donor as unit",3,20
+new data (with or without public data),composition,"tested, cells pooled",2,20
+new data (with or without public data),composition,no composition comparison (state only),2,20
+new data (with or without public data),composition,"tested, cell-level model (donor term not stated)",1,20
+new data (with or without public data),state,cells pooled,11,20
+new data (with or without public data),state,unclear,4,20
+new data (with or without public data),state,pseudobulk / donor level,2,20
+new data (with or without public data),state,mixed model with donor effect,2,20
+new data (with or without public data),state,no state comparison,1,20
+public data only,composition,"not tested, unit unclear",11,28
+public data only,composition,"not tested, pooled-cell proportions described",6,28
+public data only,composition,no composition comparison (state only),4,28
+public data only,composition,"not tested, per-sample values shown",3,28
+public data only,composition,"tested, sample/donor as unit",2,28
+public data only,composition,"tested, unit unclear",1,28
+public data only,composition,"tested, cells pooled",1,28
+public data only,state,cells pooled,13,28
+public data only,state,unclear,8,28
+public data only,state,pseudobulk / donor level,4,28
+public data only,state,no state comparison,3,28

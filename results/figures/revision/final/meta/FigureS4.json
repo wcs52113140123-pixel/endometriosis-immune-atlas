@@ -1,0 +1,231 @@
+{
+ "name": "FigureS4",
+ "canvas_width_in": 7.0144,
+ "check": {
+  "figure": "FigureS4",
+  "width_mm": 179.9,
+  "height_mm": 233.3,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.66760555555555,
+  233.24890555555552
+ ],
+ "pdf_fonts": [
+  "CDTCPE+LiberationSans",
+  "CQJXMA+LiberationSans-Bold"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS4.pdf",
+  "tif": "results/figures/revision/final/FigureS4.tif",
+  "png": "results/figures/revision/final/FigureS4.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/P1_treg_eutopic_vs_control.csv",
+    "results/tables/revision/addendumB_P1_S1_sample73.csv",
+    "results/tables/revision/S4_sample_level_glmm.csv",
+    "results/tables/revision/S5_robustness.csv",
+    "results/tables/revision/S7_cycle_phase_sensitivity.csv"
+   ],
+   "columns": [
+    "set",
+    "analysis",
+    "state",
+    "OR/estimate",
+    "ci_lo",
+    "ci_hi",
+    "p",
+    "n_control",
+    "n_eutopic"
+   ],
+   "filters": "primary = rows with set 'conditional' (N5-N7 included), sensitivity = rows with set 'primary' (N5-N7 excluded); P1 rows = 'P1 donor-level quasi-binomial GLM (cohort fixed effect)', cohort 'all'; sample73 row = set 'primary without sample73', state Treg (primary set only); S5a shown as z (no interval); archived code rule not estimable"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/addendumB_mast_sensitivity.csv",
+    "results/tables/revision/S1_all_states_P1_design.csv"
+   ],
+   "columns": [
+    "analysis",
+    "cohort",
+    "estimate",
+    "ci_lo",
+    "ci_hi",
+    "p",
+    "n_control",
+    "n_eutopic",
+    "OR",
+    "p_BH"
+   ],
+   "filters": "all five rows of addendumB_mast_sensitivity.csv (30 v 41 donors = primary set) plus the S1 row set = 'conditional', state = Mast; x axis 0.3-32 (log); every interval, including GSE214411 (upper limit 29.47), is drawn in full"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Every P1-type estimate of the Treg difference"
+   ],
+   "labels": [
+    "Odds ratio or ratio, eutopic vs control (S5e: severe vs mild)"
+   ],
+   "texts": [
+    "Analysis",
+    "Donors",
+    "Estimate (95% CI)",
+    "P",
+    "P1 quasi-binomial GLM",
+    "30 v 41",
+    "1.25 (0.96\u20131.62)",
+    "0.094",
+    "27 v 41",
+    "1.24 (0.93\u20131.64)",
+    "0.14",
+    "P1 without sample73 (Addendum B)",
+    "29 v 41",
+    "1.26 (0.97\u20131.63)",
+    "0.088",
+    "S4 sample-level binomial GLMM",
+    "30 v 41",
+    "0.95 (0.61\u20131.49)",
+    "0.84",
+    "27 v 41",
+    "0.94 (0.58\u20131.52)",
+    "0.80",
+    "S5a van Elteren rank test",
+    "30 v 41",
+    "z = \u22120.35",
+    "0.73",
+    "27 v 41",
+    "z = \u22120.61",
+    "0.54",
+    "S5b log(Treg % + 0.1), ratio",
+    "30 v 41",
+    "0.87 (0.46\u20131.62)",
+    "0.65",
+    "27 v 41",
+    "0.86 (0.44\u20131.65)",
+    "0.64",
+    "S5b log(Treg % + 0.5), ratio",
+    "30 v 41",
+    "0.90 (0.62\u20131.31)",
+    "0.59",
+    "27 v 41",
+    "0.90 (0.61\u20131.32)",
+    "0.58",
+    "S5c Treg = FOXP3+ CD3+ cells",
+    "30 v 41",
+    "1.34 (0.90\u20132.00)",
+    "0.14",
+    "27 v 41",
+    "1.32 (0.86\u20132.02)",
+    "0.19",
+    "Archived code's Treg rule",
+    "30 v 41",
+    "not estimable",
+    "\u2013",
+    "S5d without GSE266265",
+    "10 v 15",
+    "1.36 (0.96\u20131.91)",
+    "0.077",
+    "7 v 15",
+    "1.36 (0.92\u20132.03)",
+    "0.12",
+    "S5e severe vs mild (GSE266265)",
+    "12 v 14",
+    "1.32 (0.41\u20134.23)",
+    "0.62",
+    "S7 + predicted cycle phase",
+    "30 v 41",
+    "1.32 (1.02\u20131.71)",
+    "0.039",
+    "27 v 41",
+    "1.34 (1.00\u20131.78)",
+    "0.046",
+    "S7 reference, no covariate",
+    "30 v 41",
+    "1.25 (0.96\u20131.62)",
+    "0.094",
+    "27 v 41",
+    "1.24 (0.93\u20131.64)",
+    "0.14",
+    "One marker: the estimate does not depend on N5\u2013N7 (S5e uses GSE266265 only) or exists only in the\nprimary set (sample73). Archived code's rule: 0 cells labelled Treg, so P1 cannot be estimated.\nS5a: z > 0 means higher in eutopic endometrium."
+   ],
+   "legend": [
+    "Primary (N5\u2013N7 included)",
+    "Sensitivity (N5\u2013N7 excluded)"
+   ],
+   "xticks": [
+    "0.5",
+    "1",
+    "2",
+    "4"
+   ],
+   "yticks": []
+  },
+  "B": {
+   "title": [
+    "Mast cells (examined after the analyses were reported; primary set)"
+   ],
+   "labels": [
+    "Mast-cell odds ratio, eutopic vs control"
+   ],
+   "texts": [
+    "GSE179640: quasi-binomial GLM",
+    "3 v 9",
+    "1.83 (0.44\u20137.60)",
+    "0.37",
+    "GSE214411: quasi-binomial GLM",
+    "7 v 6",
+    "6.68 (1.51\u201329.47)",
+    "0.017",
+    "GSE266265: quasi-binomial GLM",
+    "20 v 26",
+    "0.97 (0.35\u20132.70)",
+    "0.95",
+    "All cohorts: S1 GLM (BH q)",
+    "30 v 41",
+    "4.28 (2.28\u20138.06)",
+    "q = 0.00020",
+    "All cohorts: van Elteren rank test",
+    "30 v 41",
+    "z = 1.76",
+    "0.079",
+    "Treg, van Elteren (reference)",
+    "30 v 41",
+    "z = \u22120.35",
+    "0.73"
+   ],
+   "legend": [],
+   "xticks": [
+    "0.5",
+    "1",
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "yticks": []
+  }
+ },
+ "inputs": [
+  "results/tables/revision/P1_treg_eutopic_vs_control.csv",
+  "results/tables/revision/S1_all_states_P1_design.csv",
+  "results/tables/revision/S4_sample_level_glmm.csv",
+  "results/tables/revision/S5_robustness.csv",
+  "results/tables/revision/S7_cycle_phase_sensitivity.csv",
+  "results/tables/revision/addendumB_P1_S1_sample73.csv",
+  "results/tables/revision/addendumB_mast_sensitivity.csv"
+ ],
+ "notes": []
+}

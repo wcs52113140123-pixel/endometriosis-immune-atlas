@@ -1,0 +1,7 @@
+gsm	status	path
+GSM6574513	present	$EAOC_SCRATCH_ROOT/immune/raw/GSE213216/GSM6574513
+GSM6574539	fetched (tarball -> filtered mtx folder)	$EAOC_SCRATCH_ROOT/immune/raw/GSE213216/GSM6574539
+GSM6634272	NOT IN GEO (supplementary_file = NONE; raw reads only: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX17867084)	
+GSM6634273	NOT IN GEO (supplementary_file = NONE; raw reads only: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX17867085)	
+GSM6634274	NOT IN GEO (supplementary_file = NONE; raw reads only: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX17867086)	
+GSM6690474	fetched (10x mtx folder)	$EAOC_SCRATCH_ROOT/immune/raw/GSE213216/GSM6690474

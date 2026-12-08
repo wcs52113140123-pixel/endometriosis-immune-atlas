@@ -1,0 +1,188 @@
+{
+ "name": "FigureS3",
+ "canvas_width_in": 6.2649,
+ "check": {
+  "figure": "FigureS3",
+  "width_mm": 179.7,
+  "height_mm": 160.5,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.01708333333332,
+  160.33961666666664
+ ],
+ "pdf_fonts": [
+  "EKZFVT+LiberationSans-Bold",
+  "DOQJAF+LiberationSans-Italic",
+  "BIWEZL+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS3.pdf",
+  "tif": "results/figures/revision/final/FigureS3.tif",
+  "png": "results/figures/revision/final/FigureS3.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/immune_subclusters.csv"
+   ],
+   "columns": [
+    "leiden_subcluster",
+    "state_planrule",
+    "treg5_programme_mean"
+   ],
+   "filters": "all 28 subclusters sorted by treg5_programme_mean; tick label = subcluster and its plan-rule state"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/immune_subcluster_markers.csv"
+   ],
+   "columns": [
+    "leiden_subcluster",
+    "gene",
+    "frac_pos"
+   ],
+   "filters": "genes FOXP3, IL2RA, CTLA4, IKZF2, TNFRSF18; diamond = Treg subcluster (13), dots = the other 27 subclusters"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/immune_treg_vs_submitted.csv",
+    "results/tables/revision/immune_treg_vs_submitted_summary.json"
+   ],
+   "columns": [
+    "dataset_new",
+    "Treg_pct",
+    "Treg_pct_new",
+    "spearman_rho_treg_pct (per cohort and overall)"
+   ],
+   "filters": "all 81 overlapping samples; dashed line = identity"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Five-gene Treg score per immune subcluster (28 subclusters, plan-text rule)"
+   ],
+   "labels": [
+    "Treg score (mean)"
+   ],
+   "texts": [
+    "subcluster 13 (Treg): 0.368; next highest 0.165 (subcluster 23)"
+   ],
+   "legend": [],
+   "xticks": [
+    "13 Treg",
+    "23 CD4 T",
+    "22 NK",
+    "21 NK",
+    "4 NK",
+    "6 Plasma",
+    "26 Mast",
+    "9 Monocyte",
+    "10 CD4 T",
+    "25 NK",
+    "14 CD4 T",
+    "18 CD4 T",
+    "16 CD4 T",
+    "7 CD4 T",
+    "24 B",
+    "11 CD4 T",
+    "3 cDC",
+    "15 CD4 T",
+    "17 NK",
+    "5 NK",
+    "8 CD8 T",
+    "2 Macrophage",
+    "19 NK",
+    "12 CD8 T",
+    "1 Macrophage",
+    "0 Monocyte",
+    "27 pDC",
+    "20 Macrophage"
+   ],
+   "yticks": [
+    "\u22120.2",
+    "0.0",
+    "0.2"
+   ]
+  },
+  "B": {
+   "title": [
+    "Treg markers detected per cell"
+   ],
+   "labels": [
+    "Cells detecting the gene"
+   ],
+   "texts": [
+    "0.23",
+    "0.29",
+    "0.47",
+    "0.25",
+    "0.39"
+   ],
+   "legend": [
+    "Treg subcluster (13)",
+    "Other 27 subclusters"
+   ],
+   "xticks": [
+    "FOXP3",
+    "IL2RA",
+    "CTLA4",
+    "IKZF2",
+    "TNFRSF18"
+   ],
+   "yticks": [
+    "0.0",
+    "0.2",
+    "0.4",
+    "0.6",
+    "0.8"
+   ]
+  },
+  "C": {
+   "title": [
+    "Per-sample Treg %, rebuilt vs submitted"
+   ],
+   "labels": [
+    "Submitted Treg (% of immune cells)",
+    "Rebuilt Treg\n(% of immune cells)"
+   ],
+   "texts": [
+    "all 81 samples:\n\u03c1 = 0.46"
+   ],
+   "legend": [
+    "GSE179640 (n = 31, \u03c1 = 0.90)",
+    "GSE213216 (n = 40, \u03c1 = 0.60)",
+    "GSE214411 (n = 10, \u03c1 = 0.96)"
+   ],
+   "xticks": [
+    "0",
+    "4",
+    "8",
+    "12"
+   ],
+   "yticks": [
+    "0",
+    "4",
+    "8",
+    "12"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/immune_subcluster_markers.csv",
+  "results/tables/revision/immune_subclusters.csv",
+  "results/tables/revision/immune_treg_vs_submitted.csv",
+  "results/tables/revision/immune_treg_vs_submitted_summary.json"
+ ],
+ "notes": []
+}

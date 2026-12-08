@@ -1,0 +1,50 @@
+{
+ "n_cells": 1119371,
+ "n_samples": 169,
+ "n_genes_after_filter": 40647,
+ "n_hvg": 3000,
+ "n_leiden": 31,
+ "shared_cells_with_submitted_atlas": 315787,
+ "lineage_agreement_shared_cells": 0.9468534170184333,
+ "submitted_cells_not_in_rebuild": 28723,
+ "submitted_cells_not_in_rebuild_by_dataset": {
+  "GSE179640": 15099,
+  "GSE224333": 8699,
+  "GSE291389": 4925
+ },
+ "gene_space": {
+  "genes_union_before_filter": 46085,
+  "genes_after_min_cells_10": 40647,
+  "genes_in_all_six_cohort_feature_lists": 23392,
+  "genes_in_all_six_and_after_filter": 23359,
+  "per_cohort_feature_count": {
+   "GSE213216": 37407,
+   "GSE179640": 37407,
+   "GSE203191": 33538,
+   "GSE214411": 33694,
+   "GSE247695": 36601,
+   "GSE266265": 34718
+  },
+  "n_hvg": 3000
+ },
+ "lineages_rebuilt": {
+  "Stromal_Fib": 678587,
+  "T_NK": 170317,
+  "Epithelial": 101024,
+  "Endothelial": 60293,
+  "Myeloid": 53416,
+  "SmoothMuscle": 39078,
+  "B_Plasma": 13713,
+  "Mast": 2943
+ },
+ "lineages_submitted_full_atlas": {
+  "Stromal_Fib": 123717,
+  "Epithelial": 78806,
+  "T_NK": 73235,
+  "Myeloid": 29252,
+  "Endothelial": 20696,
+  "SmoothMuscle": 11256,
+  "B_Plasma": 5892,
+  "Mast": 1656
+ }
+}

@@ -1,0 +1,6 @@
+analysis,cohort,estimate,ci_lo,ci_hi,p,n_control,n_eutopic
+"van Elteren stratified rank test, Mast proportion (z > 0 = higher in eutopic)",all,1.75908908242311,,,0.078562378982126,30,41
+"per-cohort quasi-binomial GLM, Mast",GSE179640,1.83093138309314,0.441068996203906,7.60042024818625,0.36606471965005,3,9
+"per-cohort quasi-binomial GLM, Mast",GSE214411,6.67986864648772,1.51423656612117,29.4674201724164,0.0167789317228546,7,6
+"per-cohort quasi-binomial GLM, Mast",GSE266265,0.96762451908799,0.346656595281741,2.70093580414733,0.948773083142407,20,26
+"van Elteren stratified rank test, Treg proportion (reference)",all,-0.345708229153068,,,0.729561999206761,30,41

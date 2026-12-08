@@ -1,0 +1,227 @@
+{
+ "name": "FigureS6",
+ "canvas_width_in": 6.4013,
+ "check": {
+  "figure": "FigureS6",
+  "width_mm": 179.9,
+  "height_mm": 221.3,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  178.9920361111111,
+  221.31125833333334
+ ],
+ "pdf_fonts": [
+  "FAGARN+LiberationSans-Bold",
+  "CWDBEP+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS6.pdf",
+  "tif": "results/figures/revision/final/FigureS6.tif",
+  "png": "results/figures/revision/final/FigureS6.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/benchmark_B4_ties.csv"
+   ],
+   "columns": [
+    "mwu_path",
+    "n_sig_donor_submitted",
+    "n_sig_donor_tieaware",
+    "n_significance_calls_changed",
+    "fpr_donor_median_submitted",
+    "fpr_donor_median_tieaware",
+    "share_not_upheld_restricted_submitted",
+    "share_not_upheld_restricted_tieaware"
+   ],
+   "filters": "all three rows (exact, normal, all)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/benchmark_B4_weighting.csv"
+   ],
+   "columns": [
+    "weighting",
+    "n_units",
+    "fpr_pooled_median",
+    "fpr_donor_median",
+    "fpr_qb_wald_median",
+    "share_not_upheld_restricted"
+   ],
+   "filters": "all three rows"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/benchmark_B4_donor_reuse.csv"
+   ],
+   "columns": [
+    "metric",
+    "value"
+   ],
+   "filters": "metrics settings_sharing_their_control_arm_with_another_setting, settings_with_a_donor_in_both_arms, settings_with_no_primary_cells, settings_all_cells_primary (each / analysed_settings); donors_in_more_than_one_setting / distinct_donors_dataset_level; persons_in_more_than_one_dataset / distinct_persons_collection_level; percentages = trivial ratios of stored counts"
+  },
+  "D": {
+   "sources": [
+    "results/tables/revision/benchmark_B5_dementia_split.csv"
+   ],
+   "columns": [
+    "group",
+    "n_settings",
+    "n_comparisons",
+    "types_tested_per_setting_median",
+    "fpr_pooled_median",
+    "fpr_pooled_q1",
+    "fpr_pooled_q3",
+    "fpr_donor_median",
+    "fpr_qb_wald_median"
+   ],
+   "filters": "all three rows"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Ties: tie-aware vs submitted calls"
+   ],
+   "labels": [
+    "Donor-level significant\ncomparisons"
+   ],
+   "texts": [
+    "6 calls\nchanged",
+    "89 calls\nchanged",
+    "95 calls\nchanged",
+    "Exact path: both arms \u2264 12 donors;\nnormal path: an arm > 12 donors.\nDonor FPR median 0.042 \u2192 0.045;\nnot upheld (restricted) 68.0% \u2192 66.3%"
+   ],
+   "legend": [
+    "As submitted (no tie correction)",
+    "Tie-aware"
+   ],
+   "xticks": [
+    "Exact\npath",
+    "Normal\npath",
+    "All"
+   ],
+   "yticks": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000"
+   ]
+  },
+  "B": {
+   "title": [
+    "Weighting: comparisons, settings, datasets"
+   ],
+   "labels": [
+    "Median FPR",
+    "Not upheld (%)"
+   ],
+   "texts": [
+    "Per comparison",
+    "6,111 units",
+    "Per setting",
+    "523 units",
+    "Per dataset",
+    "244 units",
+    "0.836",
+    "0.790",
+    "0.796",
+    "68.0%",
+    "70.4%",
+    "68.6%"
+   ],
+   "legend": [
+    "Pooled-cell \u03c7\u00b2",
+    "Donor-level Mann\u2013Whitney",
+    "Quasi-binomial (Wald)"
+   ],
+   "xticks": [
+    "0",
+    "0.5",
+    "1",
+    "0",
+    "50",
+    "100"
+   ],
+   "yticks": []
+  },
+  "C": {
+   "title": [
+    "Donor and cell reuse across the 523 analysed settings"
+   ],
+   "labels": [
+    "% of settings, donors or persons"
+   ],
+   "texts": [
+    "Settings sharing their whole control arm",
+    "Settings with one donor in both arms",
+    "Settings of duplicated cells only",
+    "Settings of primary cells only",
+    "Donors in more than one setting",
+    "Persons in more than one dataset*",
+    "Donors in both arms: 821. Comparisons in settings that share a control arm: 3,546 of 6,111;\nup to 21 settings share one control arm. * Assumes one donor label within a Census collection is one person.",
+    "224/523 settings (42.8%)",
+    "108/523 settings (20.7%)",
+    "292/523 settings (55.8%)",
+    "179/523 settings (34.2%)",
+    "3,590/15,286 donors (23.5%)",
+    "1,684/5,721 persons (29.4%)"
+   ],
+   "legend": [],
+   "xticks": [
+    "0",
+    "25",
+    "50"
+   ],
+   "yticks": []
+  },
+  "D": {
+   "title": [
+    "The dementia exception is carried by single-type settings"
+   ],
+   "labels": [
+    "Median FPR (pooled: line = IQR)"
+   ],
+   "texts": [
+    "Dementia, single-type settings",
+    "96 settings, 96 comparisons; 1 type(s)/setting",
+    "Dementia, multi-type settings",
+    "5 settings, 96 comparisons; 18 type(s)/setting",
+    "Other 11 diseases with \u2265 100 comparisons",
+    "160 settings, 2,698 comparisons; 26 type(s)/setting",
+    "all three tests: 0.000",
+    "0.745",
+    "donor 0.050",
+    "0.851",
+    "donor 0.041"
+   ],
+   "legend": [],
+   "xticks": [
+    "0",
+    "0.25",
+    "0.50",
+    "0.75",
+    "1"
+   ],
+   "yticks": []
+  }
+ },
+ "inputs": [
+  "results/tables/revision/benchmark_B4_donor_reuse.csv",
+  "results/tables/revision/benchmark_B4_ties.csv",
+  "results/tables/revision/benchmark_B4_weighting.csv",
+  "results/tables/revision/benchmark_B5_dementia_split.csv"
+ ],
+ "notes": []
+}

@@ -1,0 +1,6 @@
+exclusion_category,n_studies,pmids
+I3: single-cell data not used for any comparison between endometriosis-defined groups,14,35069565;36547083;37860112;38115253;38370978;38850428;39587559;41127572;42040898;42064072;42141251;42196513;42713565;42978900
+I2: material outside the pre-specified list (follicular fluid / oocytes),2,40693455;42411754
+I2: no single-cell or single-nucleus RNA-seq data analysed,1,42745853
+I2: single-cell data not from endometriosis-related material (Asherman syndrome organoids),1,41462508
+I3: endometrioma used only as a comparator along an ovarian clear-cell carcinoma series,1,40764744

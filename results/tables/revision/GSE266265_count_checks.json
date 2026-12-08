@@ -1,0 +1,23 @@
+{
+  "n_genes": 34727,
+  "n_cells": 466371,
+  "nnz": 1188298946,
+  "min": 1.00004049e-08,
+  "max": 3919,
+  "median_nonzero": 1,
+  "frac_nonzero_noninteger": 0.08635106,
+  "frac_nonzero_lt1": 0.0733833,
+  "colsum_quantiles": {
+    "0%": 469.04761938,
+    "5%": 1635.91258381,
+    "50%": 4604.15776457,
+    "95%": 12333.95181542,
+    "100%": 50686.02440797
+  },
+  "ncount_rna_present": true,
+  "sct_comparison": "RNA vs SCT counts on 200 cells x 34727 shared genes: identical=FALSE, mean |diff|=0.3031",
+  "max_abs_diff_colsum_vs_nCount_RNA": 0,
+  "counts_identical_to_data_layer_200cells": true,
+  "lognorm_check_max_abs_diff": 843.29194067,
+  "colsum_cv": 0.65456238
+}

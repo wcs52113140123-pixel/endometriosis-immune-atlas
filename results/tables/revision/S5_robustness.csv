@@ -1,0 +1,15 @@
+analysis,estimate,ci_lo,ci_hi,p,n_control,n_eutopic,note,set
+S5a van Elteren stratified rank test (Treg proportion; z > 0 = higher in eutopic),-0.611862589240478,,,0.5406286751425,27,41,strata: 3,primary
+S5b linear model log(Treg % + 0.1) ~ group + cohort (estimate = ratio exp(beta)),0.857844494410206,0.4448270433663,1.65434450886997,0.642497199352728,27,41,beta = -0.1533,primary
+S5b linear model log(Treg % + 0.5) ~ group + cohort (estimate = ratio exp(beta)),0.897559542687841,0.60826929986421,1.324434971237,0.580869514518928,27,41,beta = -0.1081,primary
+"S5c P1 model, Treg = FOXP3+ CD3+ T/NK cells (clustering-independent)",1.32218378885327,0.864695236760807,2.02171805416105,0.193593084245843,27,41,"pooled % control 1.424, eutopic 1.896",primary
+P1 model with the archived code's Treg rule (marker-set argmax; requested primary rule),,,,,27,41,"not estimable; Treg cells: 0 control, 0 case",primary
+S5d P1 without GSE266265,1.36217233576779,0.915219932552624,2.02739626436662,0.120260443263078,7,15,"",primary
+S5e GSE266265 severe vs mild endometriosis (OR severe/mild; exploratory),1.32350537301527,0.413949412691818,4.23159550102896,0.623223368311737,12,14,"n_control = mild donors, n_eutopic = severe donors",primary
+S5a van Elteren stratified rank test (Treg proportion; z > 0 = higher in eutopic),-0.345708229153068,,,0.729561999206761,30,41,strata: 3,conditional
+S5b linear model log(Treg % + 0.1) ~ group + cohort (estimate = ratio exp(beta)),0.865131830511315,0.462667932655427,1.61768955948211,0.645560391189746,30,41,beta = -0.1449,conditional
+S5b linear model log(Treg % + 0.5) ~ group + cohort (estimate = ratio exp(beta)),0.904275798846459,0.623826358937378,1.31080501595395,0.59032549459859,30,41,beta = -0.1006,conditional
+"S5c P1 model, Treg = FOXP3+ CD3+ T/NK cells (clustering-independent)",1.34497273894545,0.904609811062029,1.99970379094461,0.140525304764927,30,41,"pooled % control 1.395, eutopic 1.896",conditional
+P1 model with the archived code's Treg rule (marker-set argmax; requested primary rule),,,,,30,41,"not estimable; Treg cells: 0 control, 0 case",conditional
+S5d P1 without GSE266265,1.35651265690635,0.964209343811171,1.90843057076564,0.077426312566451,10,15,"",conditional
+S5e GSE266265 severe vs mild endometriosis (OR severe/mild; exploratory),1.32350537301527,0.413949412691818,4.23159550102896,0.623223368311737,12,14,"n_control = mild donors, n_eutopic = severe donors",conditional

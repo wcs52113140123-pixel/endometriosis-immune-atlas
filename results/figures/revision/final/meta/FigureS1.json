@@ -1,0 +1,165 @@
+{
+ "name": "FigureS1",
+ "canvas_width_in": 6.9796,
+ "check": {
+  "figure": "FigureS1",
+  "width_mm": 179.7,
+  "height_mm": 230.2,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.83411666666666,
+  230.09119166666667
+ ],
+ "pdf_fonts": [
+  "CCFJON+LiberationSans",
+  "EKZFVT+LiberationSans-Bold"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS1.pdf",
+  "tif": "results/figures/revision/final/FigureS1.tif",
+  "png": "results/figures/revision/final/FigureS1.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/survey_flow.csv"
+   ],
+   "columns": [
+    "step",
+    "n"
+   ],
+   "filters": "all 10 steps; arithmetic of the flow asserted (250-141 = 109; 109-42-1 = 66; 66-18 = 48 = 20+28)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/survey_counts_by_category.csv"
+   ],
+   "columns": [
+    "scope",
+    "comparison",
+    "category",
+    "n_studies",
+    "of"
+   ],
+   "filters": "comparison = composition; bars = scope 'all included' (48); brackets = scope 'new data (with or without public data)' + scope 'public data only'"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/survey_counts_by_category.csv"
+   ],
+   "columns": [
+    "scope",
+    "comparison",
+    "category",
+    "n_studies",
+    "of"
+   ],
+   "filters": "comparison = state; as B"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Survey flow (PubMed, 2026-12-04)"
+   ],
+   "labels": [],
+   "texts": [
+    "Records identified\n(PubMed, 3 search strings)\nn = 250",
+    "Sought for full text\nn = 109",
+    "Full text assessed\nn = 66",
+    "Included\nn = 48",
+    "New single-cell\ndata, n = 20",
+    "Public data\nonly, n = 28",
+    "Excluded at title\nor abstract, n = 141",
+    "Full text not\naccessible, n = 42",
+    "Excluded (material),\nn = 1",
+    "Excluded at full\ntext, n = 18"
+   ],
+   "legend": [],
+   "xticks": [],
+   "yticks": []
+  },
+  "B": {
+   "title": [
+    "Composition: statistical unit (provisional)"
+   ],
+   "labels": [
+    "Studies (new + public data)"
+   ],
+   "texts": [
+    "1  (1 + 0)",
+    "1  (0 + 1)",
+    "3  (2 + 1)",
+    "5  (3 + 2)",
+    "6  (2 + 4)",
+    "6  (3 + 3)",
+    "10  (4 + 6)",
+    "16  (5 + 11)"
+   ],
+   "legend": [],
+   "xticks": [
+    "0",
+    "10",
+    "20"
+   ],
+   "yticks": [
+    "Tested, cell-level model (donor term not stated)",
+    "Tested, unit unclear",
+    "Tested, cells pooled",
+    "Tested, sample/donor as unit",
+    "No composition comparison (state only)",
+    "Not tested, per-sample values shown",
+    "Not tested, pooled-cell proportions described",
+    "Not tested, unit unclear"
+   ]
+  },
+  "C": {
+   "title": [
+    "Expression state: statistical unit (provisional)"
+   ],
+   "labels": [
+    "Studies (new + public data)"
+   ],
+   "texts": [
+    "2  (2 + 0)",
+    "4  (1 + 3)",
+    "6  (2 + 4)",
+    "12  (4 + 8)",
+    "24  (11 + 13)",
+    "Provisional counts: screening, extraction and review were AI-assisted, without independent human review;\n42 records without accessible full text are not counted. Bars: all 48 included studies;\nin brackets: 20 with new single-cell data + 28 with public data only."
+   ],
+   "legend": [
+    "Cells as the unit",
+    "Donor or sample as the unit",
+    "Not tested, unclear or none"
+   ],
+   "xticks": [
+    "0",
+    "10",
+    "20"
+   ],
+   "yticks": [
+    "Mixed model with donor effect",
+    "No state comparison",
+    "Pseudobulk / donor level",
+    "Unclear",
+    "Cells pooled"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/survey_counts_by_category.csv",
+  "results/tables/revision/survey_flow.csv"
+ ],
+ "notes": []
+}

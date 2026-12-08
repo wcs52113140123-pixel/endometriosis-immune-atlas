@@ -1,0 +1,4 @@
+group,n_settings,n_comparisons,n_ctrl_median,n_case_median,cells_per_donor_median,prevalence_median,types_tested_per_setting_median,fpr_pooled_median,fpr_pooled_q1,fpr_pooled_q3,fpr_donor_median,fpr_qb_wald_median,fpr_qb_F_median,tissues,assays,frac_cells_primary_median_over_settings
+dementia: multi-type settings,5,96,44.0,39.0,6049.5,0.017019916063776376,18.0,0.745,0.62825,0.845,0.05,0.0495,0.0515,brain,10x 3' v3; 10x multiome,1.0
+dementia: single-type settings,96,96,30.0,23.5,182.75,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,brain,10x 3' v3; 10x multiome,0.0
+the other 11 diseases with >= 100 comparisons,160,2698,25.0,13.0,3102.0,0.016649769580820817,26.0,0.8505,0.73925,0.922,0.041,0.079,0.095,blood; colon; digestive system; kidney; large intestine; lung; nose; respiratory system; small intestine; stomach,10x 3' transcription profiling; 10x 3' v2; 10x 3' v3; 10x 5' transcription profiling; 10x 5' v1; 10x 5' v2; Seq-Well; Seq-Well S3; Smart-seq2; TruDrop,0.0

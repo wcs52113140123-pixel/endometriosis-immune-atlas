@@ -1,0 +1,69 @@
+{
+ "census_version_requested": "2025-11-08",
+ "cellxgene_census": "1.18.0",
+ "tiledbsoma": "2.3.0",
+ "pyarrow": "25.0.1",
+ "pandas": "2.3.3",
+ "numpy": "2.4.6",
+ "python": "3.11.16",
+ "release_record": {
+  "release_date": null,
+  "release_build": "2025-11-08",
+  "soma": {
+   "uri": "s3://cellxgene-census-public-us-west-2/cell-census/2025-11-08/soma/",
+   "relative_uri": "/cell-census/2025-11-08/soma/",
+   "s3_region": "us-west-2"
+  },
+  "h5ads": {
+   "uri": "s3://cellxgene-census-public-us-west-2/cell-census/2025-11-08/h5ads/",
+   "relative_uri": "/cell-census/2025-11-08/h5ads/",
+   "s3_region": "us-west-2"
+  },
+  "flags": {
+   "lts": true
+  }
+ },
+ "stable_alias_resolves_to": "2025-11-08",
+ "census_summary": {
+  "census_schema_version": "2.4.0",
+  "census_build_date": "2025-11-08",
+  "dataset_schema_version": "7.0.0",
+  "total_cell_count": "217768036",
+  "unique_cell_count": "125463259"
+ },
+ "n_cells_expected": 158982719,
+ "obs_reused_from_previous_run_of_this_script": true,
+ "category_order_is_lexicographic": {
+  "dataset_id": true,
+  "donor_id": true,
+  "disease": true,
+  "tissue_general": true,
+  "assay": true,
+  "suspension_type": true,
+  "cell_type": true
+ },
+ "read_seconds": 62.2,
+ "n_cells": 158982719,
+ "n_datasets": 1086,
+ "n_diseases": 259,
+ "n_primary_cells": 96591226,
+ "dtypes": {
+  "dataset_id": "category",
+  "donor_id": "category",
+  "disease": "category",
+  "tissue_general": "category",
+  "assay": "category",
+  "suspension_type": "category",
+  "cell_type": "category",
+  "is_primary_data": "bool"
+ },
+ "count_rows": 434206,
+ "count_total_cells": 158982719,
+ "aggregate_seconds": 23.6,
+ "n_datasets_info": 1845,
+ "outputs": [
+  "$EAOC_SCRATCH_ROOT/benchmark/cxg_obs_2025-11-08.parquet",
+  "$EAOC_SCRATCH_ROOT/benchmark/cxg_counts_2025-11-08.parquet",
+  "results/tables/revision/benchmark_census_datasets.csv"
+ ]
+}

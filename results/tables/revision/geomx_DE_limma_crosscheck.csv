@@ -1,0 +1,3 @@
+"file","n_genes","n_pairs","limma_df_prior","limma_s2_prior","max_abs_diff_t","max_abs_diff_p","max_abs_diff_q","limma_n_q_lt_005","limma_min_q","limma_version"
+"geomx_macrophage_paired_DE.csv",7405,5,50.8832219006415,1.40904677144316,6.21724893790088e-15,9.99200722162641e-16,4.44089209850063e-15,0,0.279329473211687,"3.62.1"
+"geomx_macrophage_paired_DE_qcdata.csv",7945,3,8.8565107673107,1.62711370359085,5.41788836017076e-14,5.99520433297585e-15,2.04281036531029e-14,0,0.965574597426061,"3.62.1"

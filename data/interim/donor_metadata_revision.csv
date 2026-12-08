@@ -1,0 +1,203 @@
+dataset,gsm,title,donor_id,donor_status,tissue_class,anatomic_site,assay,grade,cycle_phase_reported,exclusion,in_submitted_S1,eligible_P1,eligible_S2,in_atlas_rebuild
+GSE179640,GSM6102532,Control Patient 1 - Control Endometrium,GSE179640_Control_P1,no endometriosis,control_endometrium,Endometrium / Eutopic,scRNA-seq,,,,True,True,False,True
+GSE179640,GSM6102533,Control Patient 2 - Control Endometrium,GSE179640_Control_P2,no endometriosis,control_endometrium,Endometrium / Eutopic,scRNA-seq,,,,True,True,False,True
+GSE179640,GSM6102534,Control Patient 3 - Control Endometrium,GSE179640_Control_P3,no endometriosis,control_endometrium,Endometrium / Eutopic,scRNA-seq,,,,True,True,False,True
+GSE179640,GSM6102537,Endometriosis Patient 1 - Eutopic,GSE179640_Endometriosis_P1,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102540,Endometriosis Patient 2 - Eutopic,GSE179640_Endometriosis_P2,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102543,Endometriosis Patient 3 - Eutopic,GSE179640_Endometriosis_P3,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102546,Endometriosis Patient 4 - Eutopic,GSE179640_Endometriosis_P4,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102549,Endometriosis Patient 5 - Eutopic,GSE179640_Endometriosis_P5,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102550,Endometriosis Patient 6 - Ectopic,GSE179640_Endometriosis_P6,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6102551,Endometriosis Patient 6 - Eutopic,GSE179640_Endometriosis_P6,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102552,Endometriosis Patient 7 - Ectopic Ovary,GSE179640_Endometriosis_P7,endometriosis,endometrioma,Ovary / Ectopic Ovary,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6102553,Endometriosis Patient 7 - Ectopic,GSE179640_Endometriosis_P7,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6102554,Endometriosis Patient 7 - Eutopic,GSE179640_Endometriosis_P7,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102555,Endometriosis Patient 8 - Eutopic,GSE179640_Endometriosis_P8,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,False,True
+GSE179640,GSM6102556,Endometriosis Patient 9 - Ectopic Ovary,GSE179640_Endometriosis_P9,endometriosis,endometrioma,Ovary / Ectopic Ovary,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6102560,Endometriosis Patient 9 - Eutopic,GSE179640_Endometriosis_P9,endometriosis,eutopic,Endometrium / Eutopic,scRNA-seq,,,,True,True,True,True
+GSE179640,GSM6102562,Endometriosis Patient 11 - Ectopic Ovary,GSE179640_Endometriosis_P11,endometriosis,endometrioma,Ovary / Ectopic Ovary,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6102563,Patient-Derived Organoid - E02/E03/E10,,endometriosis,organoid_or_hashing,Patient-Derived Organoid / Mix,scRNA-seq,,,"culture model / hashing library, not tissue",False,False,False,False
+GSE179640,GSM6102564,Cell Hashing for EOR01,,endometriosis,organoid_or_hashing,Patient-Derived Organoid / Mix,scRNA-seq,,,"culture model / hashing library, not tissue",False,False,False,False
+GSE179640,GSM6102565,Patient-Derived Organoid - E05/E07/C01/C02,,,organoid_or_hashing,Patient-Derived Organoid / Mix,scRNA-seq,,,"culture model / hashing library, not tissue",False,False,False,False
+GSE179640,GSM6102566,Cell Hashing for EOR03,,,organoid_or_hashing,Patient-Derived Organoid / Mix,scRNA-seq,,,"culture model / hashing library, not tissue",False,False,False,False
+GSE179640,GSM6102567,Control Patient 1 - Control Endometrium - bulk,GSE179640_Control_P1,no endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102568,Control Patient 4 - Control Endometrium - bulk,GSE179640_Control_P4,no endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102569,Control Patient 5 - Control Endometrium - bulk,GSE179640_Control_P5,no endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102570,Control Patient 6 - Control Endometrium - bulk,GSE179640_Control_P6,no endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102571,Control Patient 7 - Control Endometrium - bulk,GSE179640_Control_P7,no endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102572,Endometriosis Patient 3 - Eutopic - bulk,GSE179640_Endometriosis_P3,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102573,Endometriosis Patient 5 - Ectopic - bulk,GSE179640_Endometriosis_P5,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102574,Endometriosis Patient 7 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P7,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102575,Endometriosis Patient 7 - Eutopic - bulk,GSE179640_Endometriosis_P7,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102576,Endometriosis Patient 9 - Eutopic - bulk,GSE179640_Endometriosis_P9,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102577,Endometriosis Patient 10 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P10,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102578,Endometriosis Patient 10 - Ectopic - bulk,GSE179640_Endometriosis_P10,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102579,Endometriosis Patient 13 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P13,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102580,Endometriosis Patient 13 - Ectopic - bulk,GSE179640_Endometriosis_P13,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102581,Endometriosis Patient 13 - Eutopic - bulk,GSE179640_Endometriosis_P13,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102582,Endometriosis Patient 14 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P14,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102583,Endometriosis Patient 14 - Ectopic - bulk,GSE179640_Endometriosis_P14,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102584,Endometriosis Patient 15 - Eutopic - bulk,GSE179640_Endometriosis_P15,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102585,Endometriosis Patient 16 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P16,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102586,Endometriosis Patient 16 - Ectopic - bulk,GSE179640_Endometriosis_P16,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102587,Endometriosis Patient 16 - Eutopic - bulk,GSE179640_Endometriosis_P16,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102588,Endometriosis Patient 17 - Ectopic Ovary - bulk,GSE179640_Endometriosis_P17,endometriosis,bulk,Ovary / Ectopic Ovary,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102589,Endometriosis Patient 17 - Ectopic - bulk,GSE179640_Endometriosis_P17,endometriosis,bulk,Peritoneum / Ectopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6102590,Endometriosis Patient 17 - Eutopic - bulk,GSE179640_Endometriosis_P17,endometriosis,bulk,Endometrium / Eutopic,RNA-seq,,,"bulk RNA-seq, not single-cell",False,False,False,False
+GSE179640,GSM6595248,Endometriosis Patient 1 - Ectopic,GSE179640_Endometriosis_P1,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595249,Endometriosis Patient 1 - Ectopic Adjacent,GSE179640_Endometriosis_P1,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595250,Endometriosis Patient 2 - Ectopic,GSE179640_Endometriosis_P2,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595251,Endometriosis Patient 2 - Ectopic Adjacent,GSE179640_Endometriosis_P2,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595252,Endometriosis Patient 3 - Ectopic,GSE179640_Endometriosis_P3,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595253,Endometriosis Patient 3 - Ectopic Adjacent,GSE179640_Endometriosis_P3,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595254,Endometriosis Patient 4 - Ectopic,GSE179640_Endometriosis_P4,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595255,Endometriosis Patient 4 - Ectopic Adjacent,GSE179640_Endometriosis_P4,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595256,Endometriosis Patient 5 - Ectopic,GSE179640_Endometriosis_P5,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595257,Endometriosis Patient 5 - Ectopic Adjacent,GSE179640_Endometriosis_P5,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595258,Endometriosis Patient 9 - Ectopic,GSE179640_Endometriosis_P9,endometriosis,peritoneal_or_deep_lesion,Peritoneum / Ectopic,scRNA-seq,,,,True,False,True,True
+GSE179640,GSM6595259,Endometriosis Patient 9 - Ectopic Adjacent-1,GSE179640_Endometriosis_P9,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595260,Endometriosis Patient 9 - Ectopic Adjacent-2,GSE179640_Endometriosis_P9,endometriosis,lesion_adjacent_peritoneum,Peritoneum / Ectopic Adjacent,scRNA-seq,,,,True,False,False,True
+GSE179640,GSM6595261,Endometriosis Patient 10 - Ectopic Ovary,GSE179640_Endometriosis_P10,endometriosis,endometrioma,Ovary / Ectopic Ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574509,Sample 1,GSE213216_pt1,endometriosis,endometrioma,Left ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574510,Sample 5,GSE213216_pt4,endometriosis,peritoneal_or_deep_lesion,Anterior cul-de-sac,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574511,Sample 7,GSE213216_pt5,endometriosis,peritoneal_or_deep_lesion,Posterior cul-de-sac,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574512,Sample 8,GSE213216_pt6,"no endometriosis (Fonseca et al. 2023, Supplementary Tables 1-2)",control_endometrium_not_in_P1,Endometrium,scRNA-seq,,,woman without endometriosis (Fonseca 2023); GSE213216 is not a P1 cohort by the plan,True,False,False,True
+GSE213216,GSM6574513,Sample 9,GSE213216_pt6,"no endometriosis (Fonseca et al. 2023, Supplementary Tables 1-2)",ovary,Right ovary,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6574514,Sample 10,GSE213216_pt7,endometriosis,peritoneal_or_deep_lesion,Right and left pelvic side wall†,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574515,Sample 11,GSE213216_pt7,endometriosis,peritoneal_or_deep_lesion,Anterior cul-de-sac,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574516,Sample 12,GSE213216_pt7,endometriosis,endometrioma,Right ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574517,Sample 13,GSE213216_pt7,endometriosis,peritoneal_or_deep_lesion,Right and left uterosacral ligament,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574518,Sample 14,GSE213216_pt8,endometriosis,lesion_free_biopsy_from_patient,Anterior cul-de-sac and right pelvic side wall†,scRNA-seq,,,not a control: biopsy without lesion from a woman with endometriosis,True,False,False,True
+GSE213216,GSM6574519,Sample 15,GSE213216_pt8,endometriosis,endometrioma,Left ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574520,Sample 16,GSE213216_pt8,endometriosis,peritoneal_or_deep_lesion,Left uterosacral ligament,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574521,Sample 17,GSE213216_pt8,endometriosis,lesion_free_biopsy_from_patient,Rectal serosa,scRNA-seq,,,not a control: biopsy without lesion from a woman with endometriosis,True,False,False,True
+GSE213216,GSM6574522,Sample 18,GSE213216_pt9,endometriosis,peritoneal_or_deep_lesion,Right and left pelvic side wall,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574523,Sample 19,GSE213216_pt9,endometriosis,peritoneal_or_deep_lesion,Left ovarian fossa,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574524,Sample 20,GSE213216_pt9,endometriosis,peritoneal_or_deep_lesion,Anterior abdominal wall and cul-de-sac†,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574525,Sample 21,GSE213216_pt9,endometriosis,endometrioma,Right ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574526,Sample 22,GSE213216_pt9,endometriosis,peritoneal_or_deep_lesion,Right parametrium,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574527,Sample 23,GSE213216_pt9,endometriosis,peritoneal_or_deep_lesion,Perirectal fat,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574528,Sample 24,GSE213216_pt10,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574529,Sample 25,GSE213216_pt10,endometriosis,lesion_free_biopsy_from_patient,Left uterosacral ligament,scRNA-seq,,,not a control: biopsy without lesion from a woman with endometriosis,True,False,False,True
+GSE213216,GSM6574530,Sample 26,GSE213216_pt10,endometriosis,peritoneal_or_deep_lesion,Right uterosacral ligament,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574531,Sample 27,GSE213216_pt10,endometriosis,lesion_free_biopsy_from_patient,Bladder endometriosis,scRNA-seq,,,not a control: biopsy without lesion from a woman with endometriosis,True,False,False,True
+GSE213216,GSM6574532,Sample 28,GSE213216_pt11,endometriosis,peritoneal_or_deep_lesion,Left pelvic side wall,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574533,Sample 29,GSE213216_pt11,endometriosis,endometrioma,Left ovarian cyst,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574534,Sample 30,GSE213216_pt11,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574535,Sample 31,GSE213216_pt12,"no endometriosis (Fonseca et al. 2023, Supplementary Tables 1-2)",control_endometrium_not_in_P1,Endometrium,scRNA-seq,,,woman without endometriosis (Fonseca 2023); GSE213216 is not a P1 cohort by the plan,True,False,False,True
+GSE213216,GSM6574536,Sample 32,GSE213216_pt13,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574537,Sample 33,GSE213216_pt14,endometriosis,ovarian_surface_lesion,Right ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574538,Sample 34,GSE213216_pt14,endometriosis,ovary,Left ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574539,Sample 35,GSE213216_pt14,endometriosis,eutopic,Endometrium,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6574540,Sample 36,GSE213216_pt15,"no endometriosis (Fonseca et al. 2023, Supplementary Tables 1-2)",ovary,Right ovary,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6574541,Sample 37,GSE213216_pt16,endometriosis,peritoneal_or_deep_lesion,Left ovarian fossa,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574542,Sample 38,GSE213216_pt16,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,True,True
+GSE213216,GSM6574543,Sample 39,GSE213216_pt17,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574544,Sample 40,GSE213216_pt18,endometriosis,eutopic,Endometrium,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574545,Sample 41,GSE213216_pt18,endometriosis,ovary,Ovary,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574546,Sample 42,GSE213216_pt19,endometriosis,endometrioma,Left ovarian cyst,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574547,Sample 43,GSE213216_pt19,endometriosis,peritoneal_or_deep_lesion,Right ovarian fossa,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574548,Sample 44,GSE213216_pt20,endometriosis,peritoneal_or_deep_lesion,Left uterosacral ligament,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574549,Sample 45,GSE213216_pt21,endometriosis,peritoneal_or_deep_lesion,Rectum,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574550,Sample 46,GSE213216_pt21,endometriosis,peritoneal_or_deep_lesion,Left ovarian fossa,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6574551,Sample 47,GSE213216_pt21,endometriosis,peritoneal_or_deep_lesion,Right uterosacral ligament,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6574552,Sample 48,GSE213216_pt21,endometriosis,peritoneal_or_deep_lesion,Anterior cul-de-sac,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6574553,Sample 49,GSE213216_pt21,endometriosis,peritoneal_or_deep_lesion,Posterior uterus,scRNA-seq,,,,True,False,False,True
+GSE213216,GSM6634272,sample3,GSE213216_pt2,endometriosis,endometrioma,Right ovary,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6634273,sample2,GSE213216_pt2,endometriosis,endometrioma,Left ovary,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6634274,Sample 4,GSE213216_pt3,"no endometriosis (Fonseca et al. 2023, Supplementary Tables 1-2)",control_endometrium_not_in_P1,Endometrium,scRNA-seq,,,woman without endometriosis (Fonseca 2023); GSE213216 is not a P1 cohort by the plan,False,False,False,True
+GSE213216,GSM6690474,"Patient 4, Endometriosis",GSE213216_pt4,endometriosis,peritoneal_or_deep_lesion,Posterior cul-de-sac,scRNA-seq,,,,False,False,False,True
+GSE213216,GSM6690475,"BEME_346, Endometriosis",GSE213216_BEME_346,endometriosis,sorted_populations,,scRNA-seq,,Luteal,sorted epithelial/mesenchymal/endothelial cells: composition not interpretable,False,False,False,False
+GSE213216,GSM6690476,"BEME_355G, Endometriosis",GSE213216_BEME_355G,endometriosis,sorted_populations,,scRNA-seq,,,sorted epithelial/mesenchymal/endothelial cells: composition not interpretable,False,False,False,False
+GSE214411,GSM6605431,EMS1,GSE214411_EMS1,endometriosis,eutopic,Endometrium,scRNA-seq,,secretory,,True,True,False,True
+GSE214411,GSM6605432,EMS2,GSE214411_EMS2,endometriosis,eutopic,Endometrium,scRNA-seq,,proliferative,,True,True,False,True
+GSE214411,GSM6605433,EMS3,GSE214411_EMS3,endometriosis,eutopic,Endometrium,scRNA-seq,,proliferative,,True,True,False,True
+GSE214411,GSM6605434,EMS4,GSE214411_EMS4,endometriosis,eutopic,Endometrium,scRNA-seq,,proliferative,,True,True,False,True
+GSE214411,GSM6605435,EMS5,GSE214411_EMS5,endometriosis,eutopic,Endometrium,scRNA-seq,,secretory,,True,True,False,True
+GSE214411,GSM6605436,EMS6,GSE214411_EMS6,endometriosis,eutopic,Endometrium,scRNA-seq,,secretory,,True,True,False,True
+GSE214411,GSM6605437,N1,GSE214411_N1,no endometriosis,control_endometrium,Endometrium,scRNA-seq,,secretory,,True,True,False,True
+GSE214411,GSM6605438,N2,GSE214411_N2,no endometriosis,control_endometrium,Endometrium,scRNA-seq,,secretory,,True,True,False,True
+GSE214411,GSM6605439,N3,GSE214411_N3,no endometriosis,control_endometrium,Endometrium,scRNA-seq,,proliferative,,True,True,False,True
+GSE214411,GSM6605440,N4,GSE214411_N4,no endometriosis,control_endometrium,Endometrium,scRNA-seq,,proliferative,,True,True,False,True
+GSE214411,GSM7277296,N5,GSE214411_N5,"unconfirmed (title N*, no disease field)",control_endometrium_unconfirmed,Endometrium,scRNA-seq,,,eligible as control only if the primary publication confirms no endometriosis,False,False,False,True
+GSE214411,GSM7277297,N6,GSE214411_N6,"unconfirmed (title N*, no disease field)",control_endometrium_unconfirmed,Endometrium,scRNA-seq,,,eligible as control only if the primary publication confirms no endometriosis,False,False,False,True
+GSE214411,GSM7277298,N7,GSE214411_N7,"unconfirmed (title N*, no disease field)",control_endometrium_unconfirmed,Endometrium,scRNA-seq,,,eligible as control only if the primary publication confirms no endometriosis,False,False,False,True
+GSE247695,GSM7898985,E_002_1,GSE247695_002,endometriosis,eutopic,eutopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898986,E_398_1,GSE247695_398,endometriosis,eutopic,eutopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898987,E_421_1,GSE247695_421,endometriosis,eutopic,eutopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898988,E_432_1,GSE247695_432,endometriosis,eutopic,eutopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898989,P_002_4,GSE247695_002,endometriosis,peritoneal_or_deep_lesion,peritoneal lesions from ectopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898990,P_432_5,GSE247695_432,endometriosis,peritoneal_or_deep_lesion,peritoneal lesions from ectopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898991,P_398_4,GSE247695_398,endometriosis,peritoneal_or_deep_lesion,peritoneal lesions from ectopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE247695,GSM7898992,P_421_4,GSE247695_421,endometriosis,peritoneal_or_deep_lesion,peritoneal lesions from ectopic endometrium,scRNA-seq,,,,False,False,True,True
+GSE266265,GSM8244069,CTL_sample64,GSE266265_sample64,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244070,CTL_sample65,GSE266265_sample65,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244071,CTL_sample70,GSE266265_sample70,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244072,CTL_sample71,GSE266265_sample71,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244073,ENDO_sample72,GSE266265_sample72,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244074,CTL_sample73,GSE266265_sample73,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244075,ENDO_sample74,GSE266265_sample74,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244076,ENDO_sample75,GSE266265_sample75,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244077,ENDO_sample76,GSE266265_sample76,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244078,CTL_sample77,GSE266265_sample77,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244079,CTL_sample81,GSE266265_sample81,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244080,CTL_sample82,GSE266265_sample82,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244081,ENDO_sample83,GSE266265_sample83,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244082,ENDO_sample84,GSE266265_sample84,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244083,ENDO_sample85,GSE266265_sample85,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244084,ENDO_sample86,GSE266265_sample86,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244085,CTL_sample87,GSE266265_sample87,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244086,CTL_sample88,GSE266265_sample88,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244087,ENDO_sample91,GSE266265_sample91,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244088,ENDO_sample94,GSE266265_sample94,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244089,CTL_sample95,GSE266265_sample95,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244090,CTL_sample96,GSE266265_sample96,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244091,ENDO_sample99,GSE266265_sample99,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244092,ENDO_sample100,GSE266265_sample100,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244093,ENDO_sample101,GSE266265_sample101,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244094,ENDO_sample102,GSE266265_sample102,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244095,ENDO_sample103,GSE266265_sample103,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244096,CTL_sample104,GSE266265_sample104,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244097,ENDO_sample105,GSE266265_sample105,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244098,ENDO_sample106,GSE266265_sample106,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244099,ENDO_sample107,GSE266265_sample107,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244100,ENDO_sample108,GSE266265_sample108,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244101,ENDO_sample109,GSE266265_sample109,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244102,CTL_sample110,GSE266265_sample110,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244103,ENDO_sample111,GSE266265_sample111,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244104,CTL_sample112,GSE266265_sample112,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244105,CTL_sample113,GSE266265_sample113,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244106,CTL_sample114,GSE266265_sample114,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244107,CTL_sample115,GSE266265_sample115,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244108,CTL_sample116,GSE266265_sample116,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244109,CTL_sample117,GSE266265_sample117,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244110,CTL_sample118,GSE266265_sample118,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244111,ENDO_sample119,GSE266265_sample119,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244112,ENDO_sample120,GSE266265_sample120,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244113,ENDO_sample121,GSE266265_sample121,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244114,ENDO_sample122,GSE266265_sample122,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244115,CTL_sample123,GSE266265_sample123,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244116,CTL_sample124,GSE266265_sample124,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244117,ENDO_sample125,GSE266265_sample125,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244118,ENDO_sample126,GSE266265_sample126,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244119,ENDO_sample127,GSE266265_sample127,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244120,ENDO_sample128,GSE266265_sample128,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244121,ENDO_sample129,GSE266265_sample129,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244122,ENDO_sample130,GSE266265_sample130,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244123,CTL_sample131,GSE266265_sample131,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244124,ENDO_sample132,GSE266265_sample132,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244125,CTL_sample133,GSE266265_sample133,no endometriosis,control_endometrium,Endometrium (biopsy),scRNA-seq,non-ENDO,,,False,True,False,True
+GSE266265,GSM8244126,ENDO_sample134,GSE266265_sample134,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,mild-ENDO,,,False,True,False,True
+GSE266265,GSM8244127,ENDO_sample135,GSE266265_sample135,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE266265,GSM8244128,ENDO_sample136,GSE266265_sample136,endometriosis,eutopic,Endometrium (biopsy),scRNA-seq,severe-ENDO,,,False,True,False,True
+GSE203191,GSM6161373,wholeME_Metissue,GSE203191_wholeME_Metissue,not given in GEO,menstrual_effluent,wholeME/Metissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161374,MEtissue1,GSE203191_MEtissue1,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161375,MEtissue2,GSE203191_MEtissue2,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161376,MEtissue3,GSE203191_MEtissue3,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161377,MEtissue4,GSE203191_MEtissue4,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161378,MEtissue5,GSE203191_MEtissue5,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161379,MEtissue6,GSE203191_MEtissue6,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161380,MEtissue7,GSE203191_MEtissue7,not given in GEO,menstrual_effluent,MEtissue,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161381,wholeME2,GSE203191_wholeME2,not given in GEO,menstrual_effluent,wholeME,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161382,wholeME3,GSE203191_wholeME3,not given in GEO,menstrual_effluent,wholeME,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True
+GSE203191,GSM6161383,wholeME1,GSE203191_wholeME1,not given in GEO,menstrual_effluent,wholeME,scRNA-seq,,menstrual,case/control label absent in GEO: atlas only unless recovered from the publication,False,False,False,True

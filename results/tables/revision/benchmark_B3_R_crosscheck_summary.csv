@@ -1,0 +1,5 @@
+"subset","n","max_abs_diff_wald","max_abs_diff_F","n_sig_call_differs_wald","n_sig_call_differs_F","min_p_wald_R","n_wald_R_missing","R_version"
+"all comparisons",6111,0.999999224078749,5.26236474494429e-05,14,0,1.4244831349114e-23,0,"R version 4.5.3 (2026-03-11)"
+"non-boundary",5617,0.00038611545443179,5.26236474494429e-05,0,0,1.4244831349114e-23,0,"R version 4.5.3 (2026-03-11)"
+"boundary: single testable type (y = n everywhere)",161,NA,0,14,0,7.75921250916761e-07,0,"R version 4.5.3 (2026-03-11)"
+"boundary: one arm without cells of the type (or with only that type)",333,NA,2.58577740774868e-07,0,0,0.98836106686498,0,"R version 4.5.3 (2026-03-11)"

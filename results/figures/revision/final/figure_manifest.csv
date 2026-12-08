@@ -1,0 +1,37 @@
+figure,format,file,width_mm,height_mm,dpi,resolution,colour_mode,compression,pages,fonts,font_type,fonts_embedded,min_font_pt,real_overlaps,rotated_overlaps,outside_canvas,bytes,sha256_12
+Figure1,PDF,results/figures/revision/final/Figure1.pdf,179.6,224.7,vector,vector,RGB (DeviceRGB),Flate,1,CVYVWT+LiberationSans;FAGARN+LiberationSans-Bold;FVFLPM+LiberationSans-Italic,CID TrueType Identity-H,True,9.0,0,0,0,69120,5dbbcd3ec63d
+Figure1,TIFF,results/figures/revision/final/Figure1.tif,179.7,224.7,600,600 dpi (4244 x 5307 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1652974,ded0d7d3fef6
+Figure1,PNG,results/figures/revision/final/Figure1.png,179.7,224.7,300,300 dpi (2122 x 2654 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,572071,e9801226c107
+Figure2,PDF,results/figures/revision/final/Figure2.pdf,179.3,243.8,600,vector; 3 embedded raster image(s) at 600 ppi,RGB (DeviceRGB); rasters index;rgb,Flate,1,CAACJU+LiberationSans-Italic;ERXHIG+LiberationSans;CXWJTN+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,1740449,5726e9c9b3ce
+Figure2,TIFF,results/figures/revision/final/Figure2.tif,179.4,243.8,600,600 dpi (4238 x 5760 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,3893476,15f411039254
+Figure2,PNG,results/figures/revision/final/Figure2.png,179.7,243.8,300,300 dpi (2122 x 2880 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,1482326,7b241fc9ca72
+Figure3,PDF,results/figures/revision/final/Figure3.pdf,179.3,238.7,vector,vector,RGB (DeviceRGB),Flate,1,GRRZCQ+LiberationSans-Bold;CQUKEM+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,39498,7969cdaa0ca6
+Figure3,TIFF,results/figures/revision/final/Figure3.tif,179.8,238.7,600,600 dpi (4248 x 5639 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1561128,47623ad4178e
+Figure3,PNG,results/figures/revision/final/Figure3.png,179.7,238.8,300,300 dpi (2123 x 2820 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,572610,b3b7f9e2f5e3
+Figure4,PDF,results/figures/revision/final/Figure4.pdf,178.0,199.6,vector,vector,RGB (DeviceRGB),Flate,1,GUVBEW+LiberationSans-Bold;VIDVCM+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,37360,64e5d8e44eb2
+Figure4,TIFF,results/figures/revision/final/Figure4.tif,178.1,199.6,600,600 dpi (4208 x 4714 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1282824,5599bb9c02ad
+Figure4,PNG,results/figures/revision/final/Figure4.png,178.6,199.6,300,300 dpi (2109 x 2358 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,469472,d63e6a08bb26
+FigureS1,PDF,results/figures/revision/final/FigureS1.pdf,179.8,230.1,vector,vector,RGB (DeviceRGB),Flate,1,CCFJON+LiberationSans;EKZFVT+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,29098,dcbc799a8d22
+FigureS1,TIFF,results/figures/revision/final/FigureS1.tif,179.8,230.1,600,600 dpi (4247 x 5435 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1264236,3e5e156eea1b
+FigureS1,PNG,results/figures/revision/final/FigureS1.png,179.7,230.2,300,300 dpi (2123 x 2719 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,365342,4ae7a4c97e48
+FigureS2,PDF,results/figures/revision/final/FigureS2.pdf,179.3,181.3,600,vector; 1 embedded raster image(s) at 600 ppi,RGB (DeviceRGB); rasters index,Flate,1,EKZFVT+LiberationSans-Bold;CMBIJG+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,32392,d56a1db586d3
+FigureS2,TIFF,results/figures/revision/final/FigureS2.tif,179.2,181.3,600,600 dpi (4234 x 4282 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1282754,7a46744d9707
+FigureS2,PNG,results/figures/revision/final/FigureS2.png,179.2,181.4,300,300 dpi (2117 x 2142 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,385264,892502d95d16
+FigureS3,PDF,results/figures/revision/final/FigureS3.pdf,179.0,160.3,vector,vector,RGB (DeviceRGB),Flate,1,EKZFVT+LiberationSans-Bold;DOQJAF+LiberationSans-Italic;BIWEZL+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,37576,0c3f7b658c12
+FigureS3,TIFF,results/figures/revision/final/FigureS3.tif,179.4,160.4,600,600 dpi (4237 x 3788 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,912708,20218fc99642
+FigureS3,PNG,results/figures/revision/final/FigureS3.png,179.7,160.5,300,300 dpi (2123 x 1896 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,341169,761fd0a32bb7
+FigureS4,PDF,results/figures/revision/final/FigureS4.pdf,179.7,233.2,vector,vector,RGB (DeviceRGB),Flate,1,CDTCPE+LiberationSans;CQJXMA+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,30779,dcc9b70482e7
+FigureS4,TIFF,results/figures/revision/final/FigureS4.tif,179.8,233.3,600,600 dpi (4247 x 5510 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1470920,07509126ea56
+FigureS4,PNG,results/figures/revision/final/FigureS4.png,179.9,233.3,300,300 dpi (2125 x 2755 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,539740,1c6217ad75cf
+FigureS5,PDF,results/figures/revision/final/FigureS5.pdf,178.8,147.6,600,vector; 4 embedded raster image(s) at 600 ppi,RGB (DeviceRGB); rasters index,Flate,1,CQJXMA+LiberationSans-Bold;DQKUPF+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,27936,df0433424611
+FigureS5,TIFF,results/figures/revision/final/FigureS5.tif,179.3,147.6,600,600 dpi (4235 x 3486 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,933500,b6bf008355c4
+FigureS5,PNG,results/figures/revision/final/FigureS5.png,179.8,147.6,300,300 dpi (2124 x 1743 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,260925,a7909d61d94b
+FigureS6,PDF,results/figures/revision/final/FigureS6.pdf,179.0,221.3,vector,vector,RGB (DeviceRGB),Flate,1,FAGARN+LiberationSans-Bold;CWDBEP+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,29243,6c5be4872040
+FigureS6,TIFF,results/figures/revision/final/FigureS6.tif,179.5,221.3,600,600 dpi (4240 x 5228 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1523206,9f50c79e5720
+FigureS6,PNG,results/figures/revision/final/FigureS6.png,179.9,221.3,300,300 dpi (2125 x 2614 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,487921,26a81a026426
+FigureS7,PDF,results/figures/revision/final/FigureS7.pdf,179.2,172.3,600,vector; 1 embedded raster image(s) at 600 ppi,RGB (DeviceRGB); rasters index,Flate,1,FAGARN+LiberationSans-Bold;MXZUFY+LiberationSans-Italic;DTKLIO+LiberationSans,CID TrueType Identity-H,True,9.0,0,0,0,76919,d4a3d58048d9
+FigureS7,TIFF,results/figures/revision/final/FigureS7.tif,179.4,172.3,600,600 dpi (4238 x 4071 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,1085146,ee8b55c3fc69
+FigureS7,PNG,results/figures/revision/final/FigureS7.png,179.7,172.5,300,300 dpi (2123 x 2037 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,408398,173a5bd68917
+FigureS8,PDF,results/figures/revision/final/FigureS8.pdf,179.7,155.2,vector,vector,RGB (DeviceRGB),Flate,1,GGVJPU+LiberationSans;EKZFVT+LiberationSans-Bold,CID TrueType Identity-H,True,9.0,0,0,0,34121,426c1db1b63c
+FigureS8,TIFF,results/figures/revision/final/FigureS8.tif,179.7,155.2,600,600 dpi (4246 x 3667 px),RGB,tiff_lzw,1,,,,9.0,0,0,0,865784,99b03ea328cf
+FigureS8,PNG,results/figures/revision/final/FigureS8.png,179.7,155.2,300,300 dpi (2123 x 1833 px),RGB,deflate (PNG),1,,,,9.0,0,0,0,286345,189baa54c270

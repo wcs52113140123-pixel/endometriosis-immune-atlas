@@ -1,0 +1,1723 @@
+patient_id,tissue,segment,roi_id,score,value,level,data_version
+12529,eutopic,Epithelium,S3_ROI001,composite9,-0.37228580815531714,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,composite9,-0.10719576997882843,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,composite9,-0.9396941910346851,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,composite9,0.6847935591089086,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,composite9,-0.3293677391248726,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,composite9,0.006569640762998377,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,composite9,-0.5368252733504464,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,composite9,-0.2906753770735535,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,composite9,0.20699432537673165,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,composite9,0.9101132758116148,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,composite9,-0.2829370956242449,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,composite9,-0.07708301285578914,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,composite9,-0.9348934074186196,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,composite9,-0.8820229882840419,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,composite9,-1.3083344021249406,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,composite9,-1.347965112446865,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,composite9,0.15197647795975877,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,composite9,-0.43326054872355524,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,composite9,-1.3018736926250993,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,composite9,-0.8373512577911327,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,composite9,0.7981561959866551,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,composite9,1.3726596048146968,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,composite9,0.030131330560821228,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,composite9,-0.16540885711489353,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,composite9,-0.27975426494708244,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,composite9,-0.37006887553802104,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,composite9,0.932956833626291,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,composite9,0.39099155484187403,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,composite9,0.3492546088316914,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,composite9,0.1926773021070938,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,composite9,-0.6240305663640087,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,composite9,-0.5314146232537381,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,composite9,1.0591799292594475,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,composite9,0.3337644086267836,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,composite9,-0.12538298371365675,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,composite9,-0.2619892218951036,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,composite9,-0.36114578494070615,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,composite9,-0.45753464169346003,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,composite9,0.9044017278093016,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,composite9,0.785615358189899,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,composite9,0.32456903237198165,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,composite9,0.3066226396943255,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,composite9,-0.7963371910718289,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,composite9,-0.5950286837165586,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,composite9,1.366862037296356,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,composite9,1.710967018003961,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,composite9,0.36333634601823817,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,composite9,0.44920368358341745,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,composite9,-0.6314898427006006,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,composite9,-0.5246215014431309,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,composite9,1.1684462344769218,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,composite9,0.7366919588081275,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,composite9,-0.24508511809289774,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,composite9,-0.30266159865978176,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,composite9,-0.4574729347706758,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,composite9,-0.47424391524758924,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,composite9,0.8517420248748581,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,composite9,1.2501413334974005,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,composite9,-0.2263050751360075,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,composite9,-0.22707708538841295,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,panmyeloid8,-0.5532717297750407,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,panmyeloid8,-0.977100406253369,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,panmyeloid8,-0.5694655136650064,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,panmyeloid8,0.3798157318496861,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,panmyeloid8,-0.4248369065584204,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,panmyeloid8,-0.27609560008805006,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,panmyeloid8,-0.2708431997193669,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,panmyeloid8,-0.16538086520639586,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,panmyeloid8,1.2109764201941902,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,panmyeloid8,0.6032676176152759,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,panmyeloid8,-0.10014465077635284,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,panmyeloid8,0.01330018758279422,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,panmyeloid8,-0.9292817480496258,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,panmyeloid8,-0.8910841845863333,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,panmyeloid8,-0.2100176841961734,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,panmyeloid8,-1.2224497513585615,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,panmyeloid8,-0.11424936212155372,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,panmyeloid8,-0.4883234757614926,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,panmyeloid8,-1.3192751479053555,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,panmyeloid8,-0.44958067915669314,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,panmyeloid8,0.9838357667441584,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,panmyeloid8,1.2510879858443782,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,panmyeloid8,-0.06080999193075777,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,panmyeloid8,0.0012385584356217616,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,panmyeloid8,-0.4753869681600595,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,panmyeloid8,-0.36441619244054124,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,panmyeloid8,1.3703222659567649,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,panmyeloid8,0.4173737778619845,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,panmyeloid8,0.3184644327545841,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,panmyeloid8,0.004851367790955515,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,panmyeloid8,-0.8982884823281769,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,panmyeloid8,-1.0812178252981197,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,panmyeloid8,1.6461385340091894,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,panmyeloid8,0.32626561905085244,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,panmyeloid8,-0.11219558544297897,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,panmyeloid8,-0.7503714412540691,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,panmyeloid8,-0.8473878733566549,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,panmyeloid8,-0.9473666130057001,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,panmyeloid8,1.251947113141718,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,panmyeloid8,1.3398875164067994,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,panmyeloid8,0.5839922065406301,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,panmyeloid8,0.4547273262129854,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,panmyeloid8,-0.39058554750697994,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,panmyeloid8,-0.15002551827450597,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,panmyeloid8,1.0841758792632141,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,panmyeloid8,1.229024344768279,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,panmyeloid8,0.5128754094848205,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,panmyeloid8,0.5742300562319562,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,panmyeloid8,-0.6992872646551613,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,panmyeloid8,-0.5680200875981688,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,panmyeloid8,1.3468259787468284,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,panmyeloid8,1.0528666701882858,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,panmyeloid8,-0.560487364461373,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,panmyeloid8,-0.4132923377230399,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,panmyeloid8,-0.8577990612425461,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,panmyeloid8,-0.6672770282255588,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,panmyeloid8,1.2432988757630092,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,panmyeloid8,0.8672549008899835,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,panmyeloid8,-0.5566297475225058,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,panmyeloid8,-0.705798707724272,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,m2_sc8,-0.5586715785930109,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,m2_sc8,-0.3584883220689002,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,m2_sc8,-1.1705134097873957,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,m2_sc8,0.7062379343740588,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,m2_sc8,-0.4689174248953741,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,m2_sc8,-0.2364693602728298,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,m2_sc8,-0.47329020335149613,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,m2_sc8,-0.1727552181036055,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,m2_sc8,0.6218679947754978,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,m2_sc8,0.8497256156197688,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,m2_sc8,-0.3983144641991495,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,m2_sc8,-0.20451112594011686,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,m2_sc8,-0.6921011203556467,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,m2_sc8,-1.114074367690987,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,m2_sc8,-0.2731388178506638,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,m2_sc8,-1.1755661101658124,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,m2_sc8,0.14119806664867676,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,m2_sc8,-0.6437592698691104,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,m2_sc8,-1.1268373426626082,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,m2_sc8,-0.8058034771397784,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,m2_sc8,1.060152766239383,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,m2_sc8,1.0480675893692688,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,m2_sc8,-0.1296697861395845,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,m2_sc8,-0.4588020196249072,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,m2_sc8,-0.4754721898168188,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,m2_sc8,-0.5916838296709863,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,m2_sc8,1.0001283511660817,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,m2_sc8,0.6614511759404739,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,m2_sc8,0.14286692277275853,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,m2_sc8,-0.0325661880811621,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,m2_sc8,-0.8534302197997926,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,m2_sc8,-0.5477018316627784,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,m2_sc8,0.9271575880477329,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,m2_sc8,0.47355267864688044,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,m2_sc8,-0.18275939432926308,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,m2_sc8,-0.3772806156504655,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,m2_sc8,-1.0108950147182518,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,m2_sc8,-0.6582672361868995,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,m2_sc8,1.4246353469596362,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,m2_sc8,1.0164655501675042,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,m2_sc8,0.27665947285483944,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,m2_sc8,0.20137389276668294,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,m2_sc8,-0.956354576944971,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,m2_sc8,-0.43484205418240307,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,m2_sc8,1.6133234665681617,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,m2_sc8,1.5547081604409323,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,m2_sc8,0.2631880931891749,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,m2_sc8,-0.021524057622333274,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,m2_sc8,-0.6866274115875933,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,m2_sc8,-0.47486804510322245,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,m2_sc8,1.7828166723586212,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,m2_sc8,1.1286805753219302,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,m2_sc8,-0.27425904175187654,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,m2_sc8,-0.28039840246783176,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,m2_sc8,-0.49868714736362785,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,m2_sc8,-0.5178353781966211,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,m2_sc8,1.5266976266678165,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,m2_sc8,1.5991365502815986,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,m2_sc8,-0.3763144985010614,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,m2_sc8,-0.3066415388285538,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,stromal3,-1.0914882693151053,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,stromal3,-1.2731550163375356,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,stromal3,-0.8644863299606641,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,stromal3,0.04849107073282377,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,stromal3,0.015864098521917475,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,stromal3,0.7492327149950153,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,stromal3,-1.1941231385754538,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,stromal3,-0.8630973114355807,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,stromal3,-0.23616472852715073,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,stromal3,-0.007457238714435303,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,stromal3,0.9289703592823209,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,stromal3,1.1004488815364548,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,stromal3,-0.6846270799580044,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,stromal3,-0.6319556793304578,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,stromal3,-0.7915252411178088,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,stromal3,-0.2502180407977586,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,stromal3,1.2411009855751605,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,stromal3,1.3210228729458757,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,stromal3,-1.4446919624716923,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,stromal3,-0.522818563577331,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,stromal3,-0.033771794166494895,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,stromal3,-0.08504325853342759,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,stromal3,1.230454648508556,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,stromal3,1.2030639382454902,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,stromal3,-0.4283635559807877,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,stromal3,-0.8695634315209784,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,stromal3,0.7411443379383252,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,stromal3,0.675517996143398,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,stromal3,1.4003612917338408,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,stromal3,1.041933673696028,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,stromal3,-1.3462085152590155,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,stromal3,-1.093086684997212,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,stromal3,-1.0691214633379627,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,stromal3,-0.11656635929691754,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,stromal3,0.3042619102633672,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,stromal3,0.6548055159114727,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,stromal3,-0.35972937634755,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,stromal3,-0.24152940770266787,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,stromal3,0.6639550078874942,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,stromal3,0.1794642753654254,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,stromal3,1.2845466381567692,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,stromal3,1.369439798781234,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,stromal3,-1.1334939019680847,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,stromal3,-1.2440606775902296,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,stromal3,0.07033184511880121,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,stromal3,0.16122149382529943,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,stromal3,1.0982660286934716,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,stromal3,1.2851810574329876,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,stromal3,-0.899395779094815,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,stromal3,-1.0346952729817411,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,stromal3,0.17656203012622992,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,stromal3,0.254785257696686,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,stromal3,0.883738751331555,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,stromal3,0.6196527736247831,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,stromal3,-1.3774456982592538,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,stromal3,-1.1884021893157195,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,stromal3,0.15188150551836535,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,stromal3,-0.3194717836063617,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,stromal3,0.9053766915270917,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,stromal3,0.9346802989619675,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,mesothelial3,0.610122898585672,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,mesothelial3,0.38435158877024495,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,mesothelial3,-0.9810956351162803,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,mesothelial3,0.6085927383522408,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,mesothelial3,0.8094834473327012,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,mesothelial3,0.5882332330511787,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,mesothelial3,1.4577423594216368,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,mesothelial3,1.3671930521510631,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,mesothelial3,0.5286380372117795,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,mesothelial3,-0.8574861388108591,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,mesothelial3,0.22185731911787024,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,mesothelial3,0.9791244077839508,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,mesothelial3,0.28459650756679405,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,mesothelial3,0.5546849871829557,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,mesothelial3,-1.6980127348096594,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,mesothelial3,-0.9243297307590818,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,mesothelial3,-0.3608619231815224,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,mesothelial3,0.18051005331401912,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,mesothelial3,-0.3471322906238363,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,mesothelial3,0.6282184753253001,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,mesothelial3,-1.6980127348096594,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,mesothelial3,-1.0734262537111787,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,mesothelial3,0.05563383455696285,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,mesothelial3,0.07138302730381214,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,mesothelial3,-0.001642059967178866,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,mesothelial3,-0.2183608962950583,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,mesothelial3,-0.0205453227914779,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,mesothelial3,-1.6980127348096594,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,mesothelial3,-0.04123403314058192,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,mesothelial3,0.002978066326530693,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,mesothelial3,0.04716142651383123,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,mesothelial3,0.7418304636480458,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,mesothelial3,-0.7192686284424049,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,mesothelial3,-0.49466631431415947,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,mesothelial3,1.2075929412790583,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,mesothelial3,0.4992611369151149,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,mesothelial3,-0.8574861388108591,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,mesothelial3,-1.0081442422046036,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,mesothelial3,-0.12761941808488522,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,mesothelial3,-1.1063635244521397,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,mesothelial3,-0.008316854780175595,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,mesothelial3,0.5304759391304953,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,mesothelial3,-0.45565268496207173,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,mesothelial3,0.09698289604336024,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,mesothelial3,0.07462935398717134,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,mesothelial3,-0.43700872452578904,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,mesothelial3,0.26285004782989785,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,mesothelial3,0.2711995079401127,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,mesothelial3,-0.09087612009986841,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,mesothelial3,0.8599247811485978,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,mesothelial3,0.3384907886437463,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,mesothelial3,-0.6696213121014264,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,mesothelial3,0.4298974771743187,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,mesothelial3,0.6825830989510906,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,mesothelial3,0.27247039958617,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,mesothelial3,0.47493476753523983,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,mesothelial3,-0.49466631431415947,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,mesothelial3,-0.2841480744088778,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,mesothelial3,0.0357100217491434,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,mesothelial3,0.5146517588973573,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,epithelial2,0.4430276119598322,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,epithelial2,1.623148433811858,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,epithelial2,-0.9955396170300785,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,epithelial2,0.22539136960009531,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,epithelial2,-0.28770669579829045,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,epithelial2,-0.09417230258506136,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,epithelial2,1.0430659867284873,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,epithelial2,0.9326739737988075,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,epithelial2,-0.9714125591076104,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,epithelial2,-0.20010816563362502,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,epithelial2,-0.5903065837269437,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,epithelial2,-0.47536116841937504,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,epithelial2,0.9842604789405892,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,epithelial2,0.8269251073786281,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,epithelial2,-0.6526941477697966,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,epithelial2,-2.306569188231289,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,epithelial2,-0.24520595560371794,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,epithelial2,-0.34136633718520926,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,epithelial2,1.0140181251607077,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,epithelial2,0.919539811740121,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,epithelial2,-2.306569188231289,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,epithelial2,-2.306569188231289,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,epithelial2,-0.6122153800464255,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,epithelial2,-0.500077452764503,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,epithelial2,1.5385510722448972,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,epithelial2,1.3711214997313426,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,epithelial2,-0.6392705897623667,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,epithelial2,-0.6160608469843911,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,epithelial2,-0.3309431335193057,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,epithelial2,-0.250643377649693,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,epithelial2,0.7188995836432039,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,epithelial2,1.262621773740299,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,epithelial2,-0.14651644789571613,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,epithelial2,-0.19280022070253353,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,epithelial2,-0.30693179828316286,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,epithelial2,-0.202538101438049,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,epithelial2,0.443027611959832,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,epithelial2,0.5155655148758747,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,epithelial2,-0.47262556227269714,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,epithelial2,-0.4097785951627743,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,epithelial2,-0.626762959375318,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,epithelial2,-0.9015437013480945,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,epithelial2,0.45295380639614735,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,epithelial2,1.3336085348472864,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,epithelial2,-0.2583489227108897,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,epithelial2,-0.8124934791605196,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,epithelial2,-0.8216443251225918,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,epithelial2,-0.4896172520720648,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,epithelial2,1.6034750187299927,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,epithelial2,1.2327106912853423,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,epithelial2,-0.3723332661671182,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,epithelial2,-0.19863159790498885,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,epithelial2,0.05757911749548282,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,epithelial2,0.20960520872715618,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,epithelial2,1.475563280101998,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,epithelial2,1.6742066236319424,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,epithelial2,-0.14651644789571613,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,epithelial2,-0.7358877095397554,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,epithelial2,-0.013472419558210436,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,epithelial2,-0.07030555163945543,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI001,composite9_minus_panmyeloid8,0.18098592161972354,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,composite9_minus_panmyeloid8,0.8699046362745406,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI001,composite9_minus_panmyeloid8,-0.3702286773696787,segment (ROI),submitted_all60
+12529,eutopic,Macrophages,S3_ROI002,composite9_minus_panmyeloid8,0.3049778272592225,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI001,composite9_minus_panmyeloid8,0.09546916743354777,segment (ROI),submitted_all60
+12529,eutopic,Stroma,S3_ROI002,composite9_minus_panmyeloid8,0.28266524085104844,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI003,composite9_minus_panmyeloid8,-0.2659820736310795,segment (ROI),submitted_all60
+12529,lesion,Epithelium,S3_ROI004,composite9_minus_panmyeloid8,-0.12529451186715765,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI003,composite9_minus_panmyeloid8,-1.0039820948174585,segment (ROI),submitted_all60
+12529,lesion,Macrophages,S3_ROI004,composite9_minus_panmyeloid8,0.3068456581963389,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI003,composite9_minus_panmyeloid8,-0.18279244484789206,segment (ROI),submitted_all60
+12529,lesion,Stroma,S3_ROI004,composite9_minus_panmyeloid8,-0.09038320043858336,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI001,composite9_minus_panmyeloid8,-0.005611659368993771,segment (ROI),submitted_all60
+2756,eutopic,Epithelium,S1_ROI002,composite9_minus_panmyeloid8,0.009061196302291408,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI001,composite9_minus_panmyeloid8,-1.0983167179287672,segment (ROI),submitted_all60
+2756,eutopic,Macrophages,S1_ROI002,composite9_minus_panmyeloid8,-0.12551536108830352,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI001,composite9_minus_panmyeloid8,0.2662258400813125,segment (ROI),submitted_all60
+2756,eutopic,Stroma,S1_ROI002,composite9_minus_panmyeloid8,0.05506292703793736,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI003,composite9_minus_panmyeloid8,0.01740145528025616,segment (ROI),submitted_all60
+2756,lesion,Epithelium,S1_ROI004,composite9_minus_panmyeloid8,-0.3877705786344396,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI003,composite9_minus_panmyeloid8,-0.1856795707575033,segment (ROI),submitted_all60
+2756,lesion,Macrophages,S1_ROI004,composite9_minus_panmyeloid8,0.12157161897031865,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI003,composite9_minus_panmyeloid8,0.09094132249157899,segment (ROI),submitted_all60
+2756,lesion,Stroma,S1_ROI004,composite9_minus_panmyeloid8,-0.1666474155505153,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI005,composite9_minus_panmyeloid8,0.19563270321297704,segment (ROI),submitted_all60
+4909,eutopic,Epithelium,S3_ROI006,composite9_minus_panmyeloid8,-0.005652683097479794,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI005,composite9_minus_panmyeloid8,-0.43736543233047387,segment (ROI),submitted_all60
+4909,eutopic,Macrophages,S3_ROI006,composite9_minus_panmyeloid8,-0.02638222302011045,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI005,composite9_minus_panmyeloid8,0.030790176077107323,segment (ROI),submitted_all60
+4909,eutopic,Stroma,S3_ROI006,composite9_minus_panmyeloid8,0.18782593431613828,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI007,composite9_minus_panmyeloid8,0.27425791596416826,segment (ROI),submitted_all60
+4909,lesion,Epithelium,S3_ROI008,composite9_minus_panmyeloid8,0.5498032020443816,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI009,composite9_minus_panmyeloid8,-0.5869586047497419,segment (ROI),submitted_all60
+4909,lesion,Macrophages,S3_ROI010,composite9_minus_panmyeloid8,0.007498789575931142,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI007,composite9_minus_panmyeloid8,-0.013187398270677775,segment (ROI),submitted_all60
+4909,lesion,Stroma,S3_ROI008,composite9_minus_panmyeloid8,0.4883822193589655,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI005,composite9_minus_panmyeloid8,0.48624208841594874,segment (ROI),submitted_all60
+5322,eutopic,Epithelium,S1_ROI006,composite9_minus_panmyeloid8,0.4898319713122401,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI005,composite9_minus_panmyeloid8,-0.3475453853324163,segment (ROI),submitted_all60
+5322,eutopic,Macrophages,S1_ROI006,composite9_minus_panmyeloid8,-0.5542721582169003,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI005,composite9_minus_panmyeloid8,-0.25942317416864846,segment (ROI),submitted_all60
+5322,eutopic,Stroma,S1_ROI006,composite9_minus_panmyeloid8,-0.14810468651865988,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI007,composite9_minus_panmyeloid8,-0.40575164356484894,segment (ROI),submitted_all60
+5322,lesion,Epithelium,S1_ROI008,composite9_minus_panmyeloid8,-0.44500316544205265,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI007,composite9_minus_panmyeloid8,0.2826861580331419,segment (ROI),submitted_all60
+5322,lesion,Macrophages,S1_ROI008,composite9_minus_panmyeloid8,0.48194267323568196,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI007,composite9_minus_panmyeloid8,-0.1495390634665823,segment (ROI),submitted_all60
+5322,lesion,Stroma,S1_ROI008,composite9_minus_panmyeloid8,-0.12502637264853877,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI001,composite9_minus_panmyeloid8,0.06779742195456073,segment (ROI),submitted_all60
+9997,eutopic,Epithelium,S4_ROI002,composite9_minus_panmyeloid8,0.04339858615503789,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI001,composite9_minus_panmyeloid8,-0.17837974426990666,segment (ROI),submitted_all60
+9997,eutopic,Macrophages,S4_ROI002,composite9_minus_panmyeloid8,-0.3161747113801583,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI001,composite9_minus_panmyeloid8,0.3154022463684753,segment (ROI),submitted_all60
+9997,eutopic,Stroma,S4_ROI002,composite9_minus_panmyeloid8,0.11063073906325815,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI003,composite9_minus_panmyeloid8,0.4003261264718703,segment (ROI),submitted_all60
+9997,lesion,Epithelium,S4_ROI004,composite9_minus_panmyeloid8,0.19303311297796955,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI003,composite9_minus_panmyeloid8,-0.3915568508881512,segment (ROI),submitted_all60
+9997,lesion,Macrophages,S4_ROI004,composite9_minus_panmyeloid8,0.38288643260741706,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI003,composite9_minus_panmyeloid8,0.3303246723864983,segment (ROI),submitted_all60
+9997,lesion,Stroma,S4_ROI004,composite9_minus_panmyeloid8,0.478721622335859,segment (ROI),submitted_all60
+12529,eutopic,Epithelium,,composite9,-0.2397407890670728,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.5254452789471321,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,epithelial2,1.033088022885845,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,m2_sc8,-0.45857995033095555,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,mesothelial3,0.4972372436779585,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,panmyeloid8,-0.7651860680142049,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,,stromal3,-1.1823216428263206,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,composite9,-0.12745031596288825,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.032625425055228086,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,epithelial2,-0.3850741237149916,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,m2_sc8,-0.23213773770666846,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,mesothelial3,-0.18625144838201974,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,panmyeloid8,-0.09482489090766016,patient (ROIs averaged),submitted_all60
+12529,eutopic,Macrophages,,stromal3,-0.40799762961392017,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,composite9,-0.16139904918093712,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,composite9_minus_panmyeloid8,0.1890672041422981,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,epithelial2,-0.1909394991916759,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,m2_sc8,-0.35269339258410193,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,mesothelial3,0.6988583401919399,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,panmyeloid8,-0.3504662533232352,patient (ROIs averaged),submitted_all60
+12529,eutopic,Stroma,,stromal3,0.3825484067584664,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,composite9,-0.41375032521199995,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.1956382927491186,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,epithelial2,0.9878699802636474,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,m2_sc8,-0.32302271072755084,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,mesothelial3,1.41246770578635,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,panmyeloid8,-0.21811203246288136,patient (ROIs averaged),submitted_all60
+12529,lesion,Epithelium,,stromal3,-1.0286102250055174,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,composite9,0.5585538005941733,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.3485682183105598,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,epithelial2,-0.5857603623706177,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,m2_sc8,0.7357968051976334,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,mesothelial3,-0.1644240507995398,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,panmyeloid8,0.9071220189047331,patient (ROIs averaged),submitted_all60
+12529,lesion,Macrophages,,stromal3,-0.12181098362079301,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,composite9,-0.18001005424001704,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,composite9_minus_panmyeloid8,-0.1365878226432377,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,epithelial2,-0.5328338760731594,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,m2_sc8,-0.3014127950696332,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,mesothelial3,0.6004908634509105,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,panmyeloid8,-0.04342223159677931,patient (ROIs averaged),submitted_all60
+12529,lesion,Stroma,,stromal3,1.0147096204093877,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,composite9,-0.9084581978513308,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.0017247684666488183,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,epithelial2,0.9055927931596086,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,m2_sc8,-0.9030877440233169,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,mesothelial3,0.4196407473748749,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,panmyeloid8,-0.9101829663179796,patient (ROIs averaged),submitted_all60
+2756,eutopic,Epithelium,,stromal3,-0.6582913796442311,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,composite9,-1.3281497572859027,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.6119160395085353,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,epithelial2,-1.4796316680005428,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,m2_sc8,-0.724352464008238,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,mesothelial3,-1.3111712327843705,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,panmyeloid8,-0.7162337177773674,patient (ROIs averaged),submitted_all60
+2756,eutopic,Macrophages,,stromal3,-0.5208716409577837,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,composite9,-0.14064203538189823,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,composite9_minus_panmyeloid8,0.16064438355962493,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,epithelial2,-0.2932861463944636,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,m2_sc8,-0.2512806016102168,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,mesothelial3,-0.09017593493375163,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,panmyeloid8,-0.30128641894152314,patient (ROIs averaged),submitted_all60
+2756,eutopic,Stroma,,stromal3,1.281061929260518,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,composite9,-1.069612475208116,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.1851845616770917,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,epithelial2,0.9667789684504143,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,m2_sc8,-0.9663204099011933,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,mesothelial3,0.14054309235073187,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,panmyeloid8,-0.8844279135310243,patient (ROIs averaged),submitted_all60
+2756,lesion,Epithelium,,stromal3,-0.9837552630245117,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,composite9,1.085407900400676,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.032053975893592324,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,epithelial2,-2.306569188231289,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,m2_sc8,1.054110177804326,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,mesothelial3,-1.3857194942604192,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,panmyeloid8,1.1174618762942683,patient (ROIs averaged),submitted_all60
+2756,lesion,Macrophages,,stromal3,-0.05940752634996124,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,composite9,-0.06763876327703615,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,composite9_minus_panmyeloid8,-0.03785304652946815,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,epithelial2,-0.5561464164054643,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,m2_sc8,-0.2942359028822458,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,mesothelial3,0.0635084309303875,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,panmyeloid8,-0.029785716747568004,patient (ROIs averaged),submitted_all60
+2756,lesion,Stroma,,stromal3,1.216759293377023,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,composite9,-0.32491157024255174,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.09499001005774863,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,epithelial2,1.4548362859881199,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,m2_sc8,-0.5335780097439026,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,mesothelial3,-0.11000147813111859,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,panmyeloid8,-0.41990158030030034,patient (ROIs averaged),submitted_all60
+4909,eutopic,Epithelium,,stromal3,-0.648963493750883,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,composite9,0.6619741942340825,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.23187382767529216,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,epithelial2,-0.6276657183733789,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,m2_sc8,0.8307897635532777,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,mesothelial3,-0.8592790288005686,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,panmyeloid8,0.8938480219093747,patient (ROIs averaged),submitted_all60
+4909,eutopic,Macrophages,,stromal3,0.7083311670408616,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,composite9,0.2709659554693926,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,composite9_minus_panmyeloid8,0.1093080551966228,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,epithelial2,-0.29079325558449937,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,m2_sc8,0.055150367345798215,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,mesothelial3,-0.019127983407025612,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,panmyeloid8,0.1616579002727698,patient (ROIs averaged),submitted_all60
+4909,eutopic,Stroma,,stromal3,1.2211474827149345,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,composite9,-0.5777225948088733,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,composite9_minus_panmyeloid8,0.41203055900427493,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,epithelial2,0.9907606786917514,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,m2_sc8,-0.7005660257312856,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,mesothelial3,0.39449594508093855,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,panmyeloid8,-0.9897531538131483,patient (ROIs averaged),submitted_all60
+4909,lesion,Epithelium,,stromal3,-1.2196476001281138,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,composite9,0.6964721689431155,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.2897299075869054,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,epithelial2,-0.16965833429912483,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,m2_sc8,0.7003551333473066,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,mesothelial3,-0.6069674713782822,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,panmyeloid8,0.9862020765300209,patient (ROIs averaged),submitted_all60
+4909,lesion,Macrophages,,stromal3,-0.5928439113174401,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,composite9,-0.19368610280438017,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,composite9_minus_panmyeloid8,0.23759741054414385,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,epithelial2,-0.25473494986060596,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,m2_sc8,-0.2800200049898643,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,mesothelial3,0.8534270390970866,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,panmyeloid8,-0.431283513348524,patient (ROIs averaged),submitted_all60
+4909,lesion,Stroma,,stromal3,0.47953371308742,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,composite9,-0.4093402133170831,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.4880370298640944,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,epithelial2,0.4792965634178533,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,m2_sc8,-0.8345811254525757,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,mesothelial3,-0.9328151905077313,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,panmyeloid8,-0.8973772431811775,patient (ROIs averaged),submitted_all60
+5322,eutopic,Epithelium,,stromal3,-0.3006293920251089,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,composite9,0.8450085429996004,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.4509087717746583,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,epithelial2,-0.44120207871773576,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,m2_sc8,1.22055044856357,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,mesothelial3,-0.6169914712685125,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,panmyeloid8,1.2959173147742586,patient (ROIs averaged),submitted_all60
+5322,eutopic,Macrophages,,stromal3,0.4217096416264598,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,composite9,0.31559583603315355,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,composite9_minus_panmyeloid8,-0.20376393034365417,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,epithelial2,-0.7641533303617063,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,m2_sc8,0.2390166828107612,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,mesothelial3,0.26107954217515983,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,panmyeloid8,0.5193597663768077,patient (ROIs averaged),submitted_all60
+5322,eutopic,Stroma,,stromal3,1.3269932184690014,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,composite9,-0.6956829373941937,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.4253774045034508,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,epithelial2,0.8932811706217169,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,m2_sc8,-0.695598315563687,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,mesothelial3,-0.17933489445935574,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,panmyeloid8,-0.27030553289074294,patient (ROIs averaged),submitted_all60
+5322,lesion,Epithelium,,stromal3,-1.188777289779157,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,composite9,1.5389145276501583,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,composite9_minus_panmyeloid8,0.38231441563441193,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,epithelial2,-0.5354212009357047,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,m2_sc8,1.584015813504547,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,mesothelial3,-0.18118968526930884,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,panmyeloid8,1.1566001120157465,patient (ROIs averaged),submitted_all60
+5322,lesion,Macrophages,,stromal3,0.11577666947205031,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,composite9,0.4062700148008278,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,composite9_minus_panmyeloid8,-0.13728271805756054,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,epithelial2,-0.6556307885973283,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,m2_sc8,0.12083201778342081,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,mesothelial3,0.2670247778850053,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,panmyeloid8,0.5435527328583883,patient (ROIs averaged),submitted_all60
+5322,lesion,Stroma,,stromal3,1.1917235430632296,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,composite9,-0.5780556720718657,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.05559800405479931,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,epithelial2,1.4180928550076675,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,m2_sc8,-0.5807477283454079,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,mesothelial3,0.3845243305243647,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,panmyeloid8,-0.6336536761266651,patient (ROIs averaged),submitted_all60
+9997,eutopic,Epithelium,,stromal3,-0.9670455260382781,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,composite9,0.9525690966425246,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.24727722782503248,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,epithelial2,-0.2854824320360535,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,m2_sc8,1.4557486238402757,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,mesothelial3,-0.16556526172884004,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,panmyeloid8,1.1998463244675572,patient (ROIs averaged),submitted_all60
+9997,eutopic,Macrophages,,stromal3,0.21567364391145794,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,composite9,-0.27387335837633975,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,composite9_minus_panmyeloid8,0.21301649271586673,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,epithelial2,0.1335921631113195,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,m2_sc8,-0.27732872210985415,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,mesothelial3,0.5562402880627046,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,panmyeloid8,-0.4868898510922065,patient (ROIs averaged),submitted_all60
+9997,eutopic,Stroma,,stromal3,0.751695762478169,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,composite9,-0.46585842500913255,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,composite9_minus_panmyeloid8,0.29667961972491996,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,epithelial2,1.57488495186697,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,m2_sc8,-0.5082612627801244,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,mesothelial3,0.3737025835607049,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,panmyeloid8,-0.7625380447340524,patient (ROIs averaged),submitted_all60
+9997,lesion,Epithelium,,stromal3,-1.2829239437874866,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,composite9,1.0509416791861292,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.004335209140367058,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,epithelial2,-0.44120207871773576,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,m2_sc8,1.5629170884747077,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,mesothelial3,-0.3894071943615186,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,panmyeloid8,1.0552768883264965,patient (ROIs averaged),submitted_all60
+9997,lesion,Macrophages,,stromal3,-0.08379513904399817,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,composite9,-0.22669108026221024,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,composite9_minus_panmyeloid8,0.40452314736117867,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,epithelial2,-0.04188898559883293,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,m2_sc8,-0.3414780186648076,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,mesothelial3,0.2751808903232503,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,panmyeloid8,-0.631214227623389,patient (ROIs averaged),submitted_all60
+9997,lesion,Stroma,,stromal3,0.9200284952445296,patient (ROIs averaged),submitted_all60
+12529,eutopic,Epithelium,S3_ROI002,composite9,-0.2799790515637856,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,composite9,0.8859061459574057,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,composite9,0.060417099864732704,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,composite9,-0.5465041712992248,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,composite9,-0.28280175175847305,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,composite9,0.581703060462555,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,composite9,1.296627186142048,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,composite9,-0.27175733585597384,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,composite9,-0.02935893384255281,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,composite9,-1.3719213435058555,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,composite9,-1.1802728389637953,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,composite9,-0.15777159510037891,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,composite9,-0.5594114226370661,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,composite9,-1.660879881127674,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,composite9,-1.0173521432710757,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,composite9,1.3546605513023149,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,composite9,-0.006043561415085471,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,composite9,-0.5326967744970116,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,composite9,-0.6033456962393614,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,composite9,1.0045319496133716,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,composite9,0.6549470448970036,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,composite9,0.28907826580609486,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,composite9,0.14545125257341743,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,composite9,-0.8129683823849094,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,composite9,1.280490282789142,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,composite9,0.48559161523405225,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,composite9,-0.0974278176127468,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,composite9,-0.3989791687467959,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,composite9,-0.6684369783069146,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,composite9,-0.6338870678393627,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,composite9,1.3652878343928845,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,composite9,0.8069012948446864,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,composite9,0.1384273408528835,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,composite9,0.09353475610672017,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,composite9,-1.0563073124879074,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,composite9,-0.5705701267384475,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,composite9,1.5172970310616691,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,composite9,1.9880355710686917,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,composite9,0.3069850166977821,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,composite9,0.17738681238868567,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,composite9,-0.8627342575899476,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,composite9,-0.5661044456197314,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,composite9,-0.28276548930078943,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,composite9,-0.3628650937780984,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,composite9,-0.7075739299310562,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,composite9,-0.7193645478221097,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,composite9,1.0449952739645574,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,composite9,1.3840566251156716,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,composite9,-0.3331939311354185,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,composite9,-0.28903696076482027,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,panmyeloid8,-0.965387282788364,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,panmyeloid8,0.49714945470001126,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,panmyeloid8,-0.14691700225562002,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,panmyeloid8,-0.25284262956038006,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,panmyeloid8,-0.13797078142522534,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,panmyeloid8,1.3186589224554042,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,panmyeloid8,1.0806919749091841,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,panmyeloid8,-0.03458181926180238,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,panmyeloid8,0.0841764601497756,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,panmyeloid8,-1.0972967716135997,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,panmyeloid8,-1.012760184710475,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,panmyeloid8,-0.2718988015250131,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,panmyeloid8,-0.5419882996286018,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,panmyeloid8,-1.368464175454654,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,panmyeloid8,-0.5355516057327181,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,panmyeloid8,1.3432025301559225,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,panmyeloid8,-0.12162540143182572,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,panmyeloid8,-0.5808551500663426,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,panmyeloid8,-0.4253433636302289,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,panmyeloid8,1.4042226016012318,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,panmyeloid8,0.3970519996860854,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,panmyeloid8,0.19705038406402076,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,panmyeloid8,-0.04387478085498016,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,panmyeloid8,-1.1521301330052058,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,panmyeloid8,1.7357069249356432,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,panmyeloid8,0.4733423847355425,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,panmyeloid8,-0.09661208196589796,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,panmyeloid8,-0.7971651693704851,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,panmyeloid8,-0.9158774295282905,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,panmyeloid8,-0.9873715303411231,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,panmyeloid8,1.3544691738186774,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,panmyeloid8,1.4491060554085657,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,panmyeloid8,0.3816710851011009,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,panmyeloid8,0.2651571212292064,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,panmyeloid8,-0.42526586457905474,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,panmyeloid8,-0.22703688559917232,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,panmyeloid8,1.192431606820601,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,panmyeloid8,1.4323581773189686,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,panmyeloid8,0.3814027497524492,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,panmyeloid8,0.3994940588752925,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,panmyeloid8,-0.7780711247380876,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,panmyeloid8,-0.5344264346649017,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,panmyeloid8,-0.5872416902444045,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,panmyeloid8,-0.3651020995218352,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,panmyeloid8,-0.9599189639752703,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,panmyeloid8,-0.8037860941117836,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,panmyeloid8,1.08710149455514,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,panmyeloid8,0.977640504867408,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,panmyeloid8,-0.5616472284807011,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,panmyeloid8,-0.7230748850741752,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,m2_sc8,-0.41868585273933046,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,m2_sc8,0.8385130212068368,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,m2_sc8,-0.15074578618549025,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,m2_sc8,-0.4888445647357525,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,m2_sc8,-0.12550038106506,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,m2_sc8,0.8044882901441694,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,m2_sc8,1.341951242685254,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,m2_sc8,-0.37154447831359105,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,m2_sc8,-0.15703050992708772,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,m2_sc8,-0.8521459120830293,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,m2_sc8,-1.3089722082512074,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,m2_sc8,0.002120179451725497,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,m2_sc8,-0.7228206386120084,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,m2_sc8,-1.2160760468926899,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,m2_sc8,-0.9476493130351847,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,m2_sc8,1.206026321291865,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,m2_sc8,-0.24578360767187601,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,m2_sc8,-0.6008996778810617,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,m2_sc8,-0.708065515732031,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,m2_sc8,1.1004151616649767,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,m2_sc8,0.6500979089634208,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,m2_sc8,0.02577856381217136,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,m2_sc8,-0.08370907904960884,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,m2_sc8,-0.6444197000812054,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,m2_sc8,1.0267781741668327,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,m2_sc8,0.6363487730344279,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,m2_sc8,-0.14161569649863423,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,m2_sc8,-0.4346816979237613,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,m2_sc8,-1.218958901831957,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,m2_sc8,-0.7244067790146898,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,m2_sc8,1.5408203175408963,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,m2_sc8,1.0942313189031,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,m2_sc8,0.09965332053402633,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,m2_sc8,0.06301294683172914,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,m2_sc8,-1.0655381708840814,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,m2_sc8,-0.6133608447729145,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,m2_sc8,1.7668088794866772,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,m2_sc8,1.7428543890952666,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,m2_sc8,0.09821514412292992,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,m2_sc8,-0.2276343876985846,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,m2_sc8,-0.7761444519891664,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,m2_sc8,-0.45417551675659124,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,m2_sc8,-0.3251960661342895,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,m2_sc8,-0.23277781891388588,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,m2_sc8,-0.6146169498595944,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,m2_sc8,-0.6602009685042969,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,m2_sc8,1.4394121771625246,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,m2_sc8,1.7791879194871691,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,m2_sc8,-0.39290434659158735,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,m2_sc8,-0.33160817995574365,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,stromal3,-1.3064765605001052,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,stromal3,0.12734340233181865,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,stromal3,0.7780347257829666,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,stromal3,-1.2128392914845887,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,stromal3,-0.8572179792810877,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,stromal3,-0.1536225419935124,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,stromal3,0.33274080233191855,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,stromal3,0.90255113268449,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,stromal3,1.075051023694245,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,stromal3,-0.8486288764078264,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,stromal3,-0.7738785370336343,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,stromal3,1.0468241034221484,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,stromal3,1.185900759192964,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,stromal3,-1.5090844731626347,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,stromal3,-0.6221358954807567,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,stromal3,0.0007555111093173148,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,stromal3,1.1066581620646538,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,stromal3,-0.5456555450774198,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,stromal3,-0.9494205537780488,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,stromal3,0.7596193271730073,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,stromal3,0.627495157936269,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,stromal3,1.2400291712001776,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,stromal3,0.9310115381475254,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,stromal3,-1.1967538650235057,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,stromal3,-0.9805596907180565,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,stromal3,-0.04480150280127342,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,stromal3,0.26253147614104144,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,stromal3,0.5281882187200598,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,stromal3,-0.48624111467357684,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,stromal3,-0.3317197931309032,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,stromal3,0.7093155973843461,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,stromal3,0.23005887537292322,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,stromal3,1.0349782598084425,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,stromal3,1.1350945854936079,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,stromal3,-1.2043392412819516,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,stromal3,-1.344177835628691,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,stromal3,0.12002142788626628,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,stromal3,0.27390139007422404,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,stromal3,0.8998943809564514,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,stromal3,1.0474352513528598,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,stromal3,-0.9884402854057708,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,stromal3,-1.0401587230517748,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,stromal3,0.7978868781680682,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,stromal3,0.5982453645778274,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,stromal3,-1.4884312820299501,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,stromal3,-1.3270995396981518,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,stromal3,0.03589716066301448,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,stromal3,-0.23811935336069148,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,stromal3,0.8151390069461218,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,stromal3,0.8471997903871519,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,mesothelial3,,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,mesothelial3,,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,mesothelial3,,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,mesothelial3,,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,mesothelial3,,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,mesothelial3,,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,mesothelial3,,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,mesothelial3,,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,mesothelial3,,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,mesothelial3,,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,mesothelial3,,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,mesothelial3,,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,mesothelial3,,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,mesothelial3,,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,mesothelial3,,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,mesothelial3,,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,mesothelial3,,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,mesothelial3,,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,mesothelial3,,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,mesothelial3,,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,mesothelial3,,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,mesothelial3,,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,mesothelial3,,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,mesothelial3,,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,mesothelial3,,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,epithelial2,1.6056254124756233,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,epithelial2,0.2670098768258823,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,epithelial2,-0.11935907394468771,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,epithelial2,1.01013487687451,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,epithelial2,0.9247450578312519,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,epithelial2,-1.0717791400552434,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,epithelial2,0.08084724507739693,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,epithelial2,-0.720583996662544,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,epithelial2,-0.5871709455825291,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,epithelial2,0.7695100117322194,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,epithelial2,0.6380923284221733,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,epithelial2,-0.5110108073885469,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,epithelial2,-0.5457636595974922,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,epithelial2,0.9229180405586136,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,epithelial2,0.7776560308266832,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,epithelial2,-2.8372939120965563,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,epithelial2,-0.8399061059104893,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,epithelial2,1.4112641777889436,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,epithelial2,1.2759147042363717,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,epithelial2,-0.740500248402215,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,epithelial2,-0.8972320063015581,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,epithelial2,-0.564536791916991,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,epithelial2,-0.4312282803599322,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,epithelial2,1.13655710376403,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,epithelial2,-0.13946767319159864,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,epithelial2,-0.19821581195343035,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,epithelial2,-0.4338104190087555,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,epithelial2,-0.39255536908651567,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,epithelial2,0.27347218849956567,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,epithelial2,0.3844577079298118,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,epithelial2,-0.5048304987806427,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,epithelial2,-0.4338104190087555,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,epithelial2,-0.9478448046075603,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,epithelial2,-1.2342300164304734,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,epithelial2,0.330534182090953,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,epithelial2,1.2212961584066728,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,epithelial2,-0.26356764663653,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,epithelial2,-0.8319958438809181,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,epithelial2,-1.117745250823424,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,epithelial2,-0.7960566998716134,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,epithelial2,1.5183741826124963,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,epithelial2,1.2267065981525498,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,epithelial2,-0.08829293908481166,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,epithelial2,0.1475729971305685,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,epithelial2,1.3400819532402708,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,epithelial2,1.5176940799238825,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,epithelial2,-0.35750277103803085,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,epithelial2,-0.7991732445977995,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,epithelial2,-0.15839756224971274,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,epithelial2,-0.21660297593111613,segment (ROI),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,composite9_minus_panmyeloid8,0.6854082312245784,segment (ROI),qc_pass
+12529,eutopic,Macrophages,S3_ROI002,composite9_minus_panmyeloid8,0.3887566912573944,segment (ROI),qc_pass
+12529,eutopic,Stroma,S3_ROI002,composite9_minus_panmyeloid8,0.20733410212035272,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI003,composite9_minus_panmyeloid8,-0.29366154173884473,segment (ROI),qc_pass
+12529,lesion,Epithelium,S3_ROI004,composite9_minus_panmyeloid8,-0.1448309703332477,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI003,composite9_minus_panmyeloid8,-0.7369558619928491,segment (ROI),qc_pass
+12529,lesion,Macrophages,S3_ROI004,composite9_minus_panmyeloid8,0.21593521123286386,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI003,composite9_minus_panmyeloid8,-0.23717551659417146,segment (ROI),qc_pass
+12529,lesion,Stroma,S3_ROI004,composite9_minus_panmyeloid8,-0.11353539399232841,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI001,composite9_minus_panmyeloid8,-0.27462457189225575,segment (ROI),qc_pass
+2756,eutopic,Epithelium,S1_ROI002,composite9_minus_panmyeloid8,-0.1675126542533203,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI001,composite9_minus_panmyeloid8,0.1141272064246342,segment (ROI),qc_pass
+2756,eutopic,Stroma,S1_ROI002,composite9_minus_panmyeloid8,-0.01742312300846427,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI003,composite9_minus_panmyeloid8,-0.2924157056730199,segment (ROI),qc_pass
+2756,lesion,Epithelium,S1_ROI004,composite9_minus_panmyeloid8,-0.4818005375383576,segment (ROI),qc_pass
+2756,lesion,Macrophages,S1_ROI004,composite9_minus_panmyeloid8,0.011458021146392383,segment (ROI),qc_pass
+2756,lesion,Stroma,S1_ROI003,composite9_minus_panmyeloid8,0.11558184001674025,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI005,composite9_minus_panmyeloid8,0.048158375569331,segment (ROI),qc_pass
+4909,eutopic,Epithelium,S3_ROI006,composite9_minus_panmyeloid8,-0.1780023326091325,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI005,composite9_minus_panmyeloid8,-0.39969065198786025,segment (ROI),qc_pass
+4909,eutopic,Macrophages,S3_ROI006,composite9_minus_panmyeloid8,0.2578950452109182,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI005,composite9_minus_panmyeloid8,0.0920278817420741,segment (ROI),qc_pass
+4909,eutopic,Stroma,S3_ROI006,composite9_minus_panmyeloid8,0.1893260334283976,segment (ROI),qc_pass
+4909,lesion,Epithelium,S3_ROI008,composite9_minus_panmyeloid8,0.3391617506202964,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI009,composite9_minus_panmyeloid8,-0.45521664214650115,segment (ROI),qc_pass
+4909,lesion,Macrophages,S3_ROI010,composite9_minus_panmyeloid8,0.012249230498509733,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI007,composite9_minus_panmyeloid8,-0.0008157356468488364,segment (ROI),qc_pass
+4909,lesion,Stroma,S3_ROI008,composite9_minus_panmyeloid8,0.3981860006236892,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI005,composite9_minus_panmyeloid8,0.24744045122137592,segment (ROI),qc_pass
+5322,eutopic,Epithelium,S1_ROI006,composite9_minus_panmyeloid8,0.35348446250176047,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI005,composite9_minus_panmyeloid8,0.010818660574207106,segment (ROI),qc_pass
+5322,eutopic,Macrophages,S1_ROI006,composite9_minus_panmyeloid8,-0.6422047605638793,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI005,composite9_minus_panmyeloid8,-0.24324374424821743,segment (ROI),qc_pass
+5322,eutopic,Stroma,S1_ROI006,composite9_minus_panmyeloid8,-0.17162236512248624,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI007,composite9_minus_panmyeloid8,-0.6310414479088526,segment (ROI),qc_pass
+5322,lesion,Epithelium,S1_ROI008,composite9_minus_panmyeloid8,-0.3435332411392752,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI007,composite9_minus_panmyeloid8,0.32486542424106823,segment (ROI),qc_pass
+5322,lesion,Macrophages,S1_ROI008,composite9_minus_panmyeloid8,0.555677393749723,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI007,composite9_minus_panmyeloid8,-0.07441773305466709,segment (ROI),qc_pass
+5322,lesion,Stroma,S1_ROI008,composite9_minus_panmyeloid8,-0.22210724648660682,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI001,composite9_minus_panmyeloid8,-0.08466313285186,segment (ROI),qc_pass
+9997,eutopic,Epithelium,S4_ROI002,composite9_minus_panmyeloid8,-0.031678010954829694,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI001,composite9_minus_panmyeloid8,0.3044762009436151,segment (ROI),qc_pass
+9997,eutopic,Stroma,S4_ROI002,composite9_minus_panmyeloid8,0.0022370057437368085,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI003,composite9_minus_panmyeloid8,0.25234503404421416,segment (ROI),qc_pass
+9997,lesion,Epithelium,S4_ROI004,composite9_minus_panmyeloid8,0.08442154628967391,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI003,composite9_minus_panmyeloid8,-0.042106220590582666,segment (ROI),qc_pass
+9997,lesion,Macrophages,S4_ROI004,composite9_minus_panmyeloid8,0.4064161202482637,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI003,composite9_minus_panmyeloid8,0.22845329734528264,segment (ROI),qc_pass
+9997,lesion,Stroma,S4_ROI004,composite9_minus_panmyeloid8,0.4340379243093549,segment (ROI),qc_pass
+12529,eutopic,Epithelium,,composite9,-0.2799790515637856,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.6854082312245784,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,epithelial2,1.6056254124756233,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,m2_sc8,-0.41868585273933046,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,panmyeloid8,-0.965387282788364,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,,stromal3,-1.3064765605001052,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,composite9,0.8859061459574057,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,composite9_minus_panmyeloid8,0.3887566912573944,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,epithelial2,0.2670098768258823,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,m2_sc8,0.8385130212068368,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,panmyeloid8,0.49714945470001126,patient (ROIs averaged),qc_pass
+12529,eutopic,Macrophages,,stromal3,0.12734340233181865,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,composite9,0.060417099864732704,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,composite9_minus_panmyeloid8,0.20733410212035272,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,epithelial2,-0.11935907394468771,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,m2_sc8,-0.15074578618549025,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,panmyeloid8,-0.14691700225562002,patient (ROIs averaged),qc_pass
+12529,eutopic,Stroma,,stromal3,0.7780347257829666,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,composite9,-0.4146529615288489,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.21924625603604622,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,epithelial2,0.967439967352881,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,m2_sc8,-0.3071724729004063,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,panmyeloid8,-0.1954067054928027,patient (ROIs averaged),qc_pass
+12529,lesion,Epithelium,,stromal3,-1.0350286353828382,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,composite9,0.9391651233023015,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.26051032537999264,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,epithelial2,-0.49546594748892325,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,m2_sc8,1.0732197664147116,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,panmyeloid8,1.199675448682294,patient (ROIs averaged),qc_pass
+12529,lesion,Macrophages,,stromal3,0.08955913016920307,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,composite9,-0.15055813484926334,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,composite9_minus_panmyeloid8,-0.17535545529324995,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,epithelial2,-0.6538774711225366,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,m2_sc8,-0.26428749412033936,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,panmyeloid8,0.024797320443986613,patient (ROIs averaged),qc_pass
+12529,lesion,Stroma,,stromal3,0.9888010781893675,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,composite9,-1.2760970912348255,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.22106861307278802,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,epithelial2,0.7038011700771964,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,m2_sc8,-1.0805590601671184,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,panmyeloid8,-1.0550284781620374,patient (ROIs averaged),qc_pass
+2756,eutopic,Epithelium,,stromal3,-0.8112537067207304,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,composite9,-0.3585915088687225,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,composite9_minus_panmyeloid8,0.048352041708084964,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,epithelial2,-0.5283872334930195,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,m2_sc8,-0.36035022958014146,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,panmyeloid8,-0.4069435505768075,patient (ROIs averaged),qc_pass
+2756,eutopic,Stroma,,stromal3,1.1163624313075562,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,composite9,-1.3391160121993748,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.38710812160568875,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,epithelial2,0.8502870356926484,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,m2_sc8,-1.0818626799639373,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,panmyeloid8,-0.9520078905936861,patient (ROIs averaged),qc_pass
+2756,lesion,Epithelium,,stromal3,-1.0656101843216956,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,composite9,1.3546605513023149,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,composite9_minus_panmyeloid8,0.011458021146392383,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,epithelial2,-2.8372939120965563,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,m2_sc8,1.206026321291865,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,panmyeloid8,1.3432025301559225,patient (ROIs averaged),qc_pass
+2756,lesion,Macrophages,,stromal3,0.0007555111093173148,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,composite9,-0.006043561415085471,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,composite9_minus_panmyeloid8,0.11558184001674025,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,epithelial2,-0.8399061059104893,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,m2_sc8,-0.24578360767187601,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,panmyeloid8,-0.12162540143182572,patient (ROIs averaged),qc_pass
+2756,lesion,Stroma,,stromal3,1.1066581620646538,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,composite9,-0.5680212353681865,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.06492197851990075,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,epithelial2,1.3435894410126576,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,m2_sc8,-0.6544825968065464,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,panmyeloid8,-0.5030992568482857,patient (ROIs averaged),qc_pass
+4909,eutopic,Epithelium,,stromal3,-0.7475380494277343,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,composite9,0.8297394972551876,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.07089780338847101,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,epithelial2,-0.8188661273518865,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,m2_sc8,0.8752565353141988,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,panmyeloid8,0.9006373006436585,patient (ROIs averaged),qc_pass
+4909,eutopic,Macrophages,,stromal3,0.6935572425546381,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,composite9,0.21726475918975613,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,composite9_minus_panmyeloid8,0.14067695758523585,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,epithelial2,-0.4978825361384616,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,m2_sc8,-0.028965257618718737,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,panmyeloid8,0.0765878016045203,patient (ROIs averaged),qc_pass
+4909,eutopic,Stroma,,stromal3,1.0855203546738514,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,composite9,-0.8129683823849094,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,composite9_minus_panmyeloid8,0.3391617506202964,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,epithelial2,1.13655710376403,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,m2_sc8,-0.6444197000812054,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,panmyeloid8,-1.1521301330052058,patient (ROIs averaged),qc_pass
+4909,lesion,Epithelium,,stromal3,-1.1967538650235057,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,composite9,0.8830409490115971,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.2214837058239957,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,epithelial2,-0.1688417425725145,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,m2_sc8,0.8315634736006303,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,panmyeloid8,1.104524654835593,patient (ROIs averaged),qc_pass
+4909,lesion,Macrophages,,stromal3,-0.5126805967596649,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,composite9,-0.24820349317977136,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,composite9_minus_panmyeloid8,0.19868513248842018,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,epithelial2,-0.4131828940476356,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,m2_sc8,-0.2881486972111978,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,panmyeloid8,-0.44688862566819154,patient (ROIs averaged),qc_pass
+4909,lesion,Stroma,,stromal3,0.39535984743055064,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,composite9,-0.6511620230731386,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.3004624568615682,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,epithelial2,0.32896494821468875,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,m2_sc8,-0.9716828404233234,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,panmyeloid8,-0.9516244799347069,patient (ROIs averaged),qc_pass
+5322,eutopic,Epithelium,,stromal3,-0.40898045390224,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,composite9,1.0860945646187854,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.3156930499948361,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,epithelial2,-0.4693204588946991,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,m2_sc8,1.3175258182219982,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,panmyeloid8,1.4017876146136214,patient (ROIs averaged),qc_pass
+5322,eutopic,Macrophages,,stromal3,0.4696872363786347,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,composite9,0.11598104847980184,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,composite9_minus_panmyeloid8,-0.20743305468535184,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,epithelial2,-1.0910374105190168,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,m2_sc8,0.08133313368287773,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,panmyeloid8,0.3234141031651537,patient (ROIs averaged),qc_pass
+5322,eutopic,Stroma,,stromal3,1.0850364226510252,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,composite9,-0.8134387196131775,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.4872873445240639,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,epithelial2,0.775915170248813,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,m2_sc8,-0.839449507828498,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,panmyeloid8,-0.3261513750891135,patient (ROIs averaged),qc_pass
+5322,lesion,Epithelium,,stromal3,-1.2742585384553213,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,composite9,1.7526663010651804,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,composite9_minus_panmyeloid8,0.44027140899539563,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,epithelial2,-0.547781745258724,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,m2_sc8,1.754831634290972,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,panmyeloid8,1.3123948920697848,patient (ROIs averaged),qc_pass
+5322,lesion,Macrophages,,stromal3,0.19696140898024517,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,composite9,0.2421859145432339,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,composite9_minus_panmyeloid8,-0.14826248977063694,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,epithelial2,-0.9569009753475187,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,m2_sc8,-0.06470962178782734,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,panmyeloid8,0.39044840431387084,patient (ROIs averaged),qc_pass
+5322,lesion,Stroma,,stromal3,0.9736648161546555,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,composite9,-0.7144193516048395,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.05817057190334485,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,epithelial2,1.372540390382523,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,m2_sc8,-0.6151599843728788,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,panmyeloid8,-0.6562487797014946,patient (ROIs averaged),qc_pass
+9997,eutopic,Epithelium,,stromal3,-1.0142995042287728,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,composite9,-0.3228152915394439,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,composite9_minus_panmyeloid8,0.15335660334367596,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,epithelial2,0.029640029022878427,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,m2_sc8,-0.2789869425240877,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,panmyeloid8,-0.47617189488311984,patient (ROIs averaged),qc_pass
+9997,eutopic,Stroma,,stromal3,0.6980661213729478,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,composite9,-0.7134692388765829,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,composite9_minus_panmyeloid8,0.16838329016694403,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,epithelial2,1.4288880165820768,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,m2_sc8,-0.6374089591819456,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,panmyeloid8,-0.881852529043527,patient (ROIs averaged),qc_pass
+9997,lesion,Epithelium,,stromal3,-1.407765410864051,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,composite9,1.2145259495401146,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,composite9_minus_panmyeloid8,0.1821549498288405,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,epithelial2,-0.5783380078179152,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,m2_sc8,1.609300048324847,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,panmyeloid8,1.032370999711274,patient (ROIs averaged),qc_pass
+9997,lesion,Macrophages,,stromal3,-0.1011110963488385,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,composite9,-0.3111154459501194,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,composite9_minus_panmyeloid8,0.33124561082731874,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,epithelial2,-0.18750026909041445,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,m2_sc8,-0.3622562632736655,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,panmyeloid8,-0.6423610567774382,patient (ROIs averaged),qc_pass
+9997,lesion,Stroma,,stromal3,0.8311693986666369,patient (ROIs averaged),qc_pass
+12529,eutopic,Epithelium,S3_ROI002,composite9,-0.3557299466494367,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,composite9,1.170789888193158,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,composite9,0.013030214098550433,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,composite9,-0.6298271738146978,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,composite9,-0.3638736298199174,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,composite9,0.8532553776271752,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,composite9,1.2696143362016004,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,composite9,-0.3266220611423678,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,composite9,-0.0837779908026798,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,composite9,-1.1464734700200143,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,composite9,-1.1638484951887984,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,composite9,-0.23354832250105817,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,composite9,-0.6343656255674911,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,composite9,-1.2461254283725467,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,composite9,-0.9736763679856416,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,composite9,1.6709735262693401,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,composite9,-0.053447800394964676,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,composite9,-0.615267010997263,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,composite9,-0.6833449308196152,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,composite9,0.9443921608015494,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,composite9,0.6271288441041623,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,composite9,0.23704055810529395,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,composite9,0.09712701786747933,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,composite9,-0.9066918589361604,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,composite9,1.2163755101556601,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,composite9,0.40713044364994305,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,composite9,-0.160763665432205,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,composite9,-0.4720364997658043,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,composite9,-0.4920603129994394,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,composite9,-0.711078570374722,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,composite9,1.3052009617905636,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,composite9,1.1196613900103087,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,composite9,0.08441317940604762,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,composite9,0.02788549400738422,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,composite9,-0.9347109463973163,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,composite9,-0.6690080974034881,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,composite9,1.4540096235388813,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,composite9,1.9620062869613593,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,composite9,0.2550999014006027,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,composite9,0.13435088332939873,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,composite9,-0.9366831003195039,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,composite9,-0.6426464945154134,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,composite9,-0.33550925974462975,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,composite9,-0.43451205860206654,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,composite9,-0.7791011108464742,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,composite9,-0.7942779134577581,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,composite9,0.9868204774209024,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,composite9,1.6883037515790424,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,composite9,-0.3991487757039679,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,composite9,-0.3464529079429227,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,panmyeloid8,-1.0068677223567937,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,panmyeloid8,0.7581957125811001,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,panmyeloid8,-0.19543796575004085,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,panmyeloid8,-0.2996996467622407,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,panmyeloid8,-0.1888668867683955,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,panmyeloid8,1.5893777788333492,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,panmyeloid8,1.0260277432254974,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,panmyeloid8,-0.09884880029466689,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,panmyeloid8,0.04374124409449531,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,panmyeloid8,-1.1293193415655092,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,panmyeloid8,-1.0659349115138221,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,panmyeloid8,-0.31899634364222507,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,panmyeloid8,-0.6017501277824734,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,panmyeloid8,-1.1189490687410837,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,panmyeloid8,-0.48849260297024927,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,panmyeloid8,1.6027094164298732,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,panmyeloid8,-0.171399215987125,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,panmyeloid8,-0.6342022918604543,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,panmyeloid8,-0.4643268221562355,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,panmyeloid8,1.3305589405982796,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,panmyeloid8,0.34595267226011883,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,panmyeloid8,0.12975793831381022,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,panmyeloid8,-0.09726621267449427,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,panmyeloid8,-1.205606357129562,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,panmyeloid8,1.6766561039352272,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,panmyeloid8,0.4420786456901782,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,panmyeloid8,-0.14734769945536996,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,panmyeloid8,-0.8398721706981168,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,panmyeloid8,-0.4995648317855788,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,panmyeloid8,-0.8762003238196082,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,panmyeloid8,1.2951908617852892,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,panmyeloid8,1.7372591283839298,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,panmyeloid8,0.3291681668986131,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,panmyeloid8,0.2129710795574626,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,panmyeloid8,-0.5066129243179126,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,panmyeloid8,-0.2667827253094462,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,panmyeloid8,1.1211750024169687,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,panmyeloid8,1.3622705996488171,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,panmyeloid8,0.3362340468925318,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,panmyeloid8,0.33029458859993766,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,panmyeloid8,-0.8384932390211624,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,panmyeloid8,-0.5926668760178416,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,panmyeloid8,-0.6307475117347792,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,panmyeloid8,-0.40457596116715516,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,panmyeloid8,-1.0232482984840128,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,panmyeloid8,-0.852717121232331,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,panmyeloid8,1.0244852003015843,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,panmyeloid8,1.2615452713462525,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,panmyeloid8,-0.6275546883508412,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,panmyeloid8,-0.7633014524437797,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,m2_sc8,-0.4659759879449371,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,m2_sc8,1.1055944140739717,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,m2_sc8,-0.2012152901115595,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,m2_sc8,-0.5420560361846574,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,m2_sc8,-0.18676480402578924,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,m2_sc8,1.0552968205565731,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,m2_sc8,1.2856502555325056,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,m2_sc8,-0.4159788537750733,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,m2_sc8,-0.21365403711506034,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,m2_sc8,-0.7540773282447197,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,m2_sc8,-1.1436242671395531,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,m2_sc8,-0.051125263903998394,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,m2_sc8,-0.7941974967111153,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,m2_sc8,-1.103728510139357,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,m2_sc8,-0.986790923386842,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,m2_sc8,1.4716297687630258,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,m2_sc8,-0.29220893546290444,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,m2_sc8,-0.6632722423824361,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,m2_sc8,-0.7561153212425272,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,m2_sc8,1.0207899421630593,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,m2_sc8,0.6027065109078606,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,m2_sc8,-0.03669357535994326,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,m2_sc8,-0.1396076532960993,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,m2_sc8,-0.6981400869542124,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,m2_sc8,1.184059701077559,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,m2_sc8,0.5630181187794464,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,m2_sc8,-0.1980154519241362,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,m2_sc8,-0.4933899392713046,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,m2_sc8,-0.8166200174873866,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,m2_sc8,-0.7770458009971302,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,m2_sc8,1.4762887921708523,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,m2_sc8,1.39514796621418,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,m2_sc8,0.03713137806077644,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,m2_sc8,-0.009754704516764169,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,m2_sc8,-1.1130397946237458,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,m2_sc8,-0.6675636921836859,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,m2_sc8,1.6990415669713808,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,m2_sc8,1.6779621453399627,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,m2_sc8,0.04243840718986312,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,m2_sc8,-0.2859305734281486,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,m2_sc8,-0.823780496831152,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,m2_sc8,-0.5055812467520266,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,m2_sc8,-0.3695992912206581,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,m2_sc8,-0.28531933209110794,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,m2_sc8,-0.676772404755882,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,m2_sc8,-0.7156240518312811,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,m2_sc8,1.3689228450483681,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,m2_sc8,2.0423377641006364,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,m2_sc8,-0.4574904210152476,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,m2_sc8,-0.3872625646395529,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,stromal3,-1.3337903082731597,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,stromal3,0.35301715381294385,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,stromal3,0.7486760561164666,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,stromal3,-1.239955915485883,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,stromal3,-0.8852484733343681,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,stromal3,0.06844423978280552,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,stromal3,0.30456021169201725,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,stromal3,0.8731795622806601,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,stromal3,1.045431896013265,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,stromal3,-0.8768928160463395,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,stromal3,-0.8021900063986996,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,stromal3,1.0171878766012639,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,stromal3,1.1560472653564664,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,stromal3,-1.5349431073210364,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,stromal3,-0.6501942148828063,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,stromal3,0.22426159341344576,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,stromal3,1.0771702547445055,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,stromal3,-0.5740120938968888,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,stromal3,-0.9776228156969577,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,stromal3,0.7297827826209647,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,stromal3,0.5977664956381442,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,stromal3,1.2103155479232723,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,stromal3,0.9011267023981017,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,stromal3,-1.2245083845784086,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,stromal3,-1.0088584875888402,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,stromal3,-0.07439199658577716,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,stromal3,0.2327736730302601,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,stromal3,0.49813816616608414,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,stromal3,-0.3231649620589756,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,stromal3,-0.3609225697005885,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,stromal3,0.6790503341616095,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,stromal3,0.4535103783437051,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,stromal3,1.0041224622958247,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,stromal3,1.1045067826401311,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,stromal3,-1.2326254540439903,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,stromal3,-1.371880285407272,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,stromal3,0.08902513236848532,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,stromal3,0.24311165798339707,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,stromal3,0.8688645156999013,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,stromal3,1.0166312384679155,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,stromal3,-1.0161803921074937,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,stromal3,-1.06787443285584,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,stromal3,0.7702933795331499,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,stromal3,0.5688263114401167,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,stromal3,-1.5148024065334547,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,stromal3,-1.35412855518377,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,stromal3,0.006547135680977016,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,stromal3,-0.020748823177266746,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,stromal3,0.7852519877956782,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,stromal3,0.8173157071562599,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,mesothelial3,,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,epithelial2,1.7439209657976185,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,epithelial2,0.5443621920896402,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,epithelial2,-0.23297414235777375,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,epithelial2,1.0788999239484471,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,epithelial2,0.9772343544061199,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,epithelial2,-1.0370669537232424,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,epithelial2,-0.024738875253960402,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,epithelial2,-0.9073835716799588,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,epithelial2,-0.769122856583619,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,epithelial2,0.7814966865466134,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,epithelial2,0.6499862716766842,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,epithelial2,-0.6806325479958111,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,epithelial2,-0.7247792702504168,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,epithelial2,0.9538877673074928,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,epithelial2,0.7818367981067841,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,epithelial2,-1.0370669537232424,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,epithelial2,-1.0450535912740044,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,epithelial2,1.5037716210034926,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,epithelial2,1.3448538848850318,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,epithelial2,-0.9592280012540922,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,epithelial2,-0.17196973767558527,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,epithelial2,-0.7489190159176049,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,epithelial2,-0.6011325653071807,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,epithelial2,1.2014977112980585,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,epithelial2,-0.2552117333305281,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,epithelial2,-0.29582069707147035,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,epithelial2,-0.6033681364178329,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,epithelial2,-0.5463559289120634,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,epithelial2,0.47364906469847573,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,epithelial2,0.32028422514659793,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,epithelial2,-0.6588414036793858,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,epithelial2,-0.2831429833369405,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,epithelial2,-1.1781253211747185,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,epithelial2,-1.495616067765927,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,epithelial2,0.30133624620508215,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,epithelial2,1.3016348126816633,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,epithelial2,-0.4020535683817764,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,epithelial2,-1.0371869266459879,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,epithelial2,-1.3737402591083947,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,epithelial2,-1.0097200147781284,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,epithelial2,1.65525623415023,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,epithelial2,1.3123755974182914,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,epithelial2,-0.19133366855690967,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,epithelial2,0.0757622572225922,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,epithelial2,1.4330076044953743,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,epithelial2,1.6390822619020762,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,epithelial2,-0.503757401286459,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,epithelial2,-0.702569388756985,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,epithelial2,-0.26573476623157216,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,epithelial2,-0.3314901325547789,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,S3_ROI002,composite9_minus_panmyeloid8,0.651137775707357,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,S3_ROI002,composite9_minus_panmyeloid8,0.4125941756120579,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,S3_ROI002,composite9_minus_panmyeloid8,0.20846817984859128,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI003,composite9_minus_panmyeloid8,-0.33012752705245707,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,S3_ROI004,composite9_minus_panmyeloid8,-0.1750067430515219,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI003,composite9_minus_panmyeloid8,-0.736122401206174,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,S3_ROI004,composite9_minus_panmyeloid8,0.24358659297610297,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI003,composite9_minus_panmyeloid8,-0.22777326084770091,segment (ROI),qc_pass_geomxtools_norm
+12529,lesion,Stroma,S3_ROI004,composite9_minus_panmyeloid8,-0.1275192348971751,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI001,composite9_minus_panmyeloid8,-0.017154128454505146,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,S1_ROI002,composite9_minus_panmyeloid8,-0.09791358367497627,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI001,composite9_minus_panmyeloid8,0.0854480211411669,segment (ROI),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,S1_ROI002,composite9_minus_panmyeloid8,-0.03261549778501771,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI003,composite9_minus_panmyeloid8,-0.127176359631463,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,S1_ROI004,composite9_minus_panmyeloid8,-0.48518376501539234,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,S1_ROI004,composite9_minus_panmyeloid8,0.06826410983946696,segment (ROI),qc_pass_geomxtools_norm
+2756,lesion,Stroma,S1_ROI003,composite9_minus_panmyeloid8,0.11795141559216031,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI005,composite9_minus_panmyeloid8,0.018935280863191295,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,S3_ROI006,composite9_minus_panmyeloid8,-0.21901810866337973,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI005,composite9_minus_panmyeloid8,-0.3861667797967302,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,S3_ROI006,composite9_minus_panmyeloid8,0.2811761718440434,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI005,composite9_minus_panmyeloid8,0.10728261979148374,segment (ROI),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,S3_ROI006,composite9_minus_panmyeloid8,0.1943932305419736,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,S3_ROI008,composite9_minus_panmyeloid8,0.29891449819340166,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI009,composite9_minus_panmyeloid8,-0.4602805937795671,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,S3_ROI010,composite9_minus_panmyeloid8,-0.03494820204023513,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI007,composite9_minus_panmyeloid8,-0.013415965976835031,segment (ROI),qc_pass_geomxtools_norm
+4909,lesion,Stroma,S3_ROI008,composite9_minus_panmyeloid8,0.3678356709323125,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI005,composite9_minus_panmyeloid8,0.007504518786139391,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,S1_ROI006,composite9_minus_panmyeloid8,0.16512175344488622,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI005,composite9_minus_panmyeloid8,0.010010100005274358,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,S1_ROI006,composite9_minus_panmyeloid8,-0.6175977383736211,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI005,composite9_minus_panmyeloid8,-0.2447549874925655,segment (ROI),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,S1_ROI006,composite9_minus_panmyeloid8,-0.1850855855500784,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI007,composite9_minus_panmyeloid8,-0.42809802207940373,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,S1_ROI008,composite9_minus_panmyeloid8,-0.4022253720940419,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI007,composite9_minus_panmyeloid8,0.33283462112191264,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,S1_ROI008,composite9_minus_panmyeloid8,0.5997356873125421,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI007,composite9_minus_panmyeloid8,-0.0811341454919291,segment (ROI),qc_pass_geomxtools_norm
+5322,lesion,Stroma,S1_ROI008,composite9_minus_panmyeloid8,-0.19594370527053892,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI001,composite9_minus_panmyeloid8,-0.09818986129834151,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,S4_ROI002,composite9_minus_panmyeloid8,-0.04997961849757182,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI001,composite9_minus_panmyeloid8,0.2952382519901494,segment (ROI),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,S4_ROI002,composite9_minus_panmyeloid8,-0.02993609743491138,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI003,composite9_minus_panmyeloid8,0.24414718763753862,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,S4_ROI004,composite9_minus_panmyeloid8,0.0584392077745729,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI003,composite9_minus_panmyeloid8,-0.0376647228806819,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,S4_ROI004,composite9_minus_panmyeloid8,0.42675848023278995,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI003,composite9_minus_panmyeloid8,0.22840591264687327,segment (ROI),qc_pass_geomxtools_norm
+9997,lesion,Stroma,S4_ROI004,composite9_minus_panmyeloid8,0.41684854450085695,segment (ROI),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,composite9,-0.3557299466494367,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.651137775707357,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,epithelial2,1.7439209657976185,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,m2_sc8,-0.4659759879449371,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,panmyeloid8,-1.0068677223567937,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Epithelium,,stromal3,-1.3337903082731597,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,composite9,1.170789888193158,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,composite9_minus_panmyeloid8,0.4125941756120579,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,epithelial2,0.5443621920896402,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,m2_sc8,1.1055944140739717,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,panmyeloid8,0.7581957125811001,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Macrophages,,stromal3,0.35301715381294385,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,composite9,0.013030214098550433,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,composite9_minus_panmyeloid8,0.20846817984859128,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,epithelial2,-0.23297414235777375,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,m2_sc8,-0.2012152901115595,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,panmyeloid8,-0.19543796575004085,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,eutopic,Stroma,,stromal3,0.7486760561164666,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,composite9,-0.49685040181730755,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.25256713505198947,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,epithelial2,1.0280671391772835,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,m2_sc8,-0.3644104201052233,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,panmyeloid8,-0.24428326676531809,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Epithelium,,stromal3,-1.0626021944101256,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,composite9,1.0614348569143877,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.24626790411503552,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,epithelial2,-0.5309029144886014,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,m2_sc8,1.1704735380445395,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,panmyeloid8,1.3077027610294234,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Macrophages,,stromal3,0.18650222573741138,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,composite9,-0.2052000259725238,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,composite9_minus_panmyeloid8,-0.177646247872438,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,epithelial2,-0.8382532141317889,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,m2_sc8,-0.3148164454450668,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,panmyeloid8,-0.027553778100085788,patient (ROIs averaged),qc_pass_geomxtools_norm
+12529,lesion,Stroma,,stromal3,0.9593057291469624,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,composite9,-1.1551609826044063,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.05753385606474071,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,epithelial2,0.7157414791116488,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,m2_sc8,-0.9488507976921364,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,panmyeloid8,-1.0976271265396655,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Epithelium,,stromal3,-0.8395414112225196,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,composite9,-0.43395697403427463,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,composite9_minus_panmyeloid8,0.026416261678074593,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,epithelial2,-0.7027059091231139,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,m2_sc8,-0.42266138030755684,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,panmyeloid8,-0.4603732357123492,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,eutopic,Stroma,,stromal3,1.086617570978865,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,composite9,-1.109900898179094,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.30618006232342765,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,epithelial2,0.8678622827071385,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,m2_sc8,-1.0452597167630995,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,panmyeloid8,-0.8037208358556664,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Epithelium,,stromal3,-1.0925686611019214,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,composite9,1.6709735262693401,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,composite9_minus_panmyeloid8,0.06826410983946696,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,epithelial2,-1.0370669537232424,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,m2_sc8,1.4716297687630258,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,panmyeloid8,1.6027094164298732,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Macrophages,,stromal3,0.22426159341344576,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,composite9,-0.053447800394964676,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,composite9_minus_panmyeloid8,0.11795141559216031,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,epithelial2,-1.0450535912740044,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,m2_sc8,-0.29220893546290444,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,panmyeloid8,-0.171399215987125,patient (ROIs averaged),qc_pass_geomxtools_norm
+2756,lesion,Stroma,,stromal3,1.0771702547445055,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,composite9,-0.6493059709084391,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.10004141390009422,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,epithelial2,1.424312752944262,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,m2_sc8,-0.7096937818124817,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,panmyeloid8,-0.5492645570083449,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Epithelium,,stromal3,-0.7758174547969232,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,composite9,0.7857605024528558,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.05249530397634339,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,epithelial2,-0.5655988694648387,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,m2_sc8,0.81174822653546,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,panmyeloid8,0.8382558064291992,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Macrophages,,stromal3,0.6637746391295545,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,composite9,0.16708378798638665,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,composite9_minus_panmyeloid8,0.15083792516672867,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,epithelial2,-0.6750257906123929,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,m2_sc8,-0.08815061432802129,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,panmyeloid8,0.016245862819657973,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,eutopic,Stroma,,stromal3,1.055721125160687,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,composite9,-0.9066918589361604,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,composite9_minus_panmyeloid8,0.29891449819340166,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,epithelial2,1.2014977112980585,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,m2_sc8,-0.6981400869542124,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,panmyeloid8,-1.205606357129562,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Epithelium,,stromal3,-1.2245083845784086,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,composite9,0.8117529769028016,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,composite9_minus_panmyeloid8,-0.2476143979099011,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,epithelial2,-0.2755162152009992,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,m2_sc8,0.8735389099285027,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,panmyeloid8,1.0593673748127026,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Macrophages,,stromal3,-0.5416252420873087,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,composite9,-0.31640008259900465,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,composite9_minus_panmyeloid8,0.17720985247773874,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,epithelial2,-0.5748620326649482,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,m2_sc8,-0.3457026955977204,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,panmyeloid8,-0.4936099350767434,patient (ROIs averaged),qc_pass_geomxtools_norm
+4909,lesion,Stroma,,stromal3,0.36545591959817214,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,composite9,-0.6015694416870807,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,composite9_minus_panmyeloid8,0.0863131361155128,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,epithelial2,0.39696664492253686,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,m2_sc8,-0.7968329092422584,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,panmyeloid8,-0.6878825778025935,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Epithelium,,stromal3,-0.342043765879782,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,composite9,1.212431175900436,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,composite9_minus_panmyeloid8,-0.30379381918417336,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,epithelial2,-0.4709921935081631,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,m2_sc8,1.435718379192516,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,panmyeloid8,1.5162249950846096,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Macrophages,,stromal3,0.5662803562526573,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,composite9,0.056149336706715916,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,composite9_minus_panmyeloid8,-0.21492028652132195,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,epithelial2,-1.3368706944703228,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,m2_sc8,0.013688336772006135,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,panmyeloid8,0.27106962322803785,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,eutopic,Stroma,,stromal3,1.0543146224679778,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,composite9,-0.8018595219004022,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,composite9_minus_panmyeloid8,-0.4151616970867228,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,epithelial2,0.8014855294433727,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,m2_sc8,-0.8903017434037159,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,panmyeloid8,-0.3866978248136794,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Epithelium,,stromal3,-1.3022528697256313,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,composite9,1.7080079552501202,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,composite9_minus_panmyeloid8,0.4662851542172274,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,epithelial2,-0.7196202475138822,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,m2_sc8,1.6885018561556717,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,panmyeloid8,1.241722801032893,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Macrophages,,stromal3,0.16606839517594119,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,composite9,0.1947253923650007,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,composite9_minus_panmyeloid8,-0.13853892538123402,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,epithelial2,-1.1917301369432616,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,m2_sc8,-0.12174608311914273,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,panmyeloid8,0.3332643177462347,patient (ROIs averaged),qc_pass_geomxtools_norm
+5322,lesion,Stroma,,stromal3,0.9427478770839084,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,composite9,-0.7896647974174587,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,composite9_minus_panmyeloid8,-0.07408473989795666,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,epithelial2,1.4838159157842608,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,m2_sc8,-0.6646808717915893,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,panmyeloid8,-0.7155800575195019,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Epithelium,,stromal3,-1.0420274124816669,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,composite9,-0.38501065917334815,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,composite9_minus_panmyeloid8,0.13265107727761902,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,epithelial2,-0.05778570566715874,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,m2_sc8,-0.32745931165588305,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,panmyeloid8,-0.5176617364509671,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,eutopic,Stroma,,stromal3,0.6695598454866334,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,composite9,-0.7866895121521161,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,composite9_minus_panmyeloid8,0.15129319770605576,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,epithelial2,1.5360449331987254,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,m2_sc8,-0.6961982282935815,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,panmyeloid8,-0.9379827098581719,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Epithelium,,stromal3,-1.4344654808586124,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,composite9,1.3375621144999723,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,composite9_minus_panmyeloid8,0.19454687867605402,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,epithelial2,-0.603163395021722,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,m2_sc8,1.7056303045745023,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,panmyeloid8,1.1430152358239183,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Macrophages,,stromal3,-0.0071008437481448645,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,composite9,-0.3728008418234453,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,composite9_minus_panmyeloid8,0.3226272285738651,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,epithelial2,-0.29861244939317555,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,m2_sc8,-0.42237649282740025,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,mesothelial3,,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,panmyeloid8,-0.6954280703973104,patient (ROIs averaged),qc_pass_geomxtools_norm
+9997,lesion,Stroma,,stromal3,0.801283847475969,patient (ROIs averaged),qc_pass_geomxtools_norm

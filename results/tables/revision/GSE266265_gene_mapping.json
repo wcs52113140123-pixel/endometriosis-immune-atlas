@@ -1,0 +1,12 @@
+{
+ "n_features": 34727,
+ "direct": 19809,
+ "unmatched_kept": 8036,
+ "ensembl_id": 6845,
+ "translated_symbol": 37,
+ "sample_column": "orig.ident",
+ "mt_genes_in_matrix": 0,
+ "mito_fraction_source": "authors' per-cell percent.mt (no MT- genes in the deposited matrix)",
+ "collisions_summed": 9,
+ "frac_nonzero_noninteger": 0.0862224573167017
+}

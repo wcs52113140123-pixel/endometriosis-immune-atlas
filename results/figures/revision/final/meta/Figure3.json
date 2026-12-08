@@ -1,0 +1,318 @@
+{
+ "name": "Figure3",
+ "canvas_width_in": 6.6956,
+ "check": {
+  "figure": "Figure3",
+  "width_mm": 179.7,
+  "height_mm": 238.8,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.3243527777778,
+  238.7324833333333
+ ],
+ "pdf_fonts": [
+  "GRRZCQ+LiberationSans-Bold",
+  "CQUKEM+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/Figure3.pdf",
+  "tif": "results/figures/revision/final/Figure3.tif",
+  "png": "results/figures/revision/final/Figure3.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/per_donor_composition.csv",
+    "results/tables/revision/donor_tissue_state_counts.csv"
+   ],
+   "columns": [
+    "dataset",
+    "donor_id",
+    "tissue_class",
+    "Treg_pct",
+    "set_P1_conditional"
+   ],
+   "filters": "units with set_P1_conditional = True (primary set, N5-N7 included): 30 control (control_endometrium + control_endometrium_unconfirmed) and 41 eutopic; joined on dataset, donor_id, tissue_class; bars = group medians of Treg_pct; open circles = GSE214411 N5-N7; horizontal spread = deterministic beeswarm (no random jitter)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/P1_treg_eutopic_vs_control.csv"
+   ],
+   "columns": [
+    "set",
+    "analysis",
+    "cohort",
+    "n_control",
+    "n_eutopic",
+    "OR",
+    "ci_lo",
+    "ci_hi",
+    "p"
+   ],
+   "filters": "rows with set = 'conditional' (primary, N5-N7 included); per cohort: 'P1 per-cohort pooled-cell binomial GLM' and 'P1 per-cohort quasi-binomial GLM'; combined: 'P1 pooled-cell binomial GLM on the same donors' and 'P1 donor-level quasi-binomial GLM (cohort fixed effect)' (row label 'All (adjusted)' = cohort fixed effect)"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/S1_all_states_P1_design.csv"
+   ],
+   "columns": [
+    "state",
+    "in_BH_family",
+    "OR",
+    "ci_lo",
+    "ci_hi",
+    "p",
+    "p_BH",
+    "set"
+   ],
+   "filters": "rows with set = 'conditional'; the ten BH-family states plus cDC (in_BH_family = False, shown below a rule with its unadjusted P, open marker); CD4T_coderule row not shown"
+  },
+  "D": {
+   "sources": [
+    "results/tables/revision/S6_power_curve.csv",
+    "results/tables/revision/S6_minimum_detectable_ratio.csv",
+    "results/tables/revision/P1_treg_eutopic_vs_control.csv"
+   ],
+   "columns": [
+    "set",
+    "ratio",
+    "power",
+    "MDR_enrichment_80pct",
+    "MDR_reduction_80pct",
+    "OR",
+    "ci_lo",
+    "ci_hi"
+   ],
+   "filters": "set = 'conditional' (125 ratios, 5,000 draws each, seed 20261204); 'power' column; observed OR = combined donor-level row of P1 (conditional) with its 95% CI; null point = ratio 1"
+  },
+  "E": {
+   "sources": [
+    "results/tables/revision/S2_per_donor_differences.csv",
+    "results/tables/revision/S2_paired_lesion_vs_eutopic.csv"
+   ],
+   "columns": [
+    "state",
+    "donor_id",
+    "d_logit",
+    "n_donors",
+    "n_lesion_higher",
+    "HL_estimate",
+    "HL_ci_lo",
+    "HL_ci_hi",
+    "p_wilcoxon_BH"
+   ],
+   "filters": "the ten BH-family states (cDC and CD4T_coderule not shown); 15 women per state; colour = sign of d_logit; horizontal spread = deterministic beeswarm (no random jitter)"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Treg per donor and cohort"
+   ],
+   "labels": [
+    "Treg (% of immune cells)"
+   ],
+   "texts": [
+    "Primary (N5\u2013N7 included); control v eutopic donors under each cohort"
+   ],
+   "legend": [
+    "Control",
+    "Control (N5\u2013N7)",
+    "Eutopic",
+    "Median"
+   ],
+   "xticks": [
+    "GSE179640\n3 v 9",
+    "GSE214411\n7 v 6",
+    "GSE266265\n20 v 26"
+   ],
+   "yticks": [
+    "0",
+    "2",
+    "4",
+    "6",
+    "8"
+   ]
+  },
+  "B": {
+   "title": [
+    "Pooled cells: significant both ways"
+   ],
+   "labels": [
+    "Treg odds ratio, eutopic vs control"
+   ],
+   "texts": [
+    "GSE179640",
+    "3 v 9 donors",
+    "P = 0.000023",
+    "P = 0.18",
+    "GSE214411",
+    "7 v 6 donors",
+    "P = 0.00024",
+    "P = 0.21",
+    "GSE266265",
+    "20 v 26 donors",
+    "P = 0.0052",
+    "P = 0.19",
+    "All (adjusted)",
+    "30 v 41 donors",
+    "P = 0.000049",
+    "P = 0.094"
+   ],
+   "legend": [
+    "Pooled-cell binomial",
+    "Donor-level quasi-binomial"
+   ],
+   "xticks": [
+    "0.25",
+    "0.5",
+    "1",
+    "2",
+    "4"
+   ],
+   "yticks": []
+  },
+  "C": {
+   "title": [
+    "Ten immune states, donor-level (BH q)"
+   ],
+   "labels": [
+    "Odds ratio, eutopic vs control"
+   ],
+   "texts": [
+    "B",
+    "q = 0.40",
+    "CD4 T",
+    "q = 0.24",
+    "CD8 T",
+    "q = 0.11",
+    "Macrophage",
+    "q = 0.32",
+    "Mast",
+    "q = 0.00020",
+    "Monocyte",
+    "q = 0.61",
+    "NK",
+    "q = 0.29",
+    "Plasma",
+    "q = 0.44",
+    "Treg",
+    "q = 0.24",
+    "pDC",
+    "q = 0.86",
+    "cDC*",
+    "P = 0.0057*",
+    "* cDC: not a pre-specified state;\n  outside the BH family"
+   ],
+   "legend": [],
+   "xticks": [
+    "0.5",
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "yticks": []
+  },
+  "D": {
+   "title": [
+    "Power with these donors"
+   ],
+   "labels": [
+    "True ratio of Treg proportions, eutopic / control",
+    "Power (P < 0.05)"
+   ],
+   "texts": [
+    "0.68",
+    "1.47"
+   ],
+   "legend": [
+    "Observed OR 1.25 (0.96\u20131.62)",
+    "Rejection rate at ratio 1 (null): 0.084",
+    "Minimum detectable ratio",
+    "80% power"
+   ],
+   "xticks": [
+    "0.25",
+    "0.5",
+    "1",
+    "2",
+    "4"
+   ],
+   "yticks": [
+    "0.0",
+    "0.2",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0"
+   ]
+  },
+  "E": {
+   "title": [
+    "Within-woman pairs: lesion vs eutopic endometrium (15 women)"
+   ],
+   "labels": [
+    "Immune state; women with the higher value in the lesion / women",
+    "Lesion \u2212 eutopic\n(logit difference)"
+   ],
+   "texts": [
+    "q = 0.75",
+    "q = 0.61",
+    "q = 0.75",
+    "q = 0.61",
+    "q = 0.61",
+    "q = 0.24",
+    "q = 0.034",
+    "q = 0.80",
+    "q = 0.75",
+    "q = 0.75"
+   ],
+   "legend": [
+    "Woman, higher in lesion",
+    "Woman, higher in eutopic",
+    "Hodges\u2013Lehmann estimate, 95% CI"
+   ],
+   "xticks": [
+    "B\n7/15",
+    "CD4 T\n11/15",
+    "CD8 T\n9/15",
+    "Macrophage\n9/15",
+    "Mast\n5/15",
+    "Monocyte\n11/15",
+    "NK\n3/15",
+    "Plasma\n8/15",
+    "Treg\n8/15",
+    "pDC\n9/15"
+   ],
+   "yticks": [
+    "\u22124",
+    "\u22122",
+    "0",
+    "2",
+    "4"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/P1_treg_eutopic_vs_control.csv",
+  "results/tables/revision/S1_all_states_P1_design.csv",
+  "results/tables/revision/S2_paired_lesion_vs_eutopic.csv",
+  "results/tables/revision/S2_per_donor_differences.csv",
+  "results/tables/revision/S6_minimum_detectable_ratio.csv",
+  "results/tables/revision/S6_power_curve.csv",
+  "results/tables/revision/donor_tissue_state_counts.csv",
+  "results/tables/revision/per_donor_composition.csv"
+ ],
+ "notes": []
+}

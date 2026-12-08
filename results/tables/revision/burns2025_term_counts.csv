@@ -1,0 +1,10 @@
+term,regex,n_mentions_in_body
+CD163,\bCD163\b,0
+MRC1,\bMRC1\b,0
+CD206,\bCD206\b,0
+M2,\bM2\b,1
+purity,\bpurity\b,0
+deconvolution,\bdeconvol,0
+random gene set,\brandom gene,0
+Wilcoxon,\bWilcoxon\b,0
+pseudobulk,\bpseudo-?bulk\b,0

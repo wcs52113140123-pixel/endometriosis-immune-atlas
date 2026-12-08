@@ -1,0 +1,4 @@
+item,reviewer_value,recomputed,source,agrees
+"R2.1/R1.9 tissue-matched estimate (submitted data, GSE179640 + GSE214411)","beta 0.45 (95% CI -0.02 to 0.93), P = 0.061, 22 samples","beta 0.453 (95% CI -0.022 to 0.928), P = 0.0605, 22 samples from 22 donors",data/interim/per_sample_treg_all3.csv + donor_metadata_revision.csv,True
+R1.8 GSE65986 subset with endometriosis-associated histology (submitted survival analysis),39 cases,"39 cases: 25 clear-cell, 14 endometrioid (of 55; 16 serous excluded)",data/interim/gse65986_survival.csv,True
+R1.7 benchmark rebuilt for the revision reproduces the submitted false-positive rates,"(authors' claim) all 6,111 comparisons reproduced exactly","6111 comparisons; largest absolute difference pooled 0.0, donor-level 0.0; 0 without a submitted value",results/tables/revision/benchmark_tests_revision.csv,True

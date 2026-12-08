@@ -1,0 +1,13 @@
+detection_rate_bin,printed_bar_total,segment_type,pixels,segments_estimated,segments_rounded,removed_by_authors
+1-5%,6,Epithelium,5,0.97,1,True
+1-5%,6,Macrophages,21,4.06,4,True
+1-5%,6,Stroma,5,0.97,1,True
+5-10%,4,Epithelium,5,1.0,1,True
+5-10%,4,Macrophages,10,2.0,2,True
+5-10%,4,Stroma,5,1.0,1,True
+10-15%,19,Epithelium,37,7.1,7,False
+10-15%,19,Macrophages,31,5.95,6,False
+10-15%,19,Stroma,31,5.95,6,False
+>15%,31,Epithelium,57,10.98,11,False
+>15%,31,Macrophages,41,7.89,8,False
+>15%,31,Stroma,63,12.13,12,False

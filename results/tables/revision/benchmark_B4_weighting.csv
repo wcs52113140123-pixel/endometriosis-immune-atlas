@@ -1,0 +1,4 @@
+weighting,fpr_pooled_median,fpr_pooled_q1,fpr_pooled_q3,fpr_donor_median,fpr_donor_q1,fpr_donor_q3,fpr_qb_wald_median,fpr_qb_wald_q1,fpr_qb_wald_q3,fpr_qb_F_median,fpr_qb_F_q1,fpr_qb_F_q3,share_not_upheld_unrestricted,n_units_unrestricted,share_not_upheld_restricted,n_units_restricted,n_units
+per comparison,0.836,0.706,0.914,0.042,0.033,0.048,0.065,0.044,0.106,0.076,0.049,0.1285,0.6879968974209812,5157,0.6803734604688121,5034,6111
+per setting,0.79,0.0,0.85925,0.038,0.0,0.0445,0.0555,0.0,0.09425,0.0645,0.0,0.107,0.7148474673391261,361,0.7041952175558177,348,523
+per dataset,0.7957500000000001,0.0,0.86825,0.035750000000000004,0.0,0.043,0.0535,0.0,0.08499999999999999,0.06175,0.0,0.09725,0.7065413934017045,161,0.6864083448717153,151,244

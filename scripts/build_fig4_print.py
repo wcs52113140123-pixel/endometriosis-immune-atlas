@@ -185,7 +185,7 @@ def build(plt, np, pd, ctx):
     # canvas set so the exported width is ~198 mm, the median of the five main
     # figures: a figure submitted wider is scaled further by the publisher and its
     # type prints smaller, so equal widths give equal printed type
-    fig = plt.figure(figsize=(7.00, 9.6))
+    fig = plt.figure(figsize=(5.831, 9.60))
     # row 1 holds two equal-aspect circular panels, which need less height than the
     # rectangular panels below; without this the row leaves a band of white
     gs = fig.add_gridspec(3, 2, hspace=0.40, wspace=0.72, width_ratios=[1.0, 1.0],
@@ -197,7 +197,7 @@ def build(plt, np, pd, ctx):
 
     # ---- A: circle plot of the whole network ----
     _circle_plot(axA, net, "Treg", plt, np)
-    axA.set_title("Significant interactions among all cell types", loc="center", pad=22)
+    axA.set_title("Interactions among all cell types", loc="center", pad=22)
 
     # ---- B: chord of what reaches Treg ----
     _chord(axB, net["Treg"], "Treg", plt, np)
@@ -225,7 +225,8 @@ def build(plt, np, pd, ctx):
     # keys to the RIGHT of C, matching F; the column gutter is widened to clear
     # D's row labels
     axC.legend(frameon=False, fontsize=TIER[2], loc="upper left", bbox_to_anchor=(1.015, 1.02),
-               ncol=1, handletextpad=.5, labelspacing=.9,
+               # at 180 mm the gutter is narrow: a tall key reaches D's row labels
+               ncol=1, handletextpad=.5, labelspacing=.25,
                title="−log$_{10}$\nspecificity rank", title_fontsize=TIER[2])
     cbC = axC.inset_axes([1.055, 0.02, 0.045, 0.36])
     cb = fig.colorbar(scC, cax=cbC, orientation="vertical", ticks=[1.5, 2.0, 2.5, 3.0])

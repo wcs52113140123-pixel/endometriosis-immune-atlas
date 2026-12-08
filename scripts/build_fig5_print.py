@@ -54,7 +54,7 @@ def build(plt, np, pd, ctx):
     meta = ctx["meta"]; normalize = ctx["normalize"]
 
     # widened to the ~198 mm common width (see build_fig4_print.py)
-    fig = plt.figure(figsize=(8.28, 8.9))
+    fig = plt.figure(figsize=(7.533, 8.90))
     gs = fig.add_gridspec(3, 2, hspace=0.62, wspace=0.40,
                           left=0.085, right=0.905, top=0.945, bottom=0.055)
     axA = fig.add_subplot(gs[0, 0]); axB = fig.add_subplot(gs[0, 1])

@@ -1,0 +1,19 @@
+{
+ "stromal": {
+  "n_up": 50,
+  "n_dn": 50,
+  "n_sec_10x": 8,
+  "n_non_10x": 2,
+  "n_sec_C1": 8,
+  "n_non_C1": 11
+ },
+ "epithelial": {
+  "n_up": 50,
+  "n_dn": 50,
+  "n_sec_10x": 8,
+  "n_non_10x": 2,
+  "n_sec_C1": 8,
+  "n_non_C1": 10
+ },
+ "n_shared_genes": 29421
+}

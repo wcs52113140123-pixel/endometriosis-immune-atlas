@@ -88,7 +88,7 @@ def build(plt, np, pd, ctx):
     # wider at the 11/10/9 ladder: the gutter that holds E's colour bar was sized
     # for 7 pt tick labels and its numbers reached into F's axis title
     # PRINT-SIZE VARIANT: 180 mm journal column = 7.09 in, so 11 pt on the page
-    fig = plt.figure(figsize=(7.09, 11.2))
+    fig = plt.figure(figsize=(6.419, 10.19))
     gs = fig.add_gridspec(4, 2, hspace=0.52, wspace=0.42,
                           width_ratios=[1.0, 1.0],
                           left=0.055, right=0.935, top=0.92, bottom=0.055)

@@ -15,6 +15,14 @@ PT = 1.5            # UMAP marker size
 TIER = (11.0, 10.0, 9.0)   # unified ladder across Figures 1-4
 
 
+
+# NOTE on inputs (reconstructed 2026-09-09): scib_benchmark.csv carries a
+# "Metric Type" row of strings, which makes every column object dtype; passing
+# that row through turns panel E into a CATEGORICAL bar chart - wrong heights
+# and raw floats as y ticks. Drop it and coerce to numeric before building ctx.
+# OFF["Mast"] is (-0.20, -0.04) at two-column width: the value tuned at the
+# wider canvas put the Mast label into "Myeloid".
+
 def build(plt, mpl, np, ctx):
     g = ctx
     # wider at the 11/10/9 ladder: at 9/8/7 the cohort legend fitted under panel B
@@ -23,7 +31,7 @@ def build(plt, mpl, np, ctx):
     # PRINT-SIZE VARIANT: 180 mm journal column = 7.09 in.  The wide version puts
     # C in a full-height right column; at this width its long row labels would
     # leave the bars about an inch across, so C spans the middle row instead.
-    fig = plt.figure(figsize=(7.09, 9.3))
+    fig = plt.figure(figsize=(5.665, 9.00))
     outer = fig.add_gridspec(3, 1, height_ratios=[1.0, 1.25, 0.95], hspace=0.66,
                              left=0.225, right=0.985, top=0.955, bottom=0.055)
     top = outer[0].subgridspec(1, 2, wspace=0.24)
@@ -130,7 +138,7 @@ def build(plt, mpl, np, ctx):
     axE.set_title("scIB integration benchmark", loc="center", pad=14)
     _y0, _y1 = axE.get_ylim()
     axE.set_yticks([v for v in np.arange(0, 1.01, 0.2) if _y0 <= v <= _y1])
-    axE.text((len(bio) - 1) / 2, 1.008, "biological conservation", ha="center", fontsize=TIER[2],
+    axE.text((len(bio) - 1) / 2, 1.008, "bio conservation", ha="center", fontsize=TIER[2],
              color=MG, transform=axE.get_xaxis_transform())
     axE.text(len(bio) + 1.5, 1.008, "batch correction", ha="center", fontsize=TIER[2],
              color=MG, transform=axE.get_xaxis_transform())

@@ -1,0 +1,12 @@
+state,n_cells_primary,n_cells_planrule,in_plan_ten_states
+B,10800,10800,True
+CD4T,70096,61240,True
+CD8T,34529,34529,True
+Macrophage,24794,24794,True
+Mast,2712,2712,True
+Mono,20864,20864,True
+NK,71410,71410,True
+Plasma,1740,1740,True
+Treg,0,8856,True
+cDC,2376,2376,False
+pDC,1068,1068,True

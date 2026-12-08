@@ -1,0 +1,5 @@
+topic,statement,found_verbatim
+scope,"We performed an integrative analysis of published single-cell RNA sequencing (n = 81,676 cells) from control endometrium (Ctrl), eutopic endometrium (EuE), peritoneal endometriosis (EcP), and ovarian endometriosis (EcO), and spatial transcriptomic (n = 60 segments) data from Ecp and match EuE.",True
+QC,All 60 spatial segments passed the quality control (gene detection rate > 30%).,True
+unit,"For spatial transcriptomic analyses, all 60 quality-controlled segments from three slides (Slide_1:24 segments, Slide_3:24 segments, and Slide_4:12 segments) were included, comprising 30 EcP segments and 30 EuE segments.",True
+unit,Gene-gene correlations were calculated using Spearman’s method on log-normalized expression values across all spatial segments.,True

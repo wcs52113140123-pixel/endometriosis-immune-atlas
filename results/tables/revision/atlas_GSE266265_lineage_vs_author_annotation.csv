@@ -1,0 +1,9 @@
+celltype,endothelial,epithelial,lymphocyte,myeloid,no author label,stromal
+B_Plasma,0,1,163,42,4,75
+Endothelial,14746,19,9,0,2,818
+Epithelial,35,20779,38,6,197,8972
+Mast,2,5,0,19,0,26
+Myeloid,35,17,33,7479,77,952
+SmoothMuscle,0,1,9,0,4,12683
+Stromal_Fib,9,65,357,4,36,369897
+T_NK,0,6,3270,11,5,124

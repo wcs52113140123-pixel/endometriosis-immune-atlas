@@ -1,0 +1,13 @@
+dataset,group,phase_pred,N
+GSE179640,control,non-secretory,2
+GSE179640,control,secretory,1
+GSE179640,eutopic,non-secretory,3
+GSE179640,eutopic,secretory,6
+GSE214411,eutopic,secretory,3
+GSE214411,eutopic,non-secretory,3
+GSE214411,control,secretory,2
+GSE214411,control,non-secretory,5
+GSE266265,eutopic,secretory,4
+GSE266265,eutopic,non-secretory,22
+GSE266265,control,secretory,4
+GSE266265,control,non-secretory,16

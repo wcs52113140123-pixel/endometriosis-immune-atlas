@@ -1,0 +1,23 @@
+topic,statement,found_verbatim
+cohort,Superficial peritoneal lesions and eutopic uterine tissue were collected from women in the secretory phase of the menstrual cycle.,True
+cohort,Matched lesion and eutopic tissues from five women ( n = 10) were selected based on the histological presence of endometrial gland-like structures in lesions confirmed by trichrome staining ( Figure 1 ).,True
+cohort,"Duplicate ROI were collected for each tissue and stroma, epithelium, and macrophages were segmented from each for a total of 20 ROI and 60 segments.",True
+QC,"Each AOI, or segment, was assessed for sequencing and tissue quality using the following parameters: minSegmentReads = 1000, percentTrimmed = 80, percentStitched = 80, percentAligned = 75, percentSaturation = 40, minNegativeCount = 1, maxNTCCount = 9000, minNuclei = 20, minArea = 1000.",True
+QC,The limit of quantification (LOQ) was determined per segment based on the distribution of negative control probes and set at two geometric standard deviations above the geometric mean with a minimum value of two.,True
+QC,Segments with a gene detection rate less than 10% were filtered before removing genes detected in less than 10% of segments.,True
+exclusions,"Based on the limit of quantification, 10 segments were removed with a gene detection rate of lower than 10% (Figure 2A).",True
+exclusions,Read counts were normalized for the remaining 50 segments using the quartile 3 (Q3) method.,True
+exclusions,"Next, genes detected in less than 10% of segments were removed leaving 7,945 genes (Figure 2C).",True
+size,"The segment areas were similar within cell types, with the order of decreasing area being stroma, epithelium, and macrophage segments ( Figure S2 ).",True
+statistics,A linear model was fit for each gene with lmFit before an empirical Bayes test was completed using patient as a covariate.,True
+macrophages,Differential expression analysis found 148 DEG with 35 increased and 113 decreased in the lesion macrophages (Figure 5B).,True
+macrophages,"The seven increased terms were associated with inflammation and included TNFα signaling via NF-κB, inflammatory response, allograft rejection, and IL2 STAT5 signaling.",True
+macrophages,Neither macrophage number nor proximity to the epithelium was altered in lesions compared to eutopic endometrium ( Figure S5 ).,True
+macrophages,Particularly striking was a 3.70-fold increase in epithelium-to-macrophage signaling in lesions compared to eutopic endometrium.,True
+macrophages,"The differences in macrophage gene expression are likely attributable to the presence of peritoneal and monocyte-derived macrophages in lesions, as opposed to the tissue-resident macrophages found in the eutopic endometrium.",True
+macrophages,"We propose that the superficial endometriotic lesion epithelium orchestrates inflammatory signaling and promotes a pro-repair phenotype in macrophages, providing a new role for complement 3 in lesion pathobiology.",True
+macrophages,"This provides a mechanism by which C3 activation from the superficial peritoneal endometriotic lesion epithelium promotes the pro-lesion macrophage phenotype described as pro-repair, tumor-associated, or M2 which contributes to tissue remodeling including neovascularization and fibrosis.",True
+patient effect,"PC analysis further indicated that patient-specific factors, rather than tissue type, primarily drive gene expression differences.",True
+limitations,"The absence of healthy control endometrium and the unknown duration of symptom onset are notable considerations, particularly for understanding early disease initiation.",True
+limitations,"Limited clinical information, including hormonal therapy details, may further influence the interpretation of gene expression profiles.",True
+data,This paper does not report original code.,True

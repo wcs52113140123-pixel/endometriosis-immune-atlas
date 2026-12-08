@@ -1,0 +1,9 @@
+suggested_panel,file,columns_or_filter
+paired composite by segment type (SP1 + compartment),geomx_figure_data_scores_long.csv,"level == 'patient (ROIs averaged)', score == 'composite9'; stats in geomx_paired_tests.csv"
+QC: detection rate / LOQ / excluded segments (SP2),geomx_segment_qc.csv,"gene_detection_rate, loq, neg_geomean, qc_pass, detection_bin_Burns_Fig2A"
+purity: pan-myeloid and adjusted composite (SP3),geomx_figure_data_scores_long.csv,"scores panmyeloid8, composite9_minus_panmyeloid8"
+size proxies and published macrophage counts (SP3),geomx_patient_level_values.csv,mean_log2_* columns; Burns2025_FigS5A_macrophages_per_segment
+competitive null histogram (SP4),geomx_competitive_null.csv,paired_mean_diff; observed in geomx_competitive_null_summary.csv
+single-cell M2 programme (SP5),geomx_figure_data_scores_long.csv,score m2_sc8
+"volcano, macrophage paired DE (SP6)",geomx_macrophage_paired_DE.csv,"log2FC_lesion_minus_eutopic, p_paired_t, q_BH, in_composite9"
+contamination scores (SP7),geomx_figure_data_scores_long.csv,"scores stromal3, mesothelial3, epithelial2"

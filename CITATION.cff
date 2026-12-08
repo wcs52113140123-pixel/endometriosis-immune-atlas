@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: Wang
     given-names: Xi
-  - family-names: Liang
-    given-names: Kang
   - family-names: Yang
     given-names: Danhe
+  - family-names: Liang
+    given-names: Kang
   - family-names: Xiong
     given-names: Bing
   - family-names: Liao
@@ -20,10 +20,18 @@ license: MIT
 repository-code: "https://github.com/wcs52113140123-pixel/endometriosis-immune-atlas"
 preferred-citation:
   type: article
-  title: "Why single-cell studies of the endometriotic immune microenvironment disagree: the unit of replication changes the answer"
+  title: "Donor-level reanalysis shows that pooled-cell tests overstate immune alterations in endometriosis single-cell data"
   authors:
     - family-names: Wang
       given-names: Xi
+    - family-names: Yang
+      given-names: Danhe
+    - family-names: Liang
+      given-names: Kang
+    - family-names: Xiong
+      given-names: Bing
+    - family-names: Liao
+      given-names: Juan
     - family-names: Wang
       given-names: Zhiliang
   year: 2026

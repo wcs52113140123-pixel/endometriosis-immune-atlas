@@ -1,0 +1,253 @@
+{
+ "name": "FigureS2",
+ "canvas_width_in": 7.087,
+ "check": {
+  "figure": "FigureS2",
+  "width_mm": 179.2,
+  "height_mm": 181.4,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.25732499999998,
+  181.251225
+ ],
+ "pdf_fonts": [
+  "EKZFVT+LiberationSans-Bold",
+  "CMBIJG+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS2.pdf",
+  "tif": "results/figures/revision/final/FigureS2.tif",
+  "png": "results/figures/revision/final/FigureS2.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/atlas_qc_per_sample.csv",
+    "results/tables/revision/atlas_rebuild_summary.json"
+   ],
+   "columns": [
+    "dataset",
+    "gsm",
+    "status",
+    "n_cells_qc"
+   ],
+   "filters": "169 samples with status 'loaded'; 3 'raw data unavailable' listed in the panel, not plotted; bars = per-cohort medians; points spread on the log scale (deterministic swarm)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/atlas_lineage_by_cohort.csv"
+   ],
+   "columns": [
+    "dataset",
+    "B_Plasma",
+    "Endothelial",
+    "Epithelial",
+    "Mast",
+    "Myeloid",
+    "SmoothMuscle",
+    "Stromal_Fib",
+    "T_NK"
+   ],
+   "filters": "all six cohorts; % of each cohort's cells; right-hand labels = cohort totals (thousands)"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/atlas_lineage_concordance_vs_submitted.csv",
+    "results/tables/revision/atlas_rebuild_summary.json"
+   ],
+   "columns": [
+    "submitted",
+    "eight rebuilt lineage columns",
+    "lineage_agreement_shared_cells",
+    "shared_cells_with_submitted_atlas"
+   ],
+   "filters": "8 x 8 table, each row divided by its total; overall agreement = diagonal / all shared cells (equals lineage_agreement_shared_cells in the JSON, asserted)"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Cells per sample after QC (1,119,371 cells, 169 samples)"
+   ],
+   "labels": [
+    "Cells after QC (log scale)"
+   ],
+   "texts": [
+    "Not loaded (no processed matrix in GEO): GSM6634272, GSM6634273, GSM6634274 (GSE213216)"
+   ],
+   "legend": [
+    "Median"
+   ],
+   "xticks": [
+    "GSE179640\n31 samples",
+    "GSE203191\n11 samples",
+    "GSE213216\n46 samples",
+    "GSE214411\n13 samples",
+    "GSE247695\n8 samples",
+    "GSE266265\n60 samples"
+   ],
+   "yticks": [
+    "300",
+    "1k",
+    "3k",
+    "10k",
+    "30k"
+   ]
+  },
+  "B": {
+   "title": [
+    "Lineage composition by cohort"
+   ],
+   "labels": [
+    "Cells (%)"
+   ],
+   "texts": [
+    "109k",
+    "73k",
+    "347k",
+    "134k",
+    "15k",
+    "441k"
+   ],
+   "legend": [
+    "Stromal / fibroblast",
+    "Epithelial",
+    "Endothelial",
+    "Smooth muscle",
+    "T / NK",
+    "Myeloid",
+    "B / plasma",
+    "Mast"
+   ],
+   "xticks": [
+    "0",
+    "25",
+    "50",
+    "75",
+    "100"
+   ],
+   "yticks": [
+    "GSE179640",
+    "GSE203191",
+    "GSE213216",
+    "GSE214411",
+    "GSE247695",
+    "GSE266265"
+   ]
+  },
+  "C": {
+   "title": [
+    "Same lineage in 94.7% of cells"
+   ],
+   "labels": [
+    "Rebuilt atlas lineage",
+    "Submitted atlas lineage"
+   ],
+   "texts": [
+    "90",
+    "4",
+    "<1",
+    "<1",
+    "4",
+    "1",
+    "<1",
+    "<1",
+    "2",
+    "98",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "1",
+    "2",
+    "97",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "8",
+    "<1",
+    "<1",
+    "91",
+    "<1",
+    "<1",
+    "<1",
+    "0",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "99",
+    "<1",
+    "<1",
+    "0",
+    "<1",
+    "<1",
+    "<1",
+    "<1",
+    "1",
+    "97",
+    "2",
+    "<1",
+    "<1",
+    "<1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "98",
+    "<1",
+    "1",
+    "15",
+    "<1",
+    "0",
+    "1",
+    "5",
+    "0",
+    "78",
+    "Row-normalised %; 315,787 cells present in\nboth the rebuilt and the submitted atlas"
+   ],
+   "legend": [],
+   "xticks": [
+    "Stromal",
+    "Epithelial",
+    "Endothelial",
+    "Smooth m.",
+    "T / NK",
+    "Myeloid",
+    "B / plasma",
+    "Mast"
+   ],
+   "yticks": [
+    "Stromal",
+    "Epithelial",
+    "Endothelial",
+    "Smooth m.",
+    "T / NK",
+    "Myeloid",
+    "B / plasma",
+    "Mast"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/atlas_lineage_by_cohort.csv",
+  "results/tables/revision/atlas_lineage_concordance_vs_submitted.csv",
+  "results/tables/revision/atlas_qc_per_sample.csv",
+  "results/tables/revision/atlas_rebuild_summary.json"
+ ],
+ "notes": []
+}

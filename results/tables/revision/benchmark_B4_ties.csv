@@ -1,0 +1,4 @@
+mwu_path,arm_rule,n_settings,n_comparisons,n_with_tied_donor_proportions,n_with_zero_count_donors,n_observed_U_half_integer,n_sig_donor_submitted,n_sig_donor_tieaware,n_significance_calls_changed,max_abs_diff_p,fpr_donor_median_submitted,fpr_donor_median_tieaware,fpr_donor_q3_submitted,fpr_donor_q3_tieaware,share_not_upheld_restricted_submitted,share_not_upheld_restricted_tieaware
+exact,both arms <= 12 donors: exact null of U by recurrence,150,1282,371,484,86,223,229,6,0.3706293706293706,0.036,0.037,0.043,0.044,0.7699481865284974,0.7637305699481866
+normal,"an arm > 12 donors: normal approximation, continuity 0.5",373,4829,3635,3746,818,1412,1501,89,0.47056012462084185,0.043,0.046,0.049,0.052,0.6591300073728189,0.6387318751536004
+all,,523,6111,4006,4230,904,1635,1730,95,0.47056012462084185,0.042,0.045,0.048,0.05,0.6803734604688121,0.6626936829558999

@@ -1,0 +1,5 @@
+cohort,n,correct,accuracy,ci_lo,ci_hi,secretory_reported,secretory_called_correctly,nonsecretory_reported,nonsecretory_called_correctly
+GSE214411,10,9,0.9,0.5549838829718047,0.9974714214555375,5,4,5,5
+GSE213216,5,4,0.8,0.28358206388191054,0.9949492366205319,3,2,2,2
+GSE214411+GSE213216 (plan validation),15,13,0.8666666666666667,0.5953973033966279,0.9834240865599164,8,6,7,7
+"GSE266265 authors' phase (added, not pre-specified; periovulatory not scored)",42,42,1.0,0.9159161450596448,1.0,14,14,28,28

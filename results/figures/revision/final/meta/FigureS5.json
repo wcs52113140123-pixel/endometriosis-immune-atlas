@@ -1,0 +1,162 @@
+{
+ "name": "FigureS5",
+ "canvas_width_in": 5.6221,
+ "check": {
+  "figure": "FigureS5",
+  "width_mm": 179.8,
+  "height_mm": 147.6,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  178.7634361111111,
+  147.55565555555552
+ ],
+ "pdf_fonts": [
+  "CQJXMA+LiberationSans-Bold",
+  "DQKUPF+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS5.pdf",
+  "tif": "results/figures/revision/final/FigureS5.tif",
+  "png": "results/figures/revision/final/FigureS5.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/S7_validation.csv"
+   ],
+   "columns": [
+    "cohort",
+    "n",
+    "correct",
+    "accuracy",
+    "ci_lo",
+    "ci_hi",
+    "secretory_reported",
+    "secretory_called_correctly",
+    "nonsecretory_reported",
+    "nonsecretory_called_correctly"
+   ],
+   "filters": "all four validation rows; off-diagonal cells = reported minus called correctly; shading = row fraction; GSE266265 authors' phase set added before the classifier was run (not pre-specified; periovulatory not scored)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/S7_phase_by_group_conditional.csv"
+   ],
+   "columns": [
+    "dataset",
+    "group",
+    "phase_pred",
+    "N"
+   ],
+   "filters": "all 12 rows (primary set, N5-N7 included: 30 control, 41 eutopic)"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Classifier validation: reported vs predicted cycle phase"
+   ],
+   "labels": [
+    "Predicted",
+    "Reported",
+    "Predicted",
+    "Predicted",
+    "Predicted"
+   ],
+   "texts": [
+    "GSE214411\n(pre-specified)",
+    "9/10 correct, 90%\n(95% CI 55\u2013100%)",
+    "GSE213216\n(pre-specified)",
+    "4/5 correct, 80%\n(95% CI 28\u201399%)",
+    "Both (plan\nvalidation set)",
+    "13/15 correct, 87%\n(95% CI 60\u201398%)",
+    "GSE266265, authors'\nphase (added)*",
+    "42/42 correct, 100%\n(95% CI 92\u2013100%)",
+    "* GSE266265 validation set added before the classifier was run (not pre-specified);\nperiovulatory samples not scored. Sec., secretory; Non-sec., non-secretory.",
+    "4",
+    "1",
+    "0",
+    "5",
+    "2",
+    "1",
+    "0",
+    "2",
+    "6",
+    "2",
+    "0",
+    "7",
+    "14",
+    "0",
+    "0",
+    "28"
+   ],
+   "legend": [],
+   "xticks": [
+    "Sec.",
+    "Non-sec.",
+    "Sec.",
+    "Non-sec.",
+    "Sec.",
+    "Non-sec.",
+    "Sec.",
+    "Non-sec."
+   ],
+   "yticks": [
+    "Sec.",
+    "Non-sec."
+   ]
+  },
+  "B": {
+   "title": [
+    "Predicted phase, primary P1 set (N5\u2013N7 included)"
+   ],
+   "labels": [
+    "Donors (secretory + non-secretory)"
+   ],
+   "texts": [
+    "1 + 2",
+    "6 + 3",
+    "2 + 5",
+    "3 + 3",
+    "4 + 16",
+    "4 + 22"
+   ],
+   "legend": [
+    "Control, predicted secretory",
+    "Eutopic, predicted secretory",
+    "Predicted non-secretory (hatched)"
+   ],
+   "xticks": [
+    "0",
+    "5",
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "yticks": [
+    "GSE179640 control",
+    "GSE179640 eutopic",
+    "GSE214411 control",
+    "GSE214411 eutopic",
+    "GSE266265 control",
+    "GSE266265 eutopic"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/S7_phase_by_group_conditional.csv",
+  "results/tables/revision/S7_validation.csv"
+ ],
+ "notes": []
+}

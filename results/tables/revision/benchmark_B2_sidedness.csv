@@ -1,0 +1,8 @@
+check,mwu_path,ties_present,n_comparisons,max_abs_diff,n_abs_diff_gt_1e-9,n_significance_call_differs
+"donor Mann-Whitney vs scipy.stats.mannwhitneyu(two-sided, exact)",exact,False,911,6.534622018841696e-16,0,0
+"donor Mann-Whitney vs scipy.stats.mannwhitneyu(two-sided, exact)",exact,True,369,0.1587301587301586,28,1
+"donor Mann-Whitney vs scipy.stats.mannwhitneyu(two-sided, asymptotic, continuity)",normal,False,1194,2.220446049250313e-16,0,0
+"donor Mann-Whitney vs scipy.stats.mannwhitneyu(two-sided, asymptotic, continuity)",normal,True,3619,0.47056012462084185,3425,89
+pooled chi-square vs scipy.stats.chi2_contingency(correction=False),,,5950,1.4210854715202004e-14,0,0
+pooled chi-square not computable by scipy (a zero margin),,,161,,0,0
+"submitted donor p values above 1 (normal path, |U - mu| < 0.5)",normal,,148,0.05363107487576002,148,0

@@ -51,7 +51,9 @@ def build(plt, np, pd, ctx):
     # survive at 180 mm: each panel would be 1.1 in across, too narrow for the
     # cohort tick labels and the forest row labels.  Panel titles are noun
     # phrases here, as in Figure 3, with the message left to the caption.
-    fig = plt.figure(figsize=(7.09, 8.4))
+    # two-column width is 180 mm; artists placed outside the axes are kept by the
+    # tight bounding box, so the canvas is 6.318 in and the saved figure 180.1 mm
+    fig = plt.figure(figsize=(6.318, 8.4))
     gs = fig.add_gridspec(3, 2, hspace=0.52, wspace=0.42,
                           left=0.115, right=0.985, top=0.945, bottom=0.055)
     axA = fig.add_subplot(gs[0, 0]); axB = fig.add_subplot(gs[0, 1])
@@ -97,12 +99,15 @@ def build(plt, np, pd, ctx):
         axB.text(i, max(d_pool, d_pat) + 0.07, f"Δ {d_pool - d_pat:+.2f}", ha="center",
                  va="bottom", fontsize=TIER[2], color="0.35")
     axB.axhline(0, color="0.6", lw=.8)
-    axB.set_xticks(range(3)); axB.set_xticklabels(DSS)
+    axB.set_xticks(range(3))
+    # horizontal accessions touch one another at this width
+    axB.set_xticklabels(DSS, rotation=20, ha="right", rotation_mode="anchor")
     axB.set_ylabel("Endometriosis − control\n(Treg percentage points)")
     axB.set_ylim(0, 1.95); axB.margins(x=0.14)
     axB.set_title("Pooled vs patient-mean estimate", loc="center", pad=10)
     axB.legend(frameon=False, fontsize=TIER[2], ncol=2, loc="upper center",
-               bbox_to_anchor=(0.5, -0.14), handletextpad=.4, columnspacing=1.6)
+               # rotated labels descend into the old legend band
+               bbox_to_anchor=(0.5, -0.27), handletextpad=.4, columnspacing=1.6)
 
     # ---- C: scatter with Spearman ----
     for cd, col in [("Control", C_CTRL), ("Endometriosis", C_ENDO)]:
@@ -133,10 +138,10 @@ def build(plt, np, pd, ctx):
                  solid_capstyle="butt", zorder=2)
         axD.scatter([r.beta], [y], s=64 if comb else 40, marker="D" if comb else "o",
                     c=col, zorder=3, ec="w", lw=.6)
-        axD.text(-1.46, y, r.label.replace("Combined (stratified)", "Combined").replace("Combined + ", "+ "),
+        axD.text(-1.62, y, r.label.replace("Combined (stratified)", "Combined").replace("Combined + ", "+ "),
                  fontsize=TIER[2], va="center", ha="left", color="0.25", zorder=5,
                  bbox=dict(fc="white", ec="none", pad=1.0))
-        axD.text(1.58, y, f"{r.n}  P={r.p:.2f}", fontsize=TIER[2], va="center", ha="right",
+        axD.text(1.92, y, f"{r.n}  P={r.p:.2f}", fontsize=TIER[2], va="center", ha="right",
                  color="0.35", zorder=5, bbox=dict(fc="white", ec="none", pad=1.0))
     axD.axvline(0, color=C_ENDO, lw=.9, ls="--", zorder=1)
     axD.set_yticks([])

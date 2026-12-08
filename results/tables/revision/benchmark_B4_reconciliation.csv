@@ -1,0 +1,10 @@
+step,n
+"candidate settings (>= 3 normal and >= 3 disease donors), rebuilt",524
+"settings with >= 1 testable cell type (>= 50 cells, >= 3 donors)",523
+settings not analysed,1
+comparisons (setting x cell type),6111
+comparisons in settings with a single testable cell type (proportion = 1 in every donor),161
+settings with a single testable cell type,161
+settings with exactly two testable cell types (the two tests mirror each other),18
+diseases,124
+datasets,244

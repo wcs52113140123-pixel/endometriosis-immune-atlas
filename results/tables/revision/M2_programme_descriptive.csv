@@ -1,0 +1,4 @@
+set,design,estimate,ci_lo,ci_hi,p,n_control,n_eutopic,n_lesion_higher
+primary,"P1 design (eutopic vs control endometrium), OLS on donor mean score + cohort",0.0803911486962205,-0.0826767993135325,0.243459096705973,0.328399497119977,27,41,
+conditional,"P1 design (eutopic vs control endometrium), OLS on donor mean score + cohort",0.0714176675197546,-0.0849579141952459,0.227793249234755,0.365253401644377,30,41,
+S2 donors,"S2 design (lesion - eutopic, same woman), exact Wilcoxon + Hodges-Lehmann",-0.0260641399383765,-0.280598497542513,0.295576817464996,0.9697265625,,12,5

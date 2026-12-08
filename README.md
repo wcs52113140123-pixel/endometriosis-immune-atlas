@@ -2,11 +2,11 @@
 
 [Chinese version](README.zh-CN.md)
 
-Analysis code and derived results for a patient-level re-analysis of eight public single-cell,
-spatial and bulk datasets of endometriosis, together with a cross-disease calibration study of the
-same statistical question.
+Analysis code and derived results for a donor-level re-analysis of public single-cell and spatial
+data of endometriosis, together with a cross-disease calibration study of the same statistical
+question.
 
-Authors: X. Wang, K. Liang, D. Yang, B. Xiong, J. Liao, Z. Wang —
+Authors: X. Wang, D. Yang, K. Liang, B. Xiong, J. Liao, Z. Wang —
 Department of Obstetrics and Gynecology, Affiliated Hospital of Zunyi Medical University, Zunyi,
 Guizhou, China.
 
@@ -14,26 +14,22 @@ Guizhou, China.
 
 ## The question
 
-Case-control single-cell studies of endometriosis almost always pool cells from all donors in a
-group and compare the pooled cell-level distributions. Cells from one donor are not independent
-observations. This work asks what changes when the **patient**, rather than the **cell**, is the
-unit of replication.
+Cells from one donor are not independent observations, yet case–control single-cell comparisons
+are often made with cells rather than donors as the unit, and in endometriosis the unit is often not
+reported. This work measures how far pooling cells inflates significance for cell-type composition
+across public case–control data, and re-analyses the immune compartment of endometriosis with the
+donor as the unit, under an analysis plan fixed in advance (`docs/ANALYSIS_PLAN_revision.md`; its
+two addenda and the deviations from it are in `docs/`).
 
-Three results:
+From the abstract of the current manuscript:
 
-1. **Treg enrichment reproduces when cells are pooled and disappears when patients are the unit.**
-   Per cohort at patient level, *P* = 0.20, 0.63 and 0.46; across all 81 samples with cohort as a
-   stratum, β = 0.064 on the log scale (95% CI −0.56 to 0.69, *P* = 0.84). Per-sample M2,
-   CD8-exhaustion and NK-cytotoxicity scores are likewise null.
-2. **One finding survives a patient-level test.** A nine-gene M2/immunosuppression programme is
-   higher in lesion macrophage segments than in the same woman's eutopic endometrium in all five
-   paired patients (paired *P* = 0.031), and only in macrophage segments (stroma *P* = 0.41,
-   epithelium *P* = 0.97). Two further cohorts testing adjacent contrasts do not support it, so the
-   claim is restricted to macrophage segments of peritoneal lesions.
-3. **The calibration failure is general.** Across 523 public case-control settings in 124 diseases
-   (6,111 cell-type comparisons), the pooled-cell test rejects a true null at a median rate of 0.84
-   against 0.04 for the donor-level test, and 69% of pooled-significant results are not upheld at
-   the donor level.
+> **Results:** Under permuted labels the median false-positive rate was 84% for the pooled-cell test and 4% for the donor-level test. Where the donor-level test could reach significance, 68% of pooled-significant results (3,425 of 5,034) were not upheld at donor level, and 61.5% with at least ten donors per arm. In endometriosis, pooling cells gave a significant Treg difference in each of three case–control cohorts, but in opposite directions (odds ratios 1.84, 1.27 and 0.63). With the donor as the unit no cohort differed, and the combined odds ratio was 1.25 (95% CI 0.96–1.62; P = 0.094); the data had 80% power only for ratios of at least 1.47 or at most 0.68. Among ten immune states only mast cells passed correction, a result resting on one cohort. Within women, lesions held proportionally fewer NK cells than eutopic endometrium (12 of 15 women; q = 0.034). A higher M2-like macrophage score in lesions did not survive the original authors' segment quality control (three pairs; P = 0.25) or adjustment for macrophage content (P = 0.44).
+>
+> **Conclusion:** Pooled-cell tests are systematically miscalibrated in case–control single-cell data. With the donor as the unit, current public data cannot demonstrate a Treg or macrophage alteration in endometriosis; establishing one requires donor-level tests and more control donors.
+
+The analysis as first submitted tested samples rather than donors and reported a lesion-macrophage
+finding that the current version withdraws. Its scripts remain in `scripts/` for comparison; the
+current analysis is in `scripts/revision/`.
 
 ---
 
@@ -41,13 +37,17 @@ Three results:
 
 ```
 .
-├── scripts/                     analysis and figure code
+├── scripts/
+│   ├── revision/                current analysis; run order in scripts/revision/README.md
+│   └── ...                      the analysis as first submitted (superseded)
 ├── results/
-│   ├── figures/                 rendered figures
-│   └── tables/                  every table behind the numbers above
+│   ├── tables/revision/         every table behind the numbers in the current manuscript
+│   ├── figures/revision/final/  current figures
+│   └── tables/, figures/        outputs of the first submission
+├── docs/                        analysis plan, deviations and the analysis reports
 ├── data/
 │   ├── README.md                dataset manifest: accessions, role, retrieval
-│   ├── interim/                 derived intermediates
+│   ├── interim/                 derived intermediates, including the donor tables
 │   └── bulk/                    bulk expression and survival matrices
 ├── UNIT_OF_REPLICATION.md       documentation for the reusable diagnostic
 ├── environment.yml              conda environment (python 3.11)
@@ -58,15 +58,22 @@ Three results:
 
 ```bash
 conda env create -f environment.yml && conda activate endo
-python scripts/00_download_data.py           # retrieve the public matrices into data/raw
-python scripts/01_load_qc_integrate.py       # QC, Harmony integration, lineage annotation
-python scripts/02_epithelial_infercnv.py     # epithelial subset, inferred copy number
-python scripts/05_statistics.py --part all   # patient-level tests, power, method comparison
-python scripts/build_fig2_print.py           # figures, one script per figure
+export EAOC_SCRATCH_ROOT=/path/with/space   # large intermediates; default ./scratch
 ```
 
-`scripts/run_all.py --list` prints the scripted steps. `scripts/figure_layout.py` holds the shared
-figure layout pass and records the arguments used for each figure.
+The current analysis runs from the repository root in the order given in
+`scripts/revision/README.md`: data retrieval, atlas, annotation, donor-level tests, the GeoMx
+re-analysis, the calibration benchmark, the literature survey, and the figures and supplementary
+tables.
+
+The analysis as first submitted (superseded) ran as follows; `scripts/run_all.py --list` prints its
+steps.
+
+```bash
+python scripts/00_download_data.py           # retrieve the public matrices into data/raw
+python scripts/01_load_qc_integrate.py       # QC, Harmony integration, lineage annotation
+python scripts/05_statistics.py --part all   # sample-level tests, power, method comparison
+```
 
 ## The diagnostic
 

@@ -1,0 +1,9 @@
+submitted,B_Plasma,Endothelial,Epithelial,Mast,Myeloid,SmoothMuscle,Stromal_Fib,T_NK
+B_Plasma,5759,0,16,2,35,0,4,76
+Endothelial,16,19847,461,1,92,9,105,10
+Epithelial,2,14,59660,7,164,1,1223,86
+Mast,0,1,252,1288,85,0,14,13
+Myeloid,565,2,50,6,28382,1,64,179
+SmoothMuscle,2,3,44,0,19,9935,837,25
+Stromal_Fib,367,330,4601,71,1058,553,101385,4830
+T_NK,13,8,127,0,214,3,122,72748

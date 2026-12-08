@@ -1,0 +1,293 @@
+{
+ "name": "Figure4",
+ "canvas_width_in": 7.087,
+ "check": {
+  "figure": "Figure4",
+  "width_mm": 178.6,
+  "height_mm": 199.6,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  178.01060833333332,
+  199.5663888888889
+ ],
+ "pdf_fonts": [
+  "GUVBEW+LiberationSans-Bold",
+  "VIDVCM+LiberationSans"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/Figure4.pdf",
+  "tif": "results/figures/revision/final/Figure4.tif",
+  "png": "results/figures/revision/final/Figure4.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/geomx_patient_level_values.csv",
+    "results/tables/revision/geomx_paired_tests.csv",
+    "results/tables/revision/geomx_segment_qc.csv"
+   ],
+   "columns": [
+    "patient_id",
+    "tissue",
+    "segment",
+    "composite9__submitted_all60",
+    "p_wilcoxon_exact_2sided",
+    "qc_pass"
+   ],
+   "filters": "segment = Macrophages, data version submitted_all60 (all 60 segments, ROIs averaged); P: rows analysis = SP1 (5 pairs) and analysis = SP2, segment = Macrophages, data_version = qc_pass (3 QC-passing pairs; computed on the QC-passing data, renormalised, so its pair differences are not the lines drawn); flagged patients = those whose eutopic macrophage segments all have qc_pass = False (2756, 9997)"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/geomx_patient_level_values.csv",
+    "results/tables/revision/geomx_paired_tests.csv"
+   ],
+   "columns": [
+    "composite9__submitted_all60",
+    "p_wilcoxon_exact_2sided"
+   ],
+   "filters": "segment = Stroma and Epithelium, submitted_all60; P rows analysis = SP1-compartment"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/geomx_patient_level_values.csv",
+    "results/tables/revision/geomx_paired_tests.csv",
+    "results/tables/revision/geomx_decision_rule.csv"
+   ],
+   "columns": [
+    "composite9_minus_panmyeloid8__submitted_all60",
+    "p_wilcoxon_exact_2sided"
+   ],
+   "filters": "segment = Macrophages, submitted_all60; P row analysis = SP3"
+  },
+  "D": {
+   "sources": [
+    "results/tables/revision/geomx_competitive_null.csv",
+    "results/tables/revision/geomx_competitive_null_qcdata.csv",
+    "results/tables/revision/geomx_competitive_null_summary.csv"
+   ],
+   "columns": [
+    "paired_mean_diff",
+    "observed_paired_mean_diff",
+    "n_null_ge_observed",
+    "n_sets",
+    "empirical_p",
+    "empirical_p_plus1"
+   ],
+   "filters": "all 10,000 sets per data version; histogram bins 0.05 wide from -1.2 to 1.6; 'P < 0.0001' for 0/10,000 (b/m = 0; (b+1)/(m+1) = 9.999e-05)"
+  },
+  "E": {
+   "sources": [
+    "results/tables/revision/geomx_segment_qc.csv",
+    "results/tables/revision/geomx_paired_tests.csv"
+   ],
+   "columns": [
+    "segment",
+    "tissue",
+    "gene_detection_rate",
+    "qc_pass",
+    "n_up",
+    "p_wilcoxon_exact_2sided"
+   ],
+   "filters": "the 20 macrophage segments; open markers = qc_pass False; paired test row analysis = SP3-size-proxy, score = gene_detection_rate"
+  },
+  "F": {
+   "sources": [
+    "results/tables/revision/geomx_posthoc_composite_vs_published_macrophage_counts.csv"
+   ],
+   "columns": [
+    "patient_id",
+    "composite9_diff_submitted",
+    "log2_Burns_macrophage_ratio",
+    "spearman_rho_composite_vs_macrophage_ratio",
+    "exact_perm_p_2sided"
+   ],
+   "filters": "all 5 patients; post hoc, not pre-specified"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Macrophage segments: composite"
+   ],
+   "labels": [
+    "Nine-gene composite (z)"
+   ],
+   "texts": [
+    "2756",
+    "5322",
+    "12529",
+    "4909",
+    "9997",
+    "5 pairs: P = 0.0625",
+    "3 QC-passing pairs*: P = 0.25",
+    "* authors' QC, renormalised. P: exact\ntwo-sided Wilcoxon signed-rank"
+   ],
+   "legend": [
+    "Eutopic segments fail the authors'\nQC (patients 2756 and 9997)"
+   ],
+   "xticks": [
+    "Eutopic",
+    "Lesion"
+   ],
+   "yticks": [
+    "\u22121",
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "B": {
+   "title": [
+    "Stroma and epithelium segments"
+   ],
+   "labels": [
+    "Nine-gene composite (z)"
+   ],
+   "texts": [
+    "Stroma\nP = 0.8125",
+    "Epithelium\nP = 0.125"
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic",
+    "Lesion",
+    "Eutopic",
+    "Lesion"
+   ],
+   "yticks": [
+    "\u22121",
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "C": {
+   "title": [
+    "Purity-adjusted composite"
+   ],
+   "labels": [
+    "Composite \u2212 pan-myeloid"
+   ],
+   "texts": [
+    "2756",
+    "5322",
+    "12529",
+    "4909",
+    "9997",
+    "5 pairs: P = 0.4375"
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic",
+    "Lesion"
+   ],
+   "yticks": [
+    "\u22120.5",
+    "0.0",
+    "0.5"
+   ]
+  },
+  "D": {
+   "title": [
+    "Competitive null (10,000 gene sets)"
+   ],
+   "labels": [
+    "Paired mean difference, lesion \u2212 eutopic"
+   ],
+   "texts": [
+    "observed +0.785",
+    "P < 0.0001",
+    "All 60 segments,\n5 pairs",
+    "observed +0.258",
+    "P = 0.22",
+    "QC-passing\nsegments, 3 pairs"
+   ],
+   "legend": [],
+   "xticks": [
+    "\u22121",
+    "0",
+    "1",
+    "2"
+   ],
+   "yticks": []
+  },
+  "E": {
+   "title": [
+    "Gene detection, each macrophage segment"
+   ],
+   "labels": [
+    "Genes detected (%)"
+   ],
+   "texts": [
+    "Patient means: 5/5 higher in lesion,\nP = 0.0625",
+    "Dashed: authors' 10% threshold;\nopen: segments below it"
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic\n5/10 fail",
+    "Lesion\n1/10 fail"
+   ],
+   "yticks": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ]
+  },
+  "F": {
+   "title": [
+    "POST HOC: vs published macrophages"
+   ],
+   "labels": [
+    "log\u2082 macrophage ratio, lesion / eutopic",
+    "Composite, lesion \u2212 eutopic"
+   ],
+   "texts": [
+    "2756",
+    "5322",
+    "12529",
+    "4909",
+    "9997",
+    "Spearman \u03c1 = 1.00 (n = 5)\nexact P = 0.017",
+    "Macrophage counts digitised from\nBurns et al. 2025 Figure S5A"
+   ],
+   "legend": [],
+   "xticks": [
+    "\u22121.0",
+    "\u22120.5",
+    "0.0",
+    "0.5",
+    "1.0"
+   ],
+   "yticks": [
+    "0",
+    "1",
+    "2"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/geomx_competitive_null.csv",
+  "results/tables/revision/geomx_competitive_null_qcdata.csv",
+  "results/tables/revision/geomx_competitive_null_summary.csv",
+  "results/tables/revision/geomx_decision_rule.csv",
+  "results/tables/revision/geomx_figure_data_scores_long.csv",
+  "results/tables/revision/geomx_paired_tests.csv",
+  "results/tables/revision/geomx_patient_level_values.csv",
+  "results/tables/revision/geomx_posthoc_composite_vs_published_macrophage_counts.csv",
+  "results/tables/revision/geomx_segment_qc.csv"
+ ],
+ "notes": []
+}

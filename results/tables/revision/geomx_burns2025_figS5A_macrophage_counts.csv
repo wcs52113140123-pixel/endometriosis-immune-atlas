@@ -1,0 +1,31 @@
+patient_id,tissue,marker,macrophages_per_segment,value_rounded,source,level,mean_of_2_segments,min_segment,max_segment,left_panel_check
+12529,eutopic,filled,42.00062292939697,42.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+12529,eutopic,filled,44.00061574387428,44.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+12529,lesion,open,44.00054665233415,44.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+12529,lesion,open,49.000839600458676,49.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+2756,eutopic,filled,67.00049856459418,67.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+2756,eutopic,filled,87.00063398398856,87.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+2756,lesion,open,86.00074121406033,86.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+2756,lesion,open,180.00102531835932,180.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+4909,eutopic,filled,33.00068981001891,33.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+4909,eutopic,filled,66.00060579466572,66.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+4909,lesion,open,25.000787643649574,25.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+4909,lesion,open,25.000787643649574,25.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+5322,eutopic,filled,66.00060579466572,66.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+5322,eutopic,filled,67.00049856459418,67.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+5322,lesion,open,95.00088160805899,95.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+5322,lesion,open,128.00079759270602,128.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+9997,eutopic,filled,50.000386912685826,50.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+9997,eutopic,filled,78.00083904769099,78.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+9997,lesion,open,38.0007754835226,38.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+9997,lesion,open,45.00057760534287,45.0,"Burns 2025 Document S1, Figure S5A right panel; digitised from the PDF vector drawing objects (y-axis tick marks 0-200)",segment (AOI) dot,,,,
+12529,eutopic,,,,,patient x tissue (mean of the two segments),43.00061933663562,42.00062292939697,44.00061574387428,per-patient means agree with Figure S5A left panel (<=1 cell)
+12529,lesion,,,,,patient x tissue (mean of the two segments),46.50069312639641,44.00054665233415,49.000839600458676,per-patient means agree with Figure S5A left panel (<=1 cell)
+2756,eutopic,,,,,patient x tissue (mean of the two segments),77.00056627429137,67.00049856459418,87.00063398398856,per-patient means agree with Figure S5A left panel (<=1 cell)
+2756,lesion,,,,,patient x tissue (mean of the two segments),133.00088326620983,86.00074121406033,180.00102531835932,per-patient means agree with Figure S5A left panel (<=1 cell)
+4909,eutopic,,,,,patient x tissue (mean of the two segments),49.500647802342314,33.00068981001891,66.00060579466572,per-patient means agree with Figure S5A left panel (<=1 cell)
+4909,lesion,,,,,patient x tissue (mean of the two segments),25.000787643649574,25.000787643649574,25.000787643649574,per-patient means agree with Figure S5A left panel (<=1 cell)
+5322,eutopic,,,,,patient x tissue (mean of the two segments),66.50055217962995,66.00060579466572,67.00049856459418,per-patient means agree with Figure S5A left panel (<=1 cell)
+5322,lesion,,,,,patient x tissue (mean of the two segments),111.5008396003825,95.00088160805899,128.00079759270602,per-patient means agree with Figure S5A left panel (<=1 cell)
+9997,eutopic,,,,,patient x tissue (mean of the two segments),64.00061298018841,50.000386912685826,78.00083904769099,per-patient means agree with Figure S5A left panel (<=1 cell)
+9997,lesion,,,,,patient x tissue (mean of the two segments),41.500676544432736,38.0007754835226,45.00057760534287,per-patient means agree with Figure S5A left panel (<=1 cell)

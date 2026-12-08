@@ -1,0 +1,3 @@
+set,analysis,OR,ci_lo,ci_hi,p,n_samples,n_donors,n_control,n_eutopic,donor_sd,singular,converged_msgs
+primary,"S4 sample-level binomial GLMM, donor random intercept + cohort fixed effect (Wald)",0.938324500061811,0.579907364441644,1.51826467709025,0.795423128429625,68,68,27,41,0.80540956321402,FALSE,""
+conditional,"S4 sample-level binomial GLMM, donor random intercept + cohort fixed effect (Wald)",0.954140255764747,0.611913898973861,1.48776425767983,0.835910751878275,71,71,30,41,0.76215216467271,FALSE,""

@@ -147,6 +147,10 @@ LAYOUT = {
     # itself draws above its axes: annotation strips on Figure 3 B, the stacked
     # tracks on Figure 5 A. Every panel in a row shares one pad or the row's
     # titles will not be level.
+    # Figure 1 has an irregular grid (A/B, C down the right, D/E), so only the
+    # letter-and-title line is applied, not the row spacing. E draws two group
+    # headers above its axes and needs the larger pad.
+    "Figure1": dict(rows=[["A", "B"], ["D", "E"]], pads={"E": 13.0}, gap_mm=None, aux=[]),
     "Figure2": dict(rows=[["A", "B"], ["C", "D"], ["E"]], pads={}, gap_mm=3.0, aux=[]),
     "Figure3": dict(rows=[["A", "B"], ["C", "D"], ["E", "F"], ["G", "H"]],
                     pads={"A": 30, "B": 30}, gap_mm=3.0, aux=[("B", "cbB")]),

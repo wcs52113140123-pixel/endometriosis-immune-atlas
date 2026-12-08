@@ -1,0 +1,168 @@
+dataset,donor_status_publication,field,value,n
+GSE179640,(all),n_donors,,23
+GSE179640,endometriosis,n_donors,,16
+GSE179640,endometriosis,rasrm_stage,4,13
+GSE179640,endometriosis,rasrm_stage,3,2
+GSE179640,endometriosis,rasrm_stage,2,1
+GSE179640,endometriosis,severity_group_as_reported,(blank),16
+GSE179640,endometriosis,cycle_phase_as_reported,exogenous hormonal effect,5
+GSE179640,endometriosis,cycle_phase_as_reported,weakly proliferative endometrium,3
+GSE179640,endometriosis,cycle_phase_as_reported,inactive endometrium,3
+GSE179640,endometriosis,cycle_phase_as_reported,early secretory endometrium,3
+GSE179640,endometriosis,cycle_phase_as_reported,menstrual endometrium,1
+GSE179640,endometriosis,cycle_phase_as_reported,n.a,1
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: norethindrone/E2:1/20,9
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: E2/drosperinone,2
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: norethindrone/E2:1/10,2
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: none listed ('-'),1
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: norethindrone,1
+GSE179640,endometriosis,hormonal_treatment_as_reported,oral contraceptive: levonorgest/E2 1/20,1
+GSE179640,endometriosis,gynecologic_comorbidity_as_reported,(blank),16
+GSE179640,endometriosis,minor_exclusion_flag,(blank),16
+GSE179640,endometriosis,age_median_min_max,33 (26-45),16
+GSE179640,no endometriosis,n_donors,,7
+GSE179640,no endometriosis,rasrm_stage,0 (control),7
+GSE179640,no endometriosis,severity_group_as_reported,(blank),7
+GSE179640,no endometriosis,cycle_phase_as_reported,exogenous hormonal effect,2
+GSE179640,no endometriosis,cycle_phase_as_reported,weakly proliferative endometrium,2
+GSE179640,no endometriosis,cycle_phase_as_reported,proliferative,2
+GSE179640,no endometriosis,cycle_phase_as_reported,Interval phase endometrium,1
+GSE179640,no endometriosis,hormonal_treatment_as_reported,oral contraceptive: norethindrone/E2:1/20,4
+GSE179640,no endometriosis,hormonal_treatment_as_reported,oral contraceptive: none listed ('-'),2
+GSE179640,no endometriosis,hormonal_treatment_as_reported,oral contraceptive: norelgestromin/E2 6/75,1
+GSE179640,no endometriosis,gynecologic_comorbidity_as_reported,(blank),7
+GSE179640,no endometriosis,minor_exclusion_flag,(blank),7
+GSE179640,no endometriosis,age_median_min_max,36 (22-42),7
+GSE203191,(all),n_donors,,31
+GSE203191,"control (self-reported, no laparoscopy)",n_donors,,8
+GSE203191,"control (self-reported, no laparoscopy)",rasrm_stage,(blank),8
+GSE203191,"control (self-reported, no laparoscopy)",severity_group_as_reported,(blank),8
+GSE203191,"control (self-reported, no laparoscopy)",cycle_phase_as_reported,"menstrual (effluent collected on the heaviest-flow day, typically day 1 or 2)",8
+GSE203191,"control (self-reported, no laparoscopy)",hormonal_treatment_as_reported,(blank),8
+GSE203191,"control (self-reported, no laparoscopy)",gynecologic_comorbidity_as_reported,(blank),8
+GSE203191,"control (self-reported, no laparoscopy)",minor_exclusion_flag,(blank),8
+GSE203191,endometriosis (histologically confirmed),n_donors,,11
+GSE203191,endometriosis (histologically confirmed),rasrm_stage,(blank),11
+GSE203191,endometriosis (histologically confirmed),severity_group_as_reported,(blank),11
+GSE203191,endometriosis (histologically confirmed),cycle_phase_as_reported,"menstrual (effluent collected on the heaviest-flow day, typically day 1 or 2)",11
+GSE203191,endometriosis (histologically confirmed),hormonal_treatment_as_reported,(blank),11
+GSE203191,endometriosis (histologically confirmed),gynecologic_comorbidity_as_reported,(blank),11
+GSE203191,endometriosis (histologically confirmed),minor_exclusion_flag,(blank),11
+GSE203191,"symptomatic, undiagnosed",n_donors,,12
+GSE203191,"symptomatic, undiagnosed",rasrm_stage,(blank),12
+GSE203191,"symptomatic, undiagnosed",severity_group_as_reported,(blank),12
+GSE203191,"symptomatic, undiagnosed",cycle_phase_as_reported,"menstrual (effluent collected on the heaviest-flow day, typically day 1 or 2)",12
+GSE203191,"symptomatic, undiagnosed",hormonal_treatment_as_reported,(blank),12
+GSE203191,"symptomatic, undiagnosed",gynecologic_comorbidity_as_reported,(blank),12
+GSE203191,"symptomatic, undiagnosed",minor_exclusion_flag,(blank),12
+GSE213216,(all),n_donors,,23
+GSE213216,,n_donors,,2
+GSE213216,,rasrm_stage,(blank),2
+GSE213216,,severity_group_as_reported,(blank),2
+GSE213216,,cycle_phase_as_reported,Luteal,1
+GSE213216,,cycle_phase_as_reported,(blank),1
+GSE213216,,hormonal_treatment_as_reported,(blank),2
+GSE213216,,gynecologic_comorbidity_as_reported,(blank),2
+GSE213216,,minor_exclusion_flag,(blank),2
+GSE213216,endometriosis,n_donors,,17
+GSE213216,endometriosis,rasrm_stage,Stage 4,6
+GSE213216,endometriosis,rasrm_stage,Stage 2,5
+GSE213216,endometriosis,rasrm_stage,Stage 3,3
+GSE213216,endometriosis,rasrm_stage,Stage 1,2
+GSE213216,endometriosis,rasrm_stage,(blank),1
+GSE213216,endometriosis,severity_group_as_reported,(blank),17
+GSE213216,endometriosis,cycle_phase_as_reported,Luteal,8
+GSE213216,endometriosis,cycle_phase_as_reported,Follicular,6
+GSE213216,endometriosis,cycle_phase_as_reported,(blank),3
+GSE213216,endometriosis,hormonal_treatment_as_reported,no,14
+GSE213216,endometriosis,hormonal_treatment_as_reported,"yes: Patient on the Wiley protocol, using estrogen and testosterone creams and progesterone on days 14-28",1
+GSE213216,endometriosis,hormonal_treatment_as_reported,yes: Progesterone and estrogen pellets,1
+GSE213216,endometriosis,hormonal_treatment_as_reported,yes: Nuvaring - etonogestrel-ethinyl estradiol 0.12-0.015mg/ 24hr,1
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,(blank),9
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,Leiomyoma,3
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,Adenomyosis,2
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,Possible adenomyosis,1
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,"Leiomyoma, adenomyosis",1
+GSE213216,endometriosis,gynecologic_comorbidity_as_reported,Possible adenomyosis$,1
+GSE213216,endometriosis,minor_exclusion_flag,(blank),17
+GSE213216,endometriosis,age_median_min_max,37 (21-52),17
+GSE213216,no endometriosis,n_donors,,4
+GSE213216,no endometriosis,rasrm_stage,(blank),4
+GSE213216,no endometriosis,severity_group_as_reported,(blank),4
+GSE213216,no endometriosis,cycle_phase_as_reported,(blank),3
+GSE213216,no endometriosis,cycle_phase_as_reported,Luteal,1
+GSE213216,no endometriosis,hormonal_treatment_as_reported,"yes: Aygestin (norethindrone acetate), taken before surgery to help control heavy bleeding",1
+GSE213216,no endometriosis,hormonal_treatment_as_reported,no,1
+GSE213216,no endometriosis,hormonal_treatment_as_reported,yes: Vivelle dot last administered two days prior to surgery,1
+GSE213216,no endometriosis,hormonal_treatment_as_reported,yes: Climara 0.05 mg/24hr transdermal patch & Prometrium 100mg capsule nightly,1
+GSE213216,no endometriosis,gynecologic_comorbidity_as_reported,"Leiomyoma, adenomyosis",3
+GSE213216,no endometriosis,gynecologic_comorbidity_as_reported,"Leiomyoma, polyps",1
+GSE213216,no endometriosis,minor_exclusion_flag,(blank),4
+GSE213216,no endometriosis,age_median_min_max,55 (48-62),4
+GSE214411,(all),n_donors,,13
+GSE214411,,n_donors,,13
+GSE214411,,rasrm_stage,1,5
+GSE214411,,rasrm_stage,0 (control),4
+GSE214411,,rasrm_stage,(blank),3
+GSE214411,,rasrm_stage,2,1
+GSE214411,,severity_group_as_reported,(blank),13
+GSE214411,,cycle_phase_as_reported,secretory,5
+GSE214411,,cycle_phase_as_reported,proliferative,5
+GSE214411,,cycle_phase_as_reported,(blank),3
+GSE214411,,hormonal_treatment_as_reported,none for >=3 months (HECA 'NA'),10
+GSE214411,,hormonal_treatment_as_reported,(blank),3
+GSE214411,,gynecologic_comorbidity_as_reported,(blank),13
+GSE214411,,minor_exclusion_flag,(blank),13
+GSE214411,,age_median_min_max,29 (24-33),13
+GSE247695,(all),n_donors,,4
+GSE247695,endometriosis,n_donors,,4
+GSE247695,endometriosis,rasrm_stage,(blank),4
+GSE247695,endometriosis,severity_group_as_reported,(blank),4
+GSE247695,endometriosis,cycle_phase_as_reported,follicular (cycle days 7-11),4
+GSE247695,endometriosis,hormonal_treatment_as_reported,none for at least 3 months before laparoscopy,4
+GSE247695,endometriosis,gynecologic_comorbidity_as_reported,(blank),4
+GSE247695,endometriosis,minor_exclusion_flag,(blank),4
+GSE263897,(all),n_donors,,5
+GSE263897,endometriosis,n_donors,,5
+GSE263897,endometriosis,rasrm_stage,(blank),5
+GSE263897,endometriosis,severity_group_as_reported,(blank),5
+GSE263897,endometriosis,cycle_phase_as_reported,secretory,5
+GSE263897,endometriosis,hormonal_treatment_as_reported,(blank),5
+GSE263897,endometriosis,gynecologic_comorbidity_as_reported,indication(s) for surgery: Uterine Leiomyoma,2
+GSE263897,endometriosis,gynecologic_comorbidity_as_reported,indication(s) for surgery: Uterine Leiomyoma; Adenomyosis,1
+GSE263897,endometriosis,gynecologic_comorbidity_as_reported,indication(s) for surgery: Uterine Leiomyoma; Pelvic pain,1
+GSE263897,endometriosis,gynecologic_comorbidity_as_reported,indication(s) for surgery: Pelvic pain,1
+GSE263897,endometriosis,minor_exclusion_flag,(blank),5
+GSE263897,endometriosis,age_median_min_max,44 (36-49),5
+GSE266265,(all),n_donors,,60
+GSE266265,endometriosis,n_donors,,35
+GSE266265,endometriosis,rasrm_stage,(blank),35
+GSE266265,endometriosis,severity_group_as_reported,severe-ENDO,20
+GSE266265,endometriosis,severity_group_as_reported,mild-ENDO,15
+GSE266265,endometriosis,cycle_phase_as_reported,proliferative,15
+GSE266265,endometriosis,cycle_phase_as_reported,periovulatory,13
+GSE266265,endometriosis,cycle_phase_as_reported,secretory_mid,5
+GSE266265,endometriosis,cycle_phase_as_reported,secretory_early,2
+GSE266265,endometriosis,hormonal_treatment_as_reported,none (Hormonal treatment/IUD = False),35
+GSE266265,endometriosis,gynecologic_comorbidity_as_reported,(blank),26
+GSE266265,endometriosis,gynecologic_comorbidity_as_reported,adenomyosis,9
+GSE266265,endometriosis,minor_exclusion_flag,False,32
+GSE266265,endometriosis,minor_exclusion_flag,True: endometritis,1
+GSE266265,endometriosis,minor_exclusion_flag,True: endometrial polyp,1
+GSE266265,endometriosis,minor_exclusion_flag,True: endometrial intraepithelial neoplasm,1
+GSE266265,endometriosis,age_median_min_max,37 (22-44),35
+GSE266265,no endometriosis,n_donors,,25
+GSE266265,no endometriosis,rasrm_stage,(blank),25
+GSE266265,no endometriosis,severity_group_as_reported,non-ENDO,25
+GSE266265,no endometriosis,cycle_phase_as_reported,proliferative,13
+GSE266265,no endometriosis,cycle_phase_as_reported,periovulatory,5
+GSE266265,no endometriosis,cycle_phase_as_reported,secretory_late,3
+GSE266265,no endometriosis,cycle_phase_as_reported,secretory_mid,2
+GSE266265,no endometriosis,cycle_phase_as_reported,secretory_early,2
+GSE266265,no endometriosis,hormonal_treatment_as_reported,none (Hormonal treatment/IUD = False),25
+GSE266265,no endometriosis,gynecologic_comorbidity_as_reported,(blank),25
+GSE266265,no endometriosis,minor_exclusion_flag,False,22
+GSE266265,no endometriosis,minor_exclusion_flag,True: endometrial polyp,1
+GSE266265,no endometriosis,minor_exclusion_flag,True: minor cervicitis,1
+GSE266265,no endometriosis,minor_exclusion_flag,True: cervicitis,1
+GSE266265,no endometriosis,age_median_min_max,34 (25-43),25

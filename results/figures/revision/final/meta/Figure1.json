@@ -1,0 +1,254 @@
+{
+ "name": "Figure1",
+ "canvas_width_in": 7.0334,
+ "check": {
+  "figure": "Figure1",
+  "width_mm": 179.7,
+  "height_mm": 224.7,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.6284472222222,
+  224.67746388888884
+ ],
+ "pdf_fonts": [
+  "CVYVWT+LiberationSans",
+  "FAGARN+LiberationSans-Bold",
+  "FVFLPM+LiberationSans-Italic"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/Figure1.pdf",
+  "tif": "results/figures/revision/final/Figure1.tif",
+  "png": "results/figures/revision/final/Figure1.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/benchmark_figdata_fpr_long.csv"
+   ],
+   "columns": [
+    "stratum",
+    "test",
+    "fpr",
+    "degenerate_single_type"
+   ],
+   "filters": "all 6,111 comparisons per test; tests pooled, donor, qb_wald (qb_F not shown); box = quartiles and median, whiskers = 5th-95th percentiles, no outlier points; one y axis on a square-root scale, 0-1.16 (all three tests on the same axis); labels above the pooled-cell boxes = their medians"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/benchmark_figdata_not_upheld.csv"
+   ],
+   "columns": [
+    "stratum",
+    "n_pooled_sig_restricted",
+    "n_pooled_sig_not_upheld_donor_restricted",
+    "share_not_upheld_donor_restricted"
+   ],
+   "filters": "rows stratum in {3, 4, 5-9, >=10, all}; restricted columns only (settings where the donor-level test can reach 0.05); the >=10 bar is printed to two decimals (61.45%) as specified, the others to one decimal"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/benchmark_B4_reuse_sensitivity.csv"
+   ],
+   "columns": [
+    "subset",
+    "n_settings",
+    "fpr_pooled_median",
+    "fpr_donor_median",
+    "share_not_upheld_donor_restricted"
+   ],
+   "filters": "all five rows; the reference row reproduces the pre-specified B1 values and is labelled 'reference' / 'pre-specified'; the other four are labelled post hoc (the CSV flags every row post_hoc = True because the table itself was added after B4)"
+  },
+  "D": {
+   "sources": [
+    "results/tables/revision/benchmark_figdata_by_disease.csv",
+    "results/tables/revision/benchmark_B5_dementia_split.csv"
+   ],
+   "columns": [
+    "disease",
+    "n_comparisons",
+    "n_single_type_comparisons",
+    "fpr_pooled_median",
+    "fpr_donor_median"
+   ],
+   "filters": "diseases with n_comparisons >= 20 (85, all comparisons each); plus the row 'dementia: multi-type settings' of benchmark_B5_dementia_split.csv as a second dementia entry (diamond); entries sorted by median pooled-cell FPR"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "Permuted-label false-positive rate by cohort size"
+   ],
+   "labels": [
+    "Donors in the smaller arm (n = comparisons)",
+    "False-positive rate (\u221a scale)"
+   ],
+   "texts": [
+    "0.84",
+    "0.83",
+    "0.84",
+    "0.83",
+    "Includes 161 single-type comparisons (FPR = 0 by construction).\nBox: quartiles and median; whiskers: 5th\u201395th percentiles."
+   ],
+   "legend": [
+    "Pooled-cell \u03c7\u00b2",
+    "Donor-level Mann\u2013Whitney",
+    "Donor-level quasi-binomial GLM (Wald)",
+    "Nominal 0.05"
+   ],
+   "xticks": [
+    "3\nn = 666",
+    "4\nn = 599",
+    "5\u20139\nn = 2,247",
+    "\u226510\nn = 2,599"
+   ],
+   "yticks": [
+    "0",
+    "0.01",
+    "0.05",
+    "0.10",
+    "0.25",
+    "0.50",
+    "0.75",
+    "1.00"
+   ]
+  },
+  "B": {
+   "title": [
+    "Pooled-cell hits not upheld"
+   ],
+   "labels": [
+    "Not upheld at donor level (%)",
+    "Donors in the smaller arm"
+   ],
+   "texts": [
+    "81.2%\n342/421",
+    "74.4%\n370/497",
+    "71.1%\n1,350/1,898",
+    "61.5%\n1,363/2,218",
+    "68.0%\n3,425/5,034",
+    "Settings where the donor-level test can\nreach P \u2264 0.05 (excludes 3 v 3, 3 v 4)"
+   ],
+   "legend": [],
+   "xticks": [
+    "0",
+    "25",
+    "50",
+    "75",
+    "100"
+   ],
+   "yticks": [
+    "3",
+    "4",
+    "5\u20139",
+    "\u226510",
+    "All"
+   ]
+  },
+  "C": {
+   "title": [
+    "Robust to the benchmark's construction defects"
+   ],
+   "labels": [
+    "Median false-positive rate",
+    "Not upheld (%)"
+   ],
+   "texts": [
+    "All analysed settings (reference)",
+    "523 settings \u00b7 pre-specified",
+    "Excluding single-type settings",
+    "362 settings \u00b7 post hoc",
+    "Primary cells only (no duplicated cells)",
+    "179 settings \u00b7 post hoc",
+    "No donor in both arms",
+    "415 settings \u00b7 post hoc",
+    "All three restrictions",
+    "142 settings \u00b7 post hoc",
+    "0.836",
+    "0.042",
+    "0.840",
+    "0.042",
+    "0.827",
+    "0.043",
+    "0.835",
+    "0.042",
+    "0.823",
+    "0.044",
+    "68.0%",
+    "3,425/5,034",
+    "68.0%",
+    "3,425/5,034",
+    "74.8%",
+    "1,924/2,573",
+    "71.4%",
+    "2,697/3,776",
+    "77.1%",
+    "1,681/2,180"
+   ],
+   "legend": [
+    "Pooled-cell \u03c7\u00b2",
+    "Donor-level Mann\u2013Whitney"
+   ],
+   "xticks": [
+    "0",
+    "0.25",
+    "0.50",
+    "0.75",
+    "1.00",
+    "0",
+    "50",
+    "100"
+   ],
+   "yticks": []
+  },
+  "D": {
+   "title": [
+    "Inflation in every disease; the dementia exception is a single-type artefact"
+   ],
+   "labels": [
+    "85 diseases with \u2265 20 comparisons, ranked by median pooled-cell FPR",
+    "Median FPR"
+   ],
+   "texts": [
+    "dementia, all 192 comparisons (96 single-type):\npooled 0.102, donor 0.001",
+    "dementia, multi-type settings only (96 comparisons):\npooled 0.745, donor 0.050"
+   ],
+   "legend": [
+    "Pooled-cell \u03c7\u00b2",
+    "Donor-level Mann\u2013Whitney",
+    "dementia, multi-type only"
+   ],
+   "xticks": [
+    "1",
+    "20",
+    "40",
+    "60",
+    "80"
+   ],
+   "yticks": [
+    "0",
+    "0.25",
+    "0.50",
+    "0.75",
+    "1.00"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/benchmark_B4_reuse_sensitivity.csv",
+  "results/tables/revision/benchmark_B5_dementia_split.csv",
+  "results/tables/revision/benchmark_figdata_by_disease.csv",
+  "results/tables/revision/benchmark_figdata_fpr_long.csv",
+  "results/tables/revision/benchmark_figdata_not_upheld.csv"
+ ],
+ "notes": []
+}

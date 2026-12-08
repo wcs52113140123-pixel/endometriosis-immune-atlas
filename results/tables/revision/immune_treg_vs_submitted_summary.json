@@ -1,0 +1,29 @@
+{
+ "n_overlap": 81,
+ "annotation_used_for_new": "plan-text rule (Leiden subcluster with the highest 5-gene Treg score)",
+ "treg_cells_code_rule_total": 0,
+ "spearman_rho_treg_pct_foxp3_definition": 0.85061296663536,
+ "pearson_r_treg_pct": 0.6664887811846189,
+ "spearman_rho_treg_pct": 0.4597433926223458,
+ "pearson_r_n_immune": 0.9993122222446069,
+ "by_dataset": {
+  "GSE179640": {
+   "n": 31,
+   "spearman_rho_treg_pct": 0.8994858398368341,
+   "median_submitted": 1.872909698996656,
+   "median_new": 2.3715415019762847
+  },
+  "GSE213216": {
+   "n": 40,
+   "spearman_rho_treg_pct": 0.603568341188245,
+   "median_submitted": 0.47732968785600366,
+   "median_new": 3.2629368624632025
+  },
+  "GSE214411": {
+   "n": 10,
+   "spearman_rho_treg_pct": 0.9636363636363635,
+   "median_submitted": 2.3538049758138193,
+   "median_new": 4.074883828190401
+  }
+ }
+}

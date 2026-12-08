@@ -1,0 +1,11 @@
+step,n
+"records identified (PubMed, 3 strings, union)",250
+excluded at title/abstract,141
+sought for full-text review,109
+full text not accessible,42
+excluded from abstract at full-text stage (material),1
+full text assessed,66
+excluded at full text,18
+included,48
+"included, new single-cell data",20
+"included, public data only",28

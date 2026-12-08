@@ -1,0 +1,177 @@
+{
+ "name": "FigureS8",
+ "canvas_width_in": 7.0271,
+ "check": {
+  "figure": "FigureS8",
+  "width_mm": 179.7,
+  "height_mm": 155.2,
+  "min_pt": 9.0,
+  "width_ok": true,
+  "type_ok": true,
+  "one_page": true,
+  "overlaps": 0
+ },
+ "real_overlaps": [],
+ "rotated_overlaps": [],
+ "outside_canvas": [],
+ "min_font_pt": 9.0,
+ "pdf_mm": [
+  179.7014722222222,
+  155.24409444444444
+ ],
+ "pdf_fonts": [
+  "GGVJPU+LiberationSans",
+  "EKZFVT+LiberationSans-Bold"
+ ],
+ "pdf_fonts_embedded": true,
+ "files": {
+  "pdf": "results/figures/revision/final/FigureS8.pdf",
+  "tif": "results/figures/revision/final/FigureS8.tif",
+  "png": "results/figures/revision/final/FigureS8.png"
+ },
+ "panels": {
+  "A": {
+   "sources": [
+    "results/tables/revision/S3_endometrioma_vs_eutopic_per_donor.csv",
+    "results/tables/revision/S3_endometrioma_vs_eutopic_summary.csv"
+   ],
+   "columns": [
+    "donor_id",
+    "state",
+    "d_logit_endometrioma_minus_eutopic",
+    "n_donors",
+    "n_endometrioma_higher",
+    "median_d_logit"
+   ],
+   "filters": "all 3 women x 11 states (cDC included); S3 is pre-specified as descriptive (plan section 4), so it is labelled 'descriptive, no test' rather than 'not pre-specified'"
+  },
+  "B": {
+   "sources": [
+    "results/tables/revision/M2_programme_descriptive.csv"
+   ],
+   "columns": [
+    "set",
+    "design",
+    "estimate",
+    "ci_lo",
+    "ci_hi",
+    "p",
+    "n_control",
+    "n_eutopic",
+    "n_lesion_higher"
+   ],
+   "filters": "all 3 rows; set 'conditional' = primary (N5-N7 included), 'primary' = sensitivity (N5-N7 excluded), 'S2 donors' = S2 design (HL estimate, exact Wilcoxon)"
+  },
+  "C": {
+   "sources": [
+    "results/tables/revision/M2_programme_S2_per_donor.csv"
+   ],
+   "columns": [
+    "donor_id",
+    "eutopic",
+    "lesion"
+   ],
+   "filters": "all 12 women"
+  }
+ },
+ "strings": {
+  "A": {
+   "title": [
+    "S3: endometrioma vs eutopic within 3 women (descriptive, no test)"
+   ],
+   "labels": [
+    "Endometrioma \u2212 eutopic\n(logit difference)"
+   ],
+   "texts": [
+    "2/3",
+    "3/3",
+    "3/3",
+    "1/3",
+    "2/3",
+    "1/3",
+    "1/3",
+    "3/3",
+    "2/3",
+    "2/3",
+    "0/3",
+    "Purple: higher in the endometrioma; red: higher in eutopic endometrium.\nNumbers along the bottom of the panel: women with the higher value in the endometrioma / women."
+   ],
+   "legend": [
+    "GSE179640 P7",
+    "GSE179640 P9",
+    "GSE213216 pt11",
+    "Median"
+   ],
+   "xticks": [
+    "B",
+    "CD4 T",
+    "CD8 T",
+    "Macrophage",
+    "Mast",
+    "Monocyte",
+    "NK",
+    "Plasma",
+    "Treg",
+    "pDC",
+    "cDC"
+   ],
+   "yticks": [
+    "\u22122",
+    "0",
+    "2"
+   ]
+  },
+  "B": {
+   "title": [
+    "M2 programme: NOT PRE-SPECIFIED"
+   ],
+   "labels": [
+    "Difference in mean\nM2 score (95% CI)"
+   ],
+   "texts": [
+    "P1 design, primary (N5\u2013N7 included)",
+    "30 v 41 donors; +0.071, P = 0.37",
+    "P1 design, sensitivity (N5\u2013N7 excluded)",
+    "27 v 41 donors; +0.080, P = 0.33",
+    "S2 design, lesion \u2212 eutopic",
+    "12 women, 5 higher in lesion; \u22120.026, P = 0.97"
+   ],
+   "legend": [],
+   "xticks": [
+    "\u22120.3",
+    "0",
+    "0.3"
+   ],
+   "yticks": []
+  },
+  "C": {
+   "title": [
+    "12 women, M2 score"
+   ],
+   "labels": [
+    "Mean M2 score"
+   ],
+   "texts": [
+    "NOT PRE-SPECIFIED"
+   ],
+   "legend": [],
+   "xticks": [
+    "Eutopic",
+    "Lesion"
+   ],
+   "yticks": [
+    "0.0",
+    "0.5",
+    "1.0",
+    "1.5"
+   ]
+  }
+ },
+ "inputs": [
+  "results/tables/revision/M2_programme_S2_per_donor.csv",
+  "results/tables/revision/M2_programme_descriptive.csv",
+  "results/tables/revision/S3_endometrioma_vs_eutopic_per_donor.csv",
+  "results/tables/revision/S3_endometrioma_vs_eutopic_summary.csv"
+ ],
+ "notes": []
+}
